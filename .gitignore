@@ -1,0 +1,13 @@
+# Virtual Environment
+.venv/
+testing_vrushti/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac
+.DS_Store
+
+# Zip files
+*.zip
