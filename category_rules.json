@@ -1,0 +1,1045 @@
+{
+    "1.1.1": {
+        "name": "Milk (Plain)",
+        "rules": [
+            {
+                "explanation": "Standard liquid milk standards (Toned, Full Cream, etc.)",
+                "must_contain_all": [
+                    "MILK_FLUID"
+                ],
+                "cannot_contain_any": [
+                    "SUGAR",
+                    "FRUIT",
+                    "COCOA",
+                    "NUTS"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "1.1.2": {
+        "name": "Dairy Based Drinks (Flavoured)",
+        "rules": [
+            {
+                "explanation": "Milk with added flavor or sugar, but liquid base",
+                "must_contain_all": [
+                    "MILK_FLUID"
+                ],
+                "must_contain_one_of": [
+                    "SUGAR",
+                    "FLAVOR",
+                    "COCOA",
+                    "FRUIT"
+                ],
+                "cannot_contain_any": [
+                    "FLOUR",
+                    "BAKERY_PRODUCT"
+                ],
+                "priority": 90
+            }
+        ]
+    },
+    "1.2": {
+        "name": "Fermented Milk (Plain)",
+        "rules": [
+            {
+                "explanation": "Curd, Yoghurt, Buttermilk (Milk Explicit or Implicit)",
+                "must_contain_one_of": [
+                    "FERMENTED_MILK_BASE",
+                    "MILK_FLUID"
+                ],
+                "must_contain_one_of_additional": [
+                    "CULTURE",
+                    "FERMENTED_MILK_BASE"
+                ],
+                "cannot_contain_any": [
+                    "SUGAR",
+                    "FRUIT"
+                ],
+                "priority": 95
+            }
+        ]
+    },
+    "1.3.1": {
+        "name": "Condensed Milk (Plain/Sweetened)",
+        "rules": [
+            {
+                "explanation": "Concentrated Milk usually with sugar",
+                "must_contain_all": [
+                    "MILK_FLUID",
+                    "SUGAR"
+                ],
+                "cannot_contain_any": [
+                    "FLAVOR",
+                    "COCOA",
+                    "FLOUR",
+                    "BAKERY_PRODUCT"
+                ],
+                "priority": 85
+            }
+        ]
+    },
+    "1.4.1": {
+        "name": "Pasteurized Cream",
+        "rules": [
+            {
+                "explanation": "Pure Cream",
+                "must_contain_all": [
+                    "MILK_FAT"
+                ],
+                "cannot_contain_any": [
+                    "SUGAR",
+                    "FLAVOR",
+                    "CULTURE"
+                ],
+                "priority": 95
+            }
+        ]
+    },
+    "1.5.1": {
+        "name": "Milk Powder",
+        "rules": [
+            {
+                "explanation": "Dried Milk Powder / Whitener",
+                "must_contain_all": [
+                    "MILK_POWDER"
+                ],
+                "cannot_contain_any": [
+                    "FLAVOR",
+                    "COCOA",
+                    "FRUIT"
+                ],
+                "max_ingredients_limit": 4,
+                "priority": 95
+            }
+        ]
+    },
+    "1.6.1": {
+        "name": "Cheese (Unripened / Paneer)",
+        "rules": [
+            {
+                "explanation": "Unripened cheese like Paneer, Cottage Cheese",
+                "must_contain_all": [
+                    "MILK_FLUID",
+                    "PANEER_COAGULANT"
+                ],
+                "cannot_contain_any": [
+                    "RIPENING_CULTURE",
+                    "SUGAR",
+                    "FLAVOR"
+                ],
+                "priority": 95
+            }
+        ]
+    },
+    "1.6.2": {
+        "name": "Cheese (Ripened)",
+        "rules": [
+            {
+                "explanation": "Cheddar, Gouda, etc. Requires culture/rennet",
+                "must_contain_all": [
+                    "MILK_FLUID",
+                    "COAGULANT"
+                ],
+                "must_contain_one_of": [
+                    "CULTURE",
+                    "RIPENING_CULTURE"
+                ],
+                "cannot_contain_any": [
+                    "SUGAR",
+                    "FLAVOR"
+                ],
+                "priority": 95
+            }
+        ]
+    },
+    "1.6.4": {
+        "name": "Processed Cheese",
+        "rules": [
+            {
+                "explanation": "Cheese with emulsifiers/salts",
+                "must_contain_all": [
+                    "MILK_SOLIDS",
+                    "EMULSIFIER"
+                ],
+                "must_contain_one_of": [
+                    "CHEESE",
+                    "MILK_FAT"
+                ],
+                "cannot_contain_any": [
+                    "FLOUR",
+                    "BAKERY_PRODUCT"
+                ],
+                "priority": 90
+            }
+        ]
+    },
+    "1.7": {
+        "name": "Dairy Based Desserts",
+        "rules": [
+            {
+                "explanation": "Ice cream, Kulfi, Pudding. Complex composition.",
+                "must_contain_all": [
+                    "SUGAR"
+                ],
+                "must_contain_one_of": [
+                    "MILK_FLUID",
+                    "MILK_SOLIDS",
+                    "MILK_FAT",
+                    "MILK_POWDER"
+                ],
+                "must_contain_one_of_additional": [
+                    "FLAVOR",
+                    "STABILIZER",
+                    "THICKENER",
+                    "EMULSIFIER",
+                    "FRUIT",
+                    "NUTS"
+                ],
+                "cannot_contain_any": [
+                    "FLOUR",
+                    "BAKERY_PRODUCT"
+                ],
+                "priority": 80
+            }
+        ]
+    },
+    "1.8": {
+        "name": "Whey Products",
+        "rules": [
+            {
+                "explanation": "Liquid or powder whey",
+                "must_contain_all": [
+                    "WHEY"
+                ],
+                "cannot_contain_any": [
+                    "FLOUR",
+                    "BAKERY_PRODUCT"
+                ],
+                "priority": 90
+            }
+        ]
+    },
+    "2.1.1": {
+        "name": "Butter Oil / Ghee",
+        "rules": [
+            {
+                "explanation": "Pure Milk Fat products. Anhydrous. (Sugar allowed for flavoured ghee)",
+                "must_contain_one_of": [
+                    "GHEE",
+                    "MILK_FAT"
+                ],
+                "cannot_contain_any": [
+                    "VEGE_OIL",
+                    "ANIMAL_FAT"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "2.1.2": {
+        "name": "Vegetable Oils",
+        "rules": [
+            {
+                "explanation": "Pure Edible Vegetable Oils (Sugar allowed, Water implicit/incidental)",
+                "must_contain_all": [
+                    "VEGE_OIL"
+                ],
+                "cannot_contain_any": [
+                    "MILK_FAT",
+                    "ANIMAL_FAT"
+                ],
+                "priority": 90
+            }
+        ]
+    },
+    "2.1.3": {
+        "name": "Animal Fats (Lard/Tallow/Fish Oil)",
+        "rules": [
+            {
+                "explanation": "Pure Animal Fats",
+                "must_contain_all": [
+                    "ANIMAL_FAT"
+                ],
+                "cannot_contain_any": [
+                    "VEGE_OIL",
+                    "MILK_FAT"
+                ],
+                "max_ingredients_limit": 5,
+                "priority": 90
+            }
+        ]
+    },
+    "2.2.1": {
+        "name": "Butter",
+        "rules": [
+            {
+                "explanation": "Butter (Water-in-Oil emulsion of Milk Fat)",
+                "must_contain_all": [
+                    "BUTTER"
+                ],
+                "cannot_contain_any": [
+                    "VEGE_OIL",
+                    "ANIMAL_FAT"
+                ],
+                "priority": 100
+            },
+            {
+                "explanation": "Inferred Butter (Stricter)",
+                "must_contain_all": [
+                    "MILK_FAT",
+                    "WATER"
+                ],
+                "must_contain_one_of": [
+                    "SALT",
+                    "CULTURE"
+                ],
+                "cannot_contain_any": [
+                    "VEGE_OIL",
+                    "SUGAR"
+                ],
+                "priority": 80
+            }
+        ]
+    },
+    "2.2.2": {
+        "name": "Fat Spreads / Margarine",
+        "rules": [
+            {
+                "explanation": "Vegetable Fat Spreads",
+                "must_contain_all": [
+                    "VEGE_OIL",
+                    "WATER"
+                ],
+                "must_contain_one_of": [
+                    "EMULSIFIER",
+                    "SALT"
+                ],
+                "priority": 90
+            }
+        ]
+    },
+    "2.3": {
+        "name": "Oil Emulsions (Non-Dairy)",
+        "rules": [
+            {
+                "explanation": "Emulsions of Oil (e.g. Non-dairy whipping cream) - Not Margarine (2.2.2 usually solid)",
+                "must_contain_all": [
+                    "VEGE_OIL",
+                    "EMULSIFIER",
+                    "WATER"
+                ],
+                "priority": 80
+            }
+        ]
+    },
+    "2.4": {
+        "name": "Fat-based Desserts",
+        "rules": [
+            {
+                "explanation": "Desserts based on Veg Fat / Cocoa Butter (not Dairy)",
+                "must_contain_all": [
+                    "SUGAR"
+                ],
+                "must_contain_one_of": [
+                    "VEGE_OIL",
+                    "COCOA"
+                ],
+                "cannot_contain_any": [
+                    "MILK_FLUID"
+                ],
+                "priority": 70
+            }
+        ]
+    },
+    "3.0": {
+        "name": "Edible Ices",
+        "rules": [
+            {
+                "explanation": "Concrete Ice Identity (Water + Sugar/Sweetener)",
+                "must_contain_all": [
+                    "WATER"
+                ],
+                "must_contain_one_of": [
+                    "SUGAR",
+                    "SWEETENER"
+                ],
+                "cannot_contain_any": [
+                    "MILK_FLUID",
+                    "MILK_FAT",
+                    "MILK_POWDER",
+                    "CONDENSED_MILK"
+                ],
+                "priority": 70
+            }
+        ]
+    },
+    "4.1.1": {
+        "name": "Fresh Fruit",
+        "rules": [
+            {
+                "explanation": "Fresh Fruit (No Processing Indicators)",
+                "must_contain_all": [
+                    "FRUIT"
+                ],
+                "cannot_contain_any": [
+                    "SYRUP",
+                    "PUREE",
+                    "JAM_BASE",
+                    "COOKED",
+                    "FLOUR",
+                    "GLUTEN"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "4.1.2.2": {
+        "name": "Dried Fruit",
+        "rules": [
+            {
+                "explanation": "Dehydrated Fruit (No Water)",
+                "must_contain_all": [
+                    "FRUIT"
+                ],
+                "cannot_contain_any": [
+                    "WATER",
+                    "FLOUR",
+                    "GLUTEN"
+                ],
+                "priority": 90
+            }
+        ]
+    },
+    "4.1.2.5": {
+        "name": "Jams / Jellies / Marmalades",
+        "rules": [
+            {
+                "explanation": "Fruit cooked with Sugar",
+                "must_contain_all": [
+                    "FRUIT",
+                    "SUGAR"
+                ],
+                "must_contain_one_of": [
+                    "ACIDITY_REGULATOR",
+                    "PECTIN"
+                ],
+                "cannot_contain_any": [
+                    "FLOUR",
+                    "GLUTEN"
+                ],
+                "priority": 95
+            }
+        ]
+    },
+    "4.2.1": {
+        "name": "Fresh Vegetables",
+        "rules": [
+            {
+                "explanation": "Fresh Vegetables (No Processing Indicators)",
+                "must_contain_all": [
+                    "VEGETABLE"
+                ],
+                "cannot_contain_any": [
+                    "VINEGAR",
+                    "OIL",
+                    "COOKED",
+                    "PICKLE_BASE",
+                    "FLOUR",
+                    "GLUTEN",
+                    "BAKERY_PRODUCT"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "4.2.2.3": {
+        "name": "Pickled Vegetables",
+        "rules": [
+            {
+                "explanation": "Vegetables in Oil / Brine / Vinegar",
+                "must_contain_all": [
+                    "VEGETABLE"
+                ],
+                "must_contain_one_of": [
+                    "VINEGAR",
+                    "VEGE_OIL",
+                    "SALT"
+                ],
+                "cannot_contain_any": [
+                    "FLOUR",
+                    "GLUTEN",
+                    "BAKERY_PRODUCT"
+                ],
+                "priority": 95
+            }
+        ]
+    },
+    "5.1.3": {
+        "name": "Chocolate",
+        "rules": [
+            {
+                "explanation": "Chocolate (Cocoa + Sugar)",
+                "must_contain_all": [
+                    "COCOA",
+                    "SUGAR"
+                ],
+                "priority": 95
+            }
+        ]
+    },
+    "5.2": {
+        "name": "Sugar Confectionery",
+        "rules": [
+            {
+                "explanation": "Sugar Candy / Tolffee",
+                "must_contain_all": [
+                    "SUGAR"
+                ],
+                "must_contain_one_of": [
+                    "FLAVOR",
+                    "COLOR",
+                    "SYRUP"
+                ],
+                "cannot_contain_any": [
+                    "GUM_BASE",
+                    "FRUIT",
+                    "MILK_FLUID",
+                    "FLOUR",
+                    "GLUTEN",
+                    "SPICE_CONDIMENT"
+                ],
+                "priority": 85
+            }
+        ]
+    },
+    "5.3": {
+        "name": "Chewing Gum",
+        "rules": [
+            {
+                "explanation": "Chewing Gum",
+                "must_contain_all": [
+                    "GUM_BASE"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "6.1": {
+        "name": "Whole Grains",
+        "rules": [
+            {
+                "explanation": "Raw Grains (Unprocessed/Uncooked)",
+                "must_contain_all": [
+                    "GRAIN"
+                ],
+                "cannot_contain_any": [
+                    "COOKED",
+                    "PROCESSING_METHOD",
+                    "SUGAR",
+                    "SALT",
+                    "PASTA_NOODLE"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "6.2": {
+        "name": "Flours and Starches",
+        "rules": [
+            {
+                "explanation": "Flours (Soft Constraint)",
+                "must_contain_all": [
+                    "FLOUR"
+                ],
+                "cannot_contain_any": [
+                    "SUGAR",
+                    "FAT",
+                    "SPICE"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "6.3": {
+        "name": "Breakfast Cereals",
+        "rules": [
+            {
+                "explanation": "Explicit Breakfast Cereal",
+                "must_contain_all": [
+                    "BREAKFAST_CEREAL"
+                ],
+                "priority": 90
+            },
+            {
+                "explanation": "Inferred Breakfast Cereal (Grain + Processed)",
+                "must_contain_all": [
+                    "GRAIN"
+                ],
+                "must_contain_one_of": [
+                    "PROCESSING_METHOD",
+                    "READY_TO_EAT"
+                ],
+                "priority": 90
+            }
+        ]
+    },
+    "6.4": {
+        "name": "Pastas and Noodles",
+        "rules": [
+            {
+                "explanation": "Pasta / Noodle Dominant",
+                "must_contain_all": [
+                    "PASTA_NOODLE"
+                ],
+                "priority": 90
+            },
+            {
+                "explanation": "Inferred Instant Noodle (Flour + Gluten/Thickener + Alkalis)",
+                "must_contain_all": [
+                    "FLOUR",
+                    "ACIDITY_REGULATOR"
+                ],
+                "must_contain_one_of": [
+                    "GLUTEN",
+                    "STABILIZER"
+                ],
+                "priority": 85
+            }
+        ]
+    },
+    "6.5": {
+        "name": "Cereal Based Desserts",
+        "rules": [
+            {
+                "explanation": "Explicit Cereal Dessert",
+                "must_contain_all": [
+                    "CEREAL_DESSERT"
+                ],
+                "priority": 95
+            },
+            {
+                "explanation": "Inferred Cereal Dessert (Grain + Sugar + Milk/Fat)",
+                "must_contain_all": [
+                    "GRAIN",
+                    "SUGAR"
+                ],
+                "must_contain_one_of": [
+                    "MILK_FLUID",
+                    "MILK_FAT",
+                    "VEGE_OIL",
+                    "ANIMAL_FAT"
+                ],
+                "priority": 95
+            }
+        ]
+    },
+    "6.6": {
+        "name": "Batters",
+        "rules": [
+            {
+                "explanation": "Explicit Batter",
+                "must_contain_all": [
+                    "BATTER"
+                ],
+                "priority": 90
+            },
+            {
+                "explanation": "Inferred Batter (Grain + Legume + Water)",
+                "must_contain_all": [
+                    "GRAIN",
+                    "LEGUME",
+                    "WATER"
+                ],
+                "priority": 90
+            }
+        ]
+    },
+    "7.1": {
+        "name": "Ordinary Bakery Wares (Bread)",
+        "rules": [
+            {
+                "explanation": "Explicit Bread/Bun",
+                "must_contain_all": [
+                    "BAKERY_PRODUCT"
+                ],
+                "priority": 90
+            },
+            {
+                "explanation": "Inferred Bread (Flour + Yeast)",
+                "must_contain_all": [
+                    "FLOUR",
+                    "LEAVENING_AGENT"
+                ],
+                "cannot_contain_any": [
+                    "FINE_BAKERY"
+                ],
+                "priority": 90
+            }
+        ]
+    },
+    "7.2": {
+        "name": "Fine Bakery Wares (Cakes/Biscuits)",
+        "rules": [
+            {
+                "explanation": "Explicit Cake/Biscuit",
+                "must_contain_all": [
+                    "FINE_BAKERY"
+                ],
+                "priority": 105
+            },
+            {
+                "explanation": "Inferred Cake (Flour + Sugar + Egg/Fat)",
+                "must_contain_all": [
+                    "FLOUR",
+                    "SUGAR"
+                ],
+                "must_contain_one_of": [
+                    "EGG",
+                    "MILK_FAT",
+                    "VEGE_OIL",
+                    "ANIMAL_FAT",
+                    "MARGARINE"
+                ],
+                "priority": 105
+            }
+        ]
+    },
+    "8.1": {
+        "name": "Fresh Meat and Poultry",
+        "rules": [
+            {
+                "explanation": "Fresh Meat Only (No Preservation)",
+                "must_contain_all": [
+                    "MEAT"
+                ],
+                "cannot_contain_any": [
+                    "PRESERVATION_METHOD",
+                    "SALT",
+                    "NITRATE",
+                    "SUGAR"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "8.2": {
+        "name": "Processed Meat",
+        "rules": [
+            {
+                "explanation": "Processed Meat (Cured/Salted)",
+                "must_contain_all": [
+                    "MEAT"
+                ],
+                "must_contain_one_of": [
+                    "PRESERVATION_METHOD",
+                    "SALT",
+                    "NITRATE"
+                ],
+                "priority": 90
+            }
+        ]
+    },
+    "9.1": {
+        "name": "Fresh Fish",
+        "rules": [
+            {
+                "explanation": "Fresh Fish Only",
+                "must_contain_all": [
+                    "FISH"
+                ],
+                "must_contain_one_of": [
+                    "FISH",
+                    "SEAFOOD"
+                ],
+                "cannot_contain_any": [
+                    "PRESERVATION_METHOD",
+                    "SALT",
+                    "BATTER",
+                    "OIL"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "9.2": {
+        "name": "Processed Fish",
+        "rules": [
+            {
+                "explanation": "Processed Fish",
+                "must_contain_all": [
+                    "FISH"
+                ],
+                "must_contain_one_of": [
+                    "PRESERVATION_METHOD",
+                    "BATTER",
+                    "SALT",
+                    "OIL"
+                ],
+                "priority": 90
+            },
+            {
+                "explanation": "Processed Seafood",
+                "must_contain_all": [
+                    "SEAFOOD"
+                ],
+                "must_contain_one_of": [
+                    "PRESERVATION_METHOD",
+                    "BATTER",
+                    "SALT",
+                    "OIL"
+                ],
+                "priority": 90
+            }
+        ]
+    },
+    "10.1": {
+        "name": "Fresh Eggs",
+        "rules": [
+            {
+                "explanation": "Fresh Eggs Only",
+                "must_contain_all": [
+                    "EGG"
+                ],
+                "cannot_contain_any": [
+                    "SUGAR",
+                    "SALT",
+                    "PRESERVATION_METHOD"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "10.2": {
+        "name": "Egg Products",
+        "rules": [
+            {
+                "explanation": "Processed Egg Products",
+                "must_contain_all": [
+                    "EGG"
+                ],
+                "must_contain_one_of": [
+                    "SUGAR",
+                    "SALT",
+                    "PRESERVATION_METHOD",
+                    "GLUCOSE"
+                ],
+                "priority": 90
+            }
+        ]
+    },
+    "11": {
+        "name": "Sweeteners",
+        "rules": [
+            {
+                "explanation": "Honey / Jaggery / Syrups",
+                "must_contain_one_of": [
+                    "HONEY_JAGGERY",
+                    "SUGAR"
+                ],
+                "priority": 80
+            }
+        ]
+    },
+    "12.1": {
+        "name": "Salt and Salt Substitutes",
+        "rules": [
+            {
+                "explanation": "Salt",
+                "must_contain_all": [
+                    "SALT"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "12.2.1": {
+        "name": "Herbs and Spices",
+        "rules": [
+            {
+                "explanation": "Pure Herbs and Spices",
+                "must_contain_all": [
+                    "SPICE_CONDIMENT"
+                ],
+                "cannot_contain_any": [
+                    "FLOUR",
+                    "STARCH",
+                    "HYDROLYZED_PROTEIN",
+                    "FLAVOR"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "12.2.2": {
+        "name": "Seasonings and Condiments",
+        "rules": [
+            {
+                "explanation": "Composite Seasonings / Tastemakers",
+                "must_contain_all": [
+                    "SPICE_CONDIMENT"
+                ],
+                "must_contain_one_of": [
+                    "FLOUR",
+                    "STARCH",
+                    "HYDROLYZED_PROTEIN",
+                    "FLAVOR",
+                    "SUGAR",
+                    "ACIDITY_REGULATOR"
+                ],
+                "priority": 110
+            }
+        ]
+    },
+    "12.3": {
+        "name": "Vinegars",
+        "rules": [
+            {
+                "explanation": "Vinegar",
+                "must_contain_all": [
+                    "VINEGAR"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "12.4": {
+        "name": "Mustards",
+        "rules": [
+            {
+                "explanation": "Mustard",
+                "must_contain_all": [
+                    "MUSTARD"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "12.5": {
+        "name": "Soups and Broths",
+        "rules": [
+            {
+                "explanation": "Soups",
+                "must_contain_all": [
+                    "SOUP"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "12.6": {
+        "name": "Sauces and Like Products",
+        "rules": [
+            {
+                "explanation": "Sauces",
+                "must_contain_all": [
+                    "SAUCE"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "12.8": {
+        "name": "Yeast and Like Products",
+        "rules": [
+            {
+                "explanation": "Yeast",
+                "must_contain_all": [
+                    "YEAST"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "12.10": {
+        "name": "Protein Products",
+        "rules": [
+            {
+                "explanation": "Protein Products / Gluten",
+                "must_contain_one_of": [
+                    "HYDROLYZED_PROTEIN",
+                    "GLUTEN"
+                ],
+                "priority": 90
+            }
+        ]
+    },
+    "13": {
+        "name": "Dietary Foods",
+        "rules": [
+            {
+                "explanation": "Infant Food / Formulas",
+                "must_contain_all": [
+                    "INFANT_FOOD"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "14.1": {
+        "name": "Non-Alcoholic Beverages",
+        "rules": [
+            {
+                "explanation": "Soft Drinks / Juices / Coffee",
+                "must_contain_all": [
+                    "BEVERAGE_BASE"
+                ],
+                "cannot_contain_any": [
+                    "ALCOHOL"
+                ],
+                "priority": 90
+            }
+        ]
+    },
+    "14.2": {
+        "name": "Alcoholic Beverages",
+        "rules": [
+            {
+                "explanation": "Alcoholic Drinks",
+                "must_contain_all": [
+                    "ALCOHOL"
+                ],
+                "priority": 100
+            }
+        ]
+    },
+    "15": {
+        "name": "Ready-to-eat Savouries",
+        "rules": [
+            {
+                "explanation": "Savoury Snacks",
+                "must_contain_all": [
+                    "SNACK_SAVOURY"
+                ],
+                "priority": 90
+            },
+            {
+                "explanation": "Fried Veg/Cereal Snack",
+                "must_contain_one_of": [
+                    "VEGETABLE",
+                    "GRAIN",
+                    "FLOUR",
+                    "LEGUME"
+                ],
+                "must_contain_all": [
+                    "VEGE_OIL",
+                    "SALT",
+                    "SPICE_CONDIMENT"
+                ],
+                "priority": 85
+            }
+        ]
+    },
+    "16": {
+        "name": "Prepared Foods",
+        "rules": [
+            {
+                "explanation": "Prepared Meals / Mixes",
+                "must_contain_all": [
+                    "PREPARED_MEAL"
+                ],
+                "priority": 85
+            }
+        ]
+    }
+}

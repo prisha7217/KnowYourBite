@@ -1,0 +1,34 @@
+{
+    "test1.jpeg": {
+        "status": "success",
+        "extracted_text": "Noodles: Refined wheat flour, potato starch, palm oil, mineral salts (INS 339(ii), INS 452(i), INS 500(i), INS 501(i)), seasoning (yeast extract, soy sauce, salt, wheat starch, garlic, maltodextrin), colour (INS 101). Soup Base: Seasoning (hydrolyzed vegetable protein, (contains soy), maltodextrin, yeast extract, soy sauce, vegetables, soybean oil, refined wheat flour), salt, spices, flavor enhancer (INS621, INS627, INS631), sugar, glucose, shiitake mushroom. Flakes: Dried bok choy (25%), textured vegetable protein (soy, soy sauce, wheat gluten), dried shiitake mushroom (20%), dried carrot (15%), dried red pepper (10%), dried green onion (10%)."
+    },
+    "test3.jpeg": {
+        "status": "success",
+        "extracted_text": "Noodles: Refined wheat flour (Maida), Palm oil, Iodized salt, Wheat gluten, Thickeners (508 & 412), Acidity regulators (501(i) & 500(ii) , Humectant (451(i), Masala *TASTEMAKER® Mixed Spices (36.5%) (Garlic powder, Red chilli powder, Red chilli bits, Black pepper powder, Ginger powder, Curry spice, extract blend). Soya sauce powder (Soya sauce (14.1%), Maltodextrin, Salt,  Color (150c), Iodized salt, Sugar, Thickeners (508 & 412), Starch, Flavour enhancer (635), Acidity regulator (330), Dehydrated spring onion (2%), Yeast extract powder, Palm oil and Color (150d)"
+    },
+    "test7.jpeg": {
+        "status": "success",
+        "extracted_text": "SUGAR, LIQUID GLUCOSE, ACIDITY REGULATORS [INS 330, INS 270, INS 296, INS 325, INS 331(iii), ARTIFICIAL FLAVOURING SUBSTANCES (ORANGE), HUMECTANT (INS 422),  NATURAL IDENTICAL FLAVOURING SUBSTANCES (LIME), ORANGE FRUIT POWDER (0.01%),  AND COLOURS (INS 102, INS 133, INS 110)"
+    },
+    "test15.jpeg": {
+        "status": "success",
+        "extracted_text": "REFINED WHEAT FLOUR (MAIDA), EDIBLE VEGETABLE FAT [PARTIALLY HYDROGENATED VEGETABLE FAT], CHOCOLATE CHIP MILK (17%) [SUGAR, EDIBLE VEGETABLE FAT (HYDROGENATED), MILK SOLIDS & COCOA SOLIDS, EMULSIFIER (INS 322, INS 476), CONTAINS ADDED ARTIFICIAL AND NATURAL FLAVOUR- VANILLA], SUGAR, DESSICATED COCONUT POWDER (6%), INVERT SYRUP, SOYA FLOUR, POTATO STARCH, MILK SOLIDS(0.5%), RAISING AGENT (INS 500(ii), INS 503(ii)), IODISED SALT, EMULSIFIER (INS 472(e) & INS 464), ANTIOXIDANT(INS 320), PRESERVATIVE (INS 202)"
+    },
+    "test19.jpeg": {
+        "status": "success",
+        "extracted_text": "Sugar, Liquid Glucose, Thickeners (INS 1401, INS 1404), Acidity Regulators [INS 330, INS 296, INS 350 (ii), INS 331 (iii)], Flavour (Nature-identical Flavouring Substances), Colours (INS 150d, INS 129, INS 102, INS 110, INS 133)."
+    },
+    "test22.jpeg": {
+        "status": "success",
+        "extracted_text": "Center (56%) (Sugar, Cashews (11%), Milk Solids, Glazing Agent (904), Stabilizers (1400, 414), Iodised Salt, Flavours (Natural and Nature Identical Flavouring Substances), Emulsifier (442), Almond); Milk Chocolate (44%) (Sugar, Milk Solids (9%), Cocoa Butter, Cocoa Solids, Fractionated Fat, Emulsifiers (442, 476), Flavours (Natural, Nature Identical and Artificial (Vanilla) Flavouring Substances))"
+    },
+    "test24.jpeg": {
+        "status": "success",
+        "extracted_text": "Sugar, Liquid Glucose, Milk Solids, Invert Sugar, Hydrogenated Oil, Cocoa Solids, Cocoa Butter, Fractionated Fat, Emulsifiers (442, 471, 476), Hydrolyzed Vegetable Protein, Iodised Salt, Flavours (Natural, Nature Identical and Artificial (Milk, Caramel and Vanilla) Flavouring Substances)."
+    },
+    "test26.jpeg": {
+        "status": "success",
+        "extracted_text": "Liquid Glucose, Sugar, Refined Wheat Flour (Maida), Invert Sugar, Acidity Regulators (INS 296, INS 330), Hydrogenated Vegetable Oil, Flavour (Nature - Identical), Colours (INS 133, INS 110, INS 102, INS 129)"
+    }
+}

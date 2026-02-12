@@ -1,0 +1,379 @@
+{
+    "test1.jpeg": {
+        "status": "success",
+        "ingredient_count": 39,
+        "ingredients": [
+            "Potato Starch",
+            "Palm",
+            "Oil",
+            "Mineral Salts",
+            "e339ii",
+            "e452i",
+            "e500",
+            "e501i",
+            "Yeast Extract",
+            "Soy Sauce",
+            "Salt",
+            "Wheat Starch",
+            "Garlic",
+            "Maltodextrin",
+            "Colour",
+            "e101",
+            "Soup Base Seasoning",
+            "Hydrolysed Vegetable Protein",
+            "Containing Soy",
+            "Vegetables",
+            "Soy Bean Oil",
+            "Refined Wheat Flour",
+            "Spices",
+            "Flavour Enhancer",
+            "e621",
+            "e627",
+            "e631",
+            "Sugar",
+            "Glucose",
+            "Shiitake Mushroom",
+            "Flakes Fried Oak Chop",
+            "Textured Vegetable",
+            "Soy Protein",
+            "Wheat Gluten",
+            "Rind Shiitake",
+            "Mushroom",
+            "Fried Carrot",
+            "Red Grilled Pepper",
+            "Fried Green Onion"
+        ]
+    },
+    "test2.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test3.jpeg": {
+        "status": "success",
+        "ingredient_count": 39,
+        "ingredients": [
+            "Noodles Refined Wheat Flour",
+            "Maida",
+            "Palm Oil",
+            "Iodised Salt",
+            "Whey",
+            "Gluten Thickener",
+            "e508",
+            "e412",
+            "Acidity Regulator",
+            "e501",
+            "e500",
+            "Humectant",
+            "e451",
+            "Mixed Spices",
+            "Garlic Powder",
+            "Red Chili",
+            "Red Chili Its",
+            "Black Pepper Powder",
+            "Ginger Powder",
+            "Curry Spice",
+            "Extract Blend",
+            "Soya Sauce Powder",
+            "Soy Sauce",
+            "Maltodextrin",
+            "Colour",
+            "Sugar",
+            "Thickener",
+            "Starch",
+            "Enhancer",
+            "e635",
+            "e330",
+            "Dehydrated Spring Onion",
+            "Yeast Extract Powder",
+            "Palm Oil And Color",
+            "E150D",
+            "Agen Ente Containing Wheat",
+            "Sesame And Soy",
+            "Gamay Containing Oats",
+            "Milk"
+        ]
+    },
+    "test4.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test5.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test6.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test7.jpeg": {
+        "status": "success",
+        "ingredient_count": 16,
+        "ingredients": [
+            "Orange",
+            "Liquid Glucose",
+            "Acidity Regulator",
+            "e330",
+            "e270",
+            "e325",
+            "e331",
+            "Artificial Flavouring Substances",
+            "e422",
+            "Nature Identical Flavouring Substances",
+            "Lime",
+            "Orange Fruit Powder",
+            "And Colours",
+            "e110",
+            "e102",
+            "e133"
+        ]
+    },
+    "test8.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test9.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test10.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test11.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test12.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test13.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test14.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test15.jpeg": {
+        "status": "success",
+        "ingredient_count": 30,
+        "ingredients": [
+            "Refined Wheat Flour",
+            "Maida",
+            "Vegetable Fat",
+            "Partially Hydrogenated Vegetable Fat",
+            "Milk Chocolate Chips",
+            "Sugar Edible Vegetable Fat",
+            "Hydrogenated Fat",
+            "Milk Solids",
+            "Cocoa Solids",
+            "Emulsifier",
+            "e322",
+            "e476",
+            "Flavour Vanilla Sugar",
+            "Desiccated Coconut Powder",
+            "Invert Syrup Soya Flour",
+            "Potato Starch",
+            "Milk",
+            "Raising Agent",
+            "Fins 50",
+            "e503i",
+            "Iodised Salt",
+            "e464",
+            "Antioxidant",
+            "e320",
+            "Preservative",
+            "Fins 22",
+            "Containing Teran Fat Snout Morel Thai Sea",
+            "Containing Separated Fat Snout Morel Thai",
+            "Cucumbers In Rocket Gas Pear Traditional Meringue Stem",
+            "Products Soya"
+        ]
+    },
+    "test16.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test17.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test18.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test19.jpeg": {
+        "status": "success",
+        "ingredient_count": 10,
+        "ingredients": [
+            "Liquid Glucose",
+            "Thickener",
+            "e1401",
+            "e1404",
+            "Acidity Regulator",
+            "e330",
+            "e350",
+            "e331",
+            "Colours",
+            "Fins Is"
+        ]
+    },
+    "test20.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test21.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test22.jpeg": {
+        "status": "success",
+        "ingredient_count": 17,
+        "ingredients": [
+            "Emulsifier",
+            "e442",
+            "Almond",
+            "Milk Chocolate",
+            "Sugar",
+            "Milk Solids",
+            "Cocoa Butter",
+            "Cocoa Solids",
+            "Fractionated Fat",
+            "e476",
+            "Identical And Artificial",
+            "Vanilla",
+            "Flavouring Substances",
+            "Tree Nut",
+            "Almonds",
+            "Cashews",
+            "Sulfite And Soy Gamay Containing Other Tree Nuts"
+        ]
+    },
+    "test23.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test24.jpeg": {
+        "status": "success",
+        "ingredient_count": 24,
+        "ingredients": [
+            "Liquid Glucose",
+            "Milk Solids",
+            "Invert Sugar",
+            "Hydrogenated Oil",
+            "Cocoa",
+            "Cocoa Butter",
+            "Fractionated Fat",
+            "Emulsifier",
+            "e442",
+            "e471",
+            "e476",
+            "Hydrolyzed Vegetable",
+            "Protein",
+            "Iodised Salt",
+            "Nature Identical And Artificial",
+            "Milk",
+            "Caramel And",
+            "Vanilla",
+            "Flavouring Substances",
+            "Soya",
+            "Sulfite",
+            "Gamay Containing Pea Nut",
+            "Wheat",
+            "Barley And Tree Nut"
+        ]
+    },
+    "test25.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test26.jpeg": {
+        "status": "success",
+        "ingredient_count": 14,
+        "ingredients": [
+            "Sugar",
+            "Refined Wheat Flour",
+            "Maida",
+            "Invert Sugar",
+            "Acidity Regulator",
+            "e330",
+            "Hydrogenated Fat",
+            "Vegetable Oil",
+            "Nature Identical",
+            "Colours",
+            "e133",
+            "e110",
+            "e102",
+            "e129"
+        ]
+    },
+    "test27.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test28.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test29.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test30.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test31.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test32.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test33.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test34.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test35.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test36.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    }
+}

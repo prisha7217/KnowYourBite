@@ -1,0 +1,372 @@
+{
+    "test1.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test2.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test3.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test4.jpeg": {
+        "status": "success",
+        "ingredient_count": 16,
+        "ingredients": [
+            "Spices",
+            "Black Pepper",
+            "Dehydrated Garlic Powder",
+            "Starch",
+            "Tamarind Powder",
+            "Sugar",
+            "Onion",
+            "Herb",
+            "Parsley",
+            "Oregano",
+            "Nature Identical",
+            "Acidity Regulator",
+            "e330",
+            "Yeast Extract Powder",
+            "Anti-Caking Agent",
+            "e551"
+        ]
+    },
+    "test5.jpeg": {
+        "status": "success",
+        "ingredient_count": 25,
+        "ingredients": [
+            "Vegetable Oil",
+            "Soya Bean",
+            "Low Erucic Acid Rapeseed Oil",
+            "Vinegar",
+            "High Fructose Corn Syrup",
+            "Salt",
+            "Garlic",
+            "Sugar",
+            "Onion",
+            "Herbs And Spices",
+            "Oregano",
+            "Red Bell Pepper",
+            "Naturally Flavour",
+            "Concentrated Lemon Juice",
+            "Emulsifier Xanthan Gum",
+            "e415",
+            "Sequestrant Agent Calcium Disodium",
+            "e385",
+            "Color Amaretto",
+            "E160B",
+            "Paprika",
+            "E160",
+            "Caramel Color",
+            "E150D",
+            "Colours And Added Naturally Flavoring Substances"
+        ]
+    },
+    "test6.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test7.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test8.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test9.jpeg": {
+        "status": "success",
+        "ingredient_count": 21,
+        "ingredients": [
+            "Sugar",
+            "Milk Solids",
+            "Cocoa Butter",
+            "Cocoa Solids",
+            "Emulsifier",
+            "e442",
+            "e476",
+            "Nature Identical And Artificial",
+            "Vanilla",
+            "Flavouring",
+            "Almonds",
+            "Glazing Agent",
+            "e904",
+            "Stabilizer",
+            "e414",
+            "e1400",
+            "Liquid Glucose",
+            "Milk",
+            "Tree Nut",
+            "Soya Containing Other Tree Nuts",
+            "Salt"
+        ]
+    },
+    "test10.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test11.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test12.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test13.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test14.jpeg": {
+        "status": "success",
+        "ingredient_count": 35,
+        "ingredients": [
+            "Refined Wheat Flour",
+            "Maida",
+            "Edible Vegetable Fat",
+            "Palm Oil",
+            "Palm Kernel Oil",
+            "Fractionated Palm Oil",
+            "Oil",
+            "Sugar",
+            "Milk Solids",
+            "Emulsifier",
+            "e322i",
+            "e473",
+            "Eating Agent",
+            "e503ii",
+            "e500ii",
+            "Edible Common Salt",
+            "Maltodextrin",
+            "Malt Extract",
+            "Barley",
+            "Hydrolysed Vegetable Protein",
+            "Yeast",
+            "Flour Treatment",
+            "e1101ii",
+            "e1100ii",
+            "Yogurt Powder",
+            "Flavour Enhancer",
+            "e627",
+            "e631",
+            "Containing Pitted Naturally Colour",
+            "Fins E150A",
+            "Artificial Flavouring Substances Vanilla",
+            "Cereals Containing Gluten",
+            "Milk",
+            "Soya",
+            "Matured On Tegument Thai Alps Processed Products Thai Containing Sesame"
+        ]
+    },
+    "test15.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test16.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test17.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test18.jpeg": {
+        "status": "success",
+        "ingredient_count": 18,
+        "ingredients": [
+            "Wheat Flour",
+            "Oat",
+            "Vegetable Oil",
+            "Palm Oil",
+            "Sugar",
+            "Straw Berry",
+            "Glucose Syrup",
+            "Ammonium Carbonate",
+            "e503i",
+            "Sodium Carbonate",
+            "e500ii",
+            "Salt",
+            "Emulsifier",
+            "Soya Lecithin",
+            "e322i",
+            "Inulin",
+            "Flavouring",
+            "Containing Milk"
+        ]
+    },
+    "test19.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test20.jpeg": {
+        "status": "success",
+        "ingredient_count": 11,
+        "ingredients": [
+            "Fruit Pulp",
+            "Invert Sugar",
+            "Glucose",
+            "Thickener",
+            "e440",
+            "Acidity Regulator",
+            "e330",
+            "e331ii",
+            "Vitamin C",
+            "Colour",
+            "Fins E150D"
+        ]
+    },
+    "test21.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test22.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test23.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test24.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test25.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test26.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test27.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test28.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test29.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test30.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test31.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test32.jpeg": {
+        "status": "success",
+        "ingredient_count": 47,
+        "ingredients": [
+            "e476",
+            "Sugar",
+            "Hydrogenated Vegetable Fat",
+            "Palm",
+            "Cocoa Solids",
+            "Emulsifier",
+            "Refined Sunflower Oil",
+            "Flavouring Substances",
+            "Invert Syrup",
+            "Corn Syrup Solids",
+            "Liquid Shortfin",
+            "Oil",
+            "Dextrose",
+            "Milk Solids",
+            "Colours",
+            "E150D",
+            "e129",
+            "e102",
+            "e122",
+            "e132",
+            "e133",
+            "High Maltose",
+            "e471",
+            "Nature Identical",
+            "e477",
+            "e322i",
+            "Antioxidant",
+            "e304",
+            "Emulsifier Raising Agent",
+            "e450",
+            "e500",
+            "Cake El Emulsifier",
+            "e200",
+            "e282",
+            "e202",
+            "e415",
+            "e1414",
+            "e475",
+            "e491",
+            "Humectant",
+            "e1520",
+            "e422",
+            "e1100i",
+            "Iodised Preservative Salt",
+            "Stabilizer",
+            "Acidity Regulator",
+            "Flour Treatment Agent"
+        ]
+    },
+    "test33.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test34.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test35.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test36.jpeg": {
+        "status": "success",
+        "ingredient_count": 9,
+        "ingredients": [
+            "Emulsifying Salts",
+            "e452",
+            "e339",
+            "e331",
+            "Iodised Salt",
+            "Glass Iii Preservative",
+            "e200",
+            "e234",
+            "e100"
+        ]
+    }
+}

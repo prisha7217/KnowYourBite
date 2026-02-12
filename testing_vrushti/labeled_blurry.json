@@ -1,0 +1,348 @@
+{
+    "test1.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test2.jpeg": {
+        "status": "success",
+        "ingredient_count": 10,
+        "ingredients": [
+            "Sugar",
+            "Vegetable Oil Blend",
+            "Palm",
+            "e322ediblecomonsalf",
+            "Milk Solids",
+            "Emulsifier",
+            "e322",
+            "Raising Agent",
+            "e500ii",
+            "e503ii"
+        ]
+    },
+    "test3.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test4.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test5.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test6.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test7.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test8.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test9.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test10.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test11.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test12.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test13.jpeg": {
+        "status": "success",
+        "ingredient_count": 19,
+        "ingredients": [
+            "Vegetable Oil Blend",
+            "Palm Olein",
+            "Refined Wheat Flour",
+            "Cocoa",
+            "Cashew Nuts",
+            "Milk Powder",
+            "Whey Powder",
+            "Maltodextrin",
+            "Malt Extract",
+            "Tapioca Flour",
+            "Emulsifier",
+            "e322",
+            "Pea Flour",
+            "Iodised Salt",
+            "Caramel Colour",
+            "Fins E150D",
+            "Milk",
+            "Nut",
+            "Soya"
+        ]
+    },
+    "test14.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test15.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test16.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test17.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test18.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test19.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test20.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test21.jpeg": {
+        "status": "success",
+        "ingredient_count": 24,
+        "ingredients": [
+            "Sambal Flakes",
+            "Roll Oats",
+            "Brown Rice",
+            "Honey",
+            "Oats Powder",
+            "Sunflower",
+            "Chia",
+            "Dark Chocolate",
+            "Sugar",
+            "Edible Vegetable",
+            "Fat",
+            "Cocoa Solids",
+            "Soya Lecithin",
+            "Naturally Vanilla",
+            "Fructose",
+            "Oligosaccharides",
+            "Date Paste",
+            "Date",
+            "Syrup",
+            "Cocoa Powder",
+            "Chocolate",
+            "Rosemary",
+            "Extract",
+            "Gum Acacia"
+        ]
+    },
+    "test22.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test23.jpeg": {
+        "status": "success",
+        "ingredient_count": 16,
+        "ingredients": [
+            "Interesterified Vegetable Fat",
+            "Liquid Glucose",
+            "Milk Solids",
+            "Vegetable Cocoa Solids",
+            "Invert Sugar Humectant",
+            "Iodised Salers",
+            "Flavouring Substances Milk Chocolate Sugar",
+            "Cocoa Butter",
+            "Lactose",
+            "Cocoa Solids",
+            "e442",
+            "e476",
+            "Nature Identical And Artificial",
+            "Vanilla And Caramel",
+            "Flavouring Substances",
+            "To Cocoa Pitted"
+        ]
+    },
+    "test24.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test25.jpeg": {
+        "status": "success",
+        "ingredient_count": 8,
+        "ingredients": [
+            "Iodised Salt",
+            "Yeast",
+            "Raising Agent",
+            "e500",
+            "e1101",
+            "Wheat",
+            "Sulfite",
+            "Soya"
+        ]
+    },
+    "test26.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test27.jpeg": {
+        "status": "success",
+        "ingredient_count": 40,
+        "ingredients": [
+            "Refined Wheat Flour",
+            "Maida",
+            "Edible Vegetable",
+            "Fat",
+            "Palm Oil",
+            "Palm Kernel Oil",
+            "Palm Pot",
+            "Vegetable Oil Blend",
+            "Sugar",
+            "Milk",
+            "Solids Emulsifier",
+            "e322i",
+            "e473",
+            "Eating Agent",
+            "e503",
+            "e500i",
+            "Straw Berry Powder",
+            "Common Salt",
+            "Maltodextrin",
+            "Malt Extract",
+            "Barley",
+            "Hydrolysed",
+            "Vegetable Protein",
+            "Yeast",
+            "Flour Treatment Agent",
+            "e1101",
+            "e1100ii",
+            "Yogurt Powder",
+            "Acidity Regulator",
+            "e330",
+            "Flavour Enhancer",
+            "e627",
+            "e631",
+            "Containing Pitted Naturally Colours",
+            "e162",
+            "Fins E150A",
+            "Added Flavour",
+            "Artificial Flavouring",
+            "Substances Straw Berry",
+            "Yogurt"
+        ]
+    },
+    "test28.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test29.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test30.jpeg": {
+        "status": "success",
+        "ingredient_count": 22,
+        "ingredients": [
+            "Milk Solids",
+            "Sugar",
+            "Cocoa Solids",
+            "Minerals",
+            "Calcium Carbonate",
+            "Emulsifier",
+            "e460",
+            "e466",
+            "e471",
+            "Vanilla Flavouring Substances",
+            "Stabilizer",
+            "e407",
+            "Sequestrant",
+            "e339i",
+            "Salt",
+            "Zinc Sulfate",
+            "Vitamin Acetate",
+            "Vitamin A",
+            "Vitamin D",
+            "Ergocalciferol",
+            "Vitamin Thiamin Chloride Hydrochloride Lan",
+            "Vitamin B12"
+        ]
+    },
+    "test31.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test32.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test33.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test34.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test35.jpeg": {
+        "status": "success",
+        "ingredient_count": 19,
+        "ingredients": [
+            "Wheat Flour",
+            "Atta",
+            "Corn Veal",
+            "Caraway Cream Filling",
+            "Sugar",
+            "Fat",
+            "Emulsifier",
+            "e322",
+            "Artificial Flavouring",
+            "Vanillin",
+            "Colour Snail E160Aiii",
+            "Cocoa Solids",
+            "Iodised Salt",
+            "Antioxidant Snail",
+            "e307b",
+            "Raisin",
+            "Agen Preparation Cannot El",
+            "Soya",
+            "Milk Gamay Containing Nuts Onion"
+        ]
+    },
+    "test36.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    }
+}

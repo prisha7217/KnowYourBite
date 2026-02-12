@@ -1,0 +1,174 @@
+{
+    "test1.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test2.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test3.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test4.jpeg": {
+        "status": "success",
+        "extracted_text": "Ingredients : lodized Salt, Mixed, Spices (Chilli, Black Pepper), Dehydrated Garlic Powder, Starch, Tamarind powder, Sugar, Onion, Powder, Herbs (Parsley, Oregano), Natural & Nature Identical, Flavours, Acidity Regulator (INS, 330). Yeast Extract Powdier, Anticaking Agent (INS 551)"
+    },
+    "test5.jpeg": {
+        "status": "success",
+        "extracted_text": "Ingredients: Water, Vegetable oil (soybean, oil and rapeseed oil -low erucic), distilled, vinegat, high fructose com syrup, salt, garlic, sugar, onion\", herbs and spices (oregano, red bell pepper), natural flavour (garlid, lemon juice concentrate, emulsifier: xanthan gum (415), sequestering agent: calcium disodium, EDTA (385), color: anhatto (160b), paprika (160c), caramel color, (150d). *dried. Shake wel. Refrigerate after opening., CONTAINS PERMITTED NATURAL AND SYNTHETIC FOOD, COLOURS AND ADDED NATURAL FLAVORING SUBSTANCES."
+    },
+    "test6.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test7.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test8.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test9.jpeg": {
+        "status": "success",
+        "extracted_text": "Filled Chocolate. Ingredients: Milk Chocolate (74%) (Sugr) Milk Solids, (16%*). Cocoa Butter, Cocoa Solids, Fractionated d Fat, Emulsifiers (442, 476), Flavours (Natural, Nature Identical and Artificial (Vanilla) Flavouring, Substances)).Almonds (22%*), Glazing Agent (904). Stabilizers (414, 1400), Sugar, Liquid Glucose, CONTAINS COCOA BUTTER EQUIVALENT IN, ADDITIONTO COCOA BUTTER Allergen Information: Contains, Milk, Tree Nut (Almonds), Soy.May Contain Other Tree Nuts.,  Issal"
+    },
+    "test10.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test11.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test12.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test13.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test14.jpeg": {
+        "status": "success",
+        "extracted_text": "Ingredients: : Refined Wheat Flour (Maida), Edible Vegetable Fat [Interesterified, (Palm Oil &  Palm Kernel Oil) & Fractionated Palm Oil] ]& Edible Vegetable, Oil (Palm Oil), Sugar, Milk Solids (12.9%), Emulsifiers [INS 322(i) & INS S 473], Leavening Agents [INS 503(ii) )& INS 500(ii), Edible Common Salt, Maltodextrin, Malt S Extract (Barley), Hydrolysed Vegetable Protein, Yeast, Flour Treatment, Agents s [INS 1101(ii) & INS 1100(ii)], Yoghurt Powder & Flavour Enhancers, (INS 627 & INS 631)., CONTAINS PERMITTED NATURAL COLOUR (INS 150a) & ADDED, FLAVOURS [ARTIFICIAL FLAVOURING SUBSTANCES: VANILLA & SUGAR], Allergens: Contains Wheat, Barley (Cereals s containing gluten), Milk & Soya., Manufactured on equipment that also processes products that contain Sesame."
+    },
+    "test15.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test16.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test17.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test18.jpeg": {
+        "status": "success",
+        "extracted_text": "INGREDIENTS: Wheat Flour (38%), Oat (25%), Vegetable Oil (Palm Oil), Sugar, Strawberry, Pieces (2.3%), Glucose Syrup, Leavening, Agents [Ammonium Bicarbonate (INS 503(i)), Sodium Bicarbonate (INS 500(ii))), Salt, Emulsifier [Soya Lecithin (INS 322(i))], Inulin, Flavourings (Contains Milk)."
+    },
+    "test19.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test20.jpeg": {
+        "status": "success",
+        "extracted_text": "Ingredients: Sugar, Fruit Pulp (25%) (Papaya 20.5%, Apple 4%, Strawberry 0.5%). Invert Sugar, Liquid, Glucose, Thickener (INS 440). Acidity Regulators (INS, 330, INS 331(ii), INS 296). Vitamin C (As Ascorbic c Acid, 0.04%), Flavour ( (Nature - Identical), Colour (INS 150d)."
+    },
+    "test21.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test22.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test23.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test24.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test25.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test26.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test27.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test28.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test29.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test30.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test31.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test32.jpeg": {
+        "status": "success",
+        "extracted_text": "PROPRIETARY FOOD (CAKE - 7.2.1), INGREDIENTS: SUGAR, BAA RO MWH  B N TN E EO T EN. 476), NATURAL, CHOCO DRIZZLE (5%) {SUGAR, HYDROGENATED VEGETABLE FAT (PALM), COCOA SOLIDS, EMULSIFIER (322(), (2.3%), REFINED SUNFLOWER, ARTIFICIAL (VANILLA 2 CHOCOLATE) FLAVOURING SUBSTANCES}, INVERT SYRUP, COCOA SOLIDS SYRUP, LIQUID SHORTENING, OIL, DEXTROSE, MILK SOLIDS, COLOURS [150c, 150d, 129, 102, 122, 132, 133], HIGH MALTOSE [322(), 471],  NATURE IDENTICAL & ARTIFICIAL, {EMULSIFIERS [477, 471, 322(i) & ANTIOXIDANT (304)}, EMULSIFIERS RAISING AGENTS (450(), 500(m)), CAKE GEL {EMULSIFIERS (471, FLAVOURING SUBSTANCES (VANILLA 8 CHOCOLATE TRUFFLE), (200, 282 & 202). CAKE MIX {THICKENERS (415, 1414), 475,477 & 491) & HUMECTANTS (1520, 422)},P (1100(i), (IODISED PRESERVATIVES SALT, STABILIZER (415), ACIDITY REGULATQR (33O)., (471), FLOUR TREA TMENT AGENT, EMULSIFIER"
+    },
+    "test33.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test34.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test35.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test36.jpeg": {
+        "status": "success",
+        "extracted_text": "Ingredients: : Cheese, emulsifying salts (452, 339, 331), iodized salt, class II preservatives (200, 234)., Allergen Information: Contains milk. AMUL CHEESE IS 100% VEGET"
+    }
+}

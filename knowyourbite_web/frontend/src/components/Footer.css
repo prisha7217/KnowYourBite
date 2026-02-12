@@ -1,0 +1,34 @@
+.footer {
+    margin-top: 80px;
+    padding: 32px 0;
+    border-top: 1px solid var(--border-subtle);
+    background: rgba(10, 14, 39, 0.6);
+}
+
+.footer__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.footer__brand {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.footer__accent {
+    color: var(--accent-green);
+}
+
+.footer__tagline {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+.footer__copy {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}

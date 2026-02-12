@@ -1,0 +1,174 @@
+{
+    "test1.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test2.jpeg": {
+        "status": "success",
+        "extracted_text": "GREDIENTS:Chocofiling(36%Sugar, Edible Vegetable Oil (Palm) CocooSolids,EmulsifierNS322EdibleComonSalf,VanilinFlavouRd, WhtFlourMaidaHydrogeaVegetableOilsSugarStarch, Mil Solids,InvertSyrupufter, CocoaSalids%LiquiGucasEdiblCoSa, Emulsifier(NS322),RaisingAgent-[INS500(ii),INS503(ii)],flavours."
+    },
+    "test3.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test4.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test5.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test6.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test7.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test8.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test9.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test10.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test11.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test12.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test13.jpeg": {
+        "status": "success",
+        "extracted_text": "Ingredients: Sugar, Edible Vegetable Oi (Palm Olein), Refined Wheat Flour, Cocoa, Powder, Cashew Nut (5%), Milk Powder, Whey Powder, Maltodextrin, Malt Extract, Tapioca Flour, Emulsifier (INS 322), Re Flour, lodized Salt, Caramel Colour (INS 150d)., Artificial Chocolate Flavour. Allergen n Information: Contains Wheat, Milk, Nuts, Soy."
+    },
+    "test14.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test15.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test16.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test17.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test18.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test19.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test20.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test21.jpeg": {
+        "status": "success",
+        "extracted_text": "Ingredients: Whole Grains 24%, (Millets 16.0% (Samal Flakes, Jowar, Flakes), Rolled Oats, Brown Rice, Flakes), Honey, Oats Powder, Almond Butter 11.6%, Seeds 10.5 %, (Sunflower, Chia), Dark Chocolate, Paste 7.5% (Sugar, Edible Vegetable), Fat, Cocoa Solids, Soy Lecithin &, Natural Vanilla). Fructo-, oligosacchrides, Date Paste, Date, Syrup, Cocoa Powder, Natural, Flavors (Chocolate, Rosemary, Extract), Gum Acacla."
+    },
+    "test22.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test23.jpeg": {
+        "status": "success",
+        "extracted_text": "FilChocolateIngredients-Centre Filling72%Peanuts 19% Sugar, InteresterifiedVegetable Fat, Liquid Glucose, Milk Solids, HgeVegetablO Cocoa Sols, Invert Sugar Huetant (42odise SalEmulfers (3 ) Favour Natueentcal and, nFlavouring Substances Milk Chocolate 28%Sugar, Cocoa Butter, Milk Solids (4%, Lactose, Cocoa Solids, Fractionated, Faers (442, 476), Flavours (Natural, Nature Identical and Artificial (Vanilla and Caramel) Flavouring Substances)., LTO COCOA PUTTED"
+    },
+    "test24.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test25.jpeg": {
+        "status": "success",
+        "extracted_text": "rdien,  S , lodised Sat, Yeast, Raising Agent (500(), Improver (1101()., Allergen Information: Contains Milk, Wheat, Sulphites, Soy."
+    },
+    "test26.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test27.jpeg": {
+        "status": "success",
+        "extracted_text": "Ingredients: Refined Wheat Flour (Maida), Edible Vegetable, Fat [Interesterified (Palm Oil & Palm Kernel Oil) & Fractionated, Palm OT] & Edible Vegetable Oil (Palm Oil), Sugar, Milk, Sods. Emulsifiers [INS 322(i) & INS 473], Leavening Agents, [NS 503() & INS 500(i)], Strawberry Powder (0.4%), Edible, Common Salt, Maitodextrin, Malt Extract (Barley), Hydrolysed, Vegetable Protein, Yeast, Flour Treatment AgentsINS, 1101) & INS 1100(ii), Y0ghurt Powder, Acidity Regulator, (INS 330) & Flavour Enhancers (INS 627 & INS 631)., CONTAINS PERMITTED NATURAL COLOURS (INS 162 &, INS 150a) & ADDED FLAVOURS [ARTIFICIAL FLAVOURING, SUBSTANCES: STRAWBERRY & YOGHURT]."
+    },
+    "test28.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test29.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test30.jpeg": {
+        "status": "success",
+        "extracted_text": "Ingredients: Water, Mik Solids (#11%), Sugar, Coco Solids (0.75%), Mineral (Calcium carbone, Emulsifiers (460(),466, 471), Flavours (Nature, Identical & Atcial (Vanil Flavouring Substanes), Stabilizers (15, 407), Sequestrant (339(i), odized, Salt, Mineral (Zinc Sulphate), Vitamin EAcetate), Vitamin A (Acetate), Vitamin D2(Ergocalciferol), Vitamin Thiamine Chloride Hydrochloride an, Vitamin B2 (Ribofilavin)"
+    },
+    "test31.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test32.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test33.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test34.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test35.jpeg": {
+        "status": "success",
+        "extracted_text": "INGREDIENTS: MULTIGRAIN FLOUR R MIX (57.5%), {WHEAT FLOUR (ATTA) (51.3%). RICE FLOUR R (3.1%), CORN MEAL (3. 1%)}, CAAAA CREME FILLING, [SUGAR, VEGETABLE OIL WAAA OLEIN). MILK, SOLIDS, CARAMELIZED SVOrR ANHYDROUS MILK, FAT, EMULSIFIER (INS 322()). COZIEEG SALT, FLAVOURS {ARTIFICIAL (CARAMEL) & NE, IDENTICAL (VANILLIN) COLOUR SNI 160a(iii))L, SUGAR, COCOA SOLIDS (2.2%), IODIZED SSAL, ANTIOXIDANT SNI) 307b), AIIWAN, ALLERGEN DECLARATION: CANNS WEL, SOY & MILK. MAY CONTAIN NUTS OAIO & BAEL"
+    },
+    "test36.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    }
+}

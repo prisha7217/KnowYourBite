@@ -1,0 +1,601 @@
+,INSNumber,Food Additive Name,Technical functions,Description,Source
+1,100,Curcumins,Colour,"Turmeric Curcumin is also very useful for the treatment of arthritis and the use as a natural painkiller without the side effects caused by anti inflammatory drugs.Turmeric is the crude extract, and curcumin is the purified compound from the root and stem of the Yellow root (Curcuma), which is a perennial plant of the ginger family. It can also be artificially produced.",
+2,100(i),Curcumin,Colour,"Turmeric Curcumin is also very useful for the treatment of arthritis and the use as a natural painkiller without the side effects caused by anti inflammatory drugs.Turmeric is the crude extract, and curcumin is the purified compound from the root and stem of the Yellow root (Curcuma), which is a perennial plant of the ginger family. It can also be artificially produced.",
+3,100(ii),Turmeric,Colour,"Turmeric Curcumin is also very useful for the treatment of arthritis and the use as a natural painkiller without the side effects caused by anti inflammatory drugs.Turmeric is the crude extract, and curcumin is the purified compound from the root and stem of the Yellow root (Curcuma), which is a perennial plant of the ginger family. It can also be artificially produced.",
+4,101,Riboflavins,Colour,"Riboflavin is yellow or orange-yellow in colour and in addition to being used as a food colouring it is also used to fortify some foods. Riboflavin also helps in the prevention or treatment of many types of eye disorders, including some cases of cataracts.It may assist bloodshot, itching or burning eyes and abnormal sensitivity to light.",
+5,101(i),Riboflavin,Colour,"Riboflavin is yellow or orange-yellow in colour and in addition to being used as a food colouring it is also used to fortify some foods. Riboflavin also helps in the prevention or treatment of many types of eye disorders, including some cases of cataracts.It may assist bloodshot, itching or burning eyes and abnormal sensitivity to light.",
+6,101(ii),"Riboflavin 5-phosphate, sodium",Colour,"Riboflavin is yellow or orange-yellow in colour and in addition to being used as a food colouring it is also used to fortify some foods. Riboflavin also helps in the prevention or treatment of many types of eye disorders, including some cases of cataracts.It may assist bloodshot, itching or burning eyes and abnormal sensitivity to light.",
+7,102,Tartrazine,Colour,"A synthetic yellow azo dye, Tartrazine appears to cause the most allergic and/or intolerance reactions of all the azo dyes, particularly amongst those with an aspirin intolerance and asthmatics.
+In conjunction with Benzoic Acid E210 Tartrazine appears to create an over-activity in children.",
+9,104,Quinoline yellow,Colour,"A synthetic 'coal tar' dye varying in colour between a dull yellow and greenish-yellow, prepared by sulphonating 2-(2-quinolyl) indan-1,3-dione, and the product Quinoline Yellow is essentially sodium salts of a mixture of disulphonates, monosulphonates and trisulphonates of the dione.The calcium and potassium salts may also be permitted.",
+10,107,Yellow 2G,Colour,"Used as a colorant to provide a yellow or orange hue to food products. It is a water-soluble azo dye. In many jurisdictions, the use of Yellow 2G has been restricted or delisted due to concerns regarding its safety and potential to cause allergic reactions, such as hives or asthma, particularly in individuals sensitive to aspirin.",
+11,110,Sunset yellow FCF,Colour,Also called Orange Yellow S .Has been linked to growth retardation and severe weight loss in animal tests and increased incidence of tumours in animals.Not recommended for consumption by children. Banned in Norway and Finland.,
+12,120,Carmines,Colour,"A natural red colour obtained by crushing of the female Dactilopius coccus, a cactus-dwelling insect indigenous to Central America. The Cochineal dye is expensive due to the sheer quantity of shells required to produce a small amount so is rarely used. Also called Carminic Acid or Carmines.The water soluble form is used in alcoholic drinks with calcium carmine, the insoluble form, being used in a wider variety of products. Together with ammonium carmine they can be found in alcoholic drinks, bakery products and toppings, biscuits, desserts, drinks, icings, pie fillings, some varieties of cheddar cheese, sauces and sweets.May cause allergic reactions Not recommended for consumptionby children.",
+13,121,Citrus red 2,Colour,"Citrus Red 2, Citrus Red No. 2, C.I. Solvent Red 80, or C.I. 12156 is an artificial dye. As a food dye, it has been permitted by the US Food and Drug Administration -FDA- since 1956 to color the skin of oranges. Citrus Red 2 is listed by the International Agency for Research on Cancer -IARC- as a group 2B carcinogen, a substance ""possibly carcinogenic to humans"". - Wikipedia",
+14,122,Azorubine / Carmoisine,Colour," It is a synthetic red colorant belonging to the group of azo dyes.It tends to cause allergic reactions in people especially in those allergic to aspirin, resulting in rashes and water retention and when it is consumed in combination with benzoates, it may induce hyperactivity in children. It may even worsen asthma condition.(1)",
+15,123,Amaranth,Colour,"Amaranth originally derived from the small herbaceous plant of the same name. It is a purplish-red (blackcurrant) synthetic coal tar or azo dye, Polycyclic Aromatic Hydrocarbon. It is used in dyeing and colour photography.Can provoke asthma, eczema and hyperactivity; All child bearing women should avoid it as it could cause birth defects",
+16,124,Ponceau 4R,Colour,"Ponceau 4R is an artificial red dye, synthetic coal tar and azo dye, carcinogen in animals, can produce bad reactions in asthmatics and people allergic to aspirin. Can also be known as Cochineal Red A.1 in 10,000 people are allergic to E 124.",
+17,125,Ponceau SX,Colour,"Scarlet GN, or C.I. Food Red 1, is a synthetic red azo dye historically used as a food colorant. It appears as a dark red powder or granule and was utilized for maintaining color in various food products. Due to health concerns, its use is restricted in many countries, including the European Union",
+18,127,Erythrosine,Colour,"A cherry-pink/red synthetic coal tar dye, Polycyclic Aromatic Hydrocarbon.Because food processing at temperatures above 200°c partly degrades Erythrosine, releasing iodide, there are fears that it could affect thyroid activity, can increase thyroid hormone levels and lead to hyperthyroidism, was shown to cause thyroid cancer in rats in a study in 1990.It is toxic to some strains of yeast cells and is also implicated in photo toxicity (a sensitivity to light).
+",
+19,128,Red 2G,Colour,"A synthetic red coal tar and azo dye, which is used particularly in meat products. The latter may contain sulphur dioxide and metabisulphite which normally have a bleaching effect, but Red 2G is relatively unaffected.
+
+
+
+There is evidence that Red 2G can be converted to aniline in the gut. Laboratory tests have shown that Aniline causes anaemia in rats, as it affects haemoglobin in red blood cells",https://www.cfs.gov.hk/english/programme/programme_rafs/programme_rafs_fa_02_10.html
+20,129,Allurared AC/Fast Red E,Colour,"Allura red is an artificial orange-red colour used in sweets, drinks and condiments, medications and cosmetics, synthetic; introduced in the early eighties to replace amaranth which was considered not safe due to conflicting test results.May have slightly less allergy/intolerance reaction by aspirin intolerant people and asthmatics than most of the azo dyes, although those with skin sensitivities should be care",https://www.linkedin.com/pulse/allura-red-ins129e129-common-food-dye-uncommon-risks-natfirstindia-uaigf/
+21,130,Manascorubin,Colour,"It is a pigment that can be used in the following media: acrylic, alkyd, casein, encaustic, fresco, gouache, linseed oil, tempera, pastel, and watercolor painting. It is used to dye unmordanted cotton and as a pigment in quality paints and enamels. As a food dye, it has number 130, but it is not approved for use in either the United States or the European Union",https://en.wikipedia.org/wiki/Indanthrone_blue
+22,131,Patent blue V,Colour,"Patent Blue V is a synthetic blue-violet coal tar dye used only moderately in the food industry.It is mainly used to colour the lymph vessels, and as a cardiovascular investigative dye. Patent Blue V is also used as an acid base indicator.Patent Blue V is not widely used, but can be found in Scotch eggs.Not recommended for consumption by children.",https://foodnetindia.in/patent-blue-vin-131/
+23,132,Indigotine,Colour,"Indigo Carmine is a blue synthetic coal tar dye, normally produced by a synthesis of indoxyl by fusion of sodium phenylglycinate in a mixture of caustic soda and sodamide.Best avoided by people with allergy reactions as it may cause skin sensitivity, a skin rash similar to nettle rash, itching, high blood pressure and breathing problems.",Safe under limited consumption
+24,133,Brilliant blue FCF,Colour,"The colouring can also be used in inks and as a fabric dye.
+E133 has been known to provoke allergic reaction (although this is thought to be rare) and is banned in France, Germany, Belgium, Switzerland, Sweden, Norway and Austria.
+","https://checklabels.com.au/additives-most-likely-to-cause-adverse-reactions/#:~:text=E133%20%E2%80%93%20Brilliant%20blue%20FCF,is%20deposited%20in%20the%20liver."
+25,140,Chlorophyll,Colour,"Chlorophyll's are the green colour occurs naturally in the cells of all plants and responsible for photosynthesis. A fairly unstable dye, which tends to fade easily.",Safe to consume
+26,141,Copper chlorophylls,Colour,"live colour, chlorophylls are extracted from plants, no adverse effects are known when used in foods.Typical products that include Chlorophyll's are preserved green fruits and vegetables, parsley sauce mixes, soups, ice cream, sweets, cheese, chewing gum.Excess can cause a sensitivity to light. Safe",Safe to consume
+27,141(i),"Chlorophyll copper complex,",Colour,"It is considered safe with no known side effects, though it is not recommended for individuals with diseases causing copper accumulation.",https://foodnetindia.in/chlorophylls-copper-complexesin-141i/
+28,141(ii),"Chlorophyll copper complex, sodiumand potassium Salts",Colour,"It is considered safe with no known side effects, though it is not recommended for individuals with diseases causing copper accumulation. Just further it is used when solubility is oil is needed",https://foodnetindia.in/chlorophylls-copper-complexesin-141i/
+29,142,Green S,Colour,"CI Acid green 50, CI Food green 4. Green colour, Green S is a synthetic coal tar triarylmethane derivative. Most times safe to consume people with allergy to aspirin must stay cautious",
+30,143,Fast green FCF,Colour,"known as Fast Green FCF or Food Green 3, is a synthetic triarylmethane food color used to provide a green shade to foods like ice creams, desserts, beverages, and canned peas. It is indeed subject to varying regulations, including bans in certain regions, and is linked to potential allergic reaction",https://ijirt.org/publishedpaper/IJIRT177956_PAPER.pdf
+31,150a,Caramel I-plain,Colour,"Plain Caramel is a dark brown colour made from sucrose in the presence of ammonia, ammonium sulphate, sulphur dioxide or sodium hydroxide.Hyperactive Children Support Group (HACSG) (Canada)The HACSG* recommends to avoid it as it can cause hyperactivity. Some caramels may damage genes, slow down growth, cause enlargement of the intestines and kidneys and may destroy vitamin B.Not recommended for consumption by children.",Group closed In 2024 so no linked source
+32,150b,Caramel II â€“ caustic sulphite process,Colour,This one is sulfite caramel and it’s recommended that asthmatics should avoid due to it being in the presence of sulfite compounds.,
+34,150d,"Caramel IV-ammonia sulphiteProcess",Colour,This caramel is sulfite ammonia caramel.  It’s the worst one out of the lot because it’s the whole shabang!  Basically mix all the caramels together and you’ve got IV (sort of).  ALL the potential side effects from all the caramels can be found in caramel colour IV or 150d.,"https://additivefreelifestyle.com/lessons/wednesday-caramel-i-ii-iii-or-iv/#:~:text=Caramel%20Colour%20III%20or%20150c,methylimidazole%20(4%2DMeI)."
+35,151,Brilliant black PN,Colour,"CI Food Black 1. Brilliant Black BN is a synthetic colour and an azo coal tar derivative. A highly toxic additive with many side effects.Many of these dyes are discharged into the environment, like rivers and therefore can find their way into animals and ultimately humans. Also known as Black PN","https://infocons.org/blog/2024/06/03/e151-brilliant-black-bn/#:~:text=Some%20studies%20suggest%20that%20E151,colorants%20and%20hyperactivity%20in%20children."
+36,152,Carbon black (hydrocarbon),Colour,No Information found ,
+37,153,Vegetable carbon,Colour, Black colouring which may be prepared from animal charcoal or vegetable sources. The commercial source is mainly from plant material,"https://infocons.org/blog/2024/06/04/e153-vegetable-carbon/#:~:text=Contraindications%20and%20risks,lower%20and%20present%20minimal%20risk."
+38,154,Brown FK,Colour,"E154 is a food additive approved by the European Union (EU). It is used as a synthetic colouring agent in food and drink products.
+
+The common name for E154 is Brown FK, but it may also be referred to as Kipper Brown.
+
+E154 is a brown food colouring. It is a mixture of azo dyes, which is highly soluble in water. E154 tends to be used on fish to keep the flesh a ""healthy-looking"" colour, even after cooking.
+
+E154 has been found to exacerbate asthma and, when taken in combination with benzoates, may induce hyperactivity in children. Individuals with intolerance to salicylates may also find that they are intolerant to E154, due to the colouring being an azo dye.
+
+E154 is banned in the United States.",https://www.ivyroses.com/Define/E154
+39,155,Brown HT,Colour,"Brown HT belongs to the azo dyes and in very rare individual cases can cause allergic skin reactions in sensitive people, such as rash, eczema, or hives, and it can also lead to shortness of breath and asthma-like attack ,E155 makes pastries and desserts look brown and therefore chocolaty. In addition, seasonings are often colored with it. In the United States of America, this dye is banned.",
+40,160a,Carotenes,Colour,"Carrots, green leafy vegetables and tomatoes are very good sources of natural carotene which is chemically extracted and is comprised of a mixture of beta-, alpha- and gamma-carotene.Natural carotene, an orange-yellow colouring, contains mainly beta-carotenes which has vitamin A as its natural degradation product. This, however, is converted into Vitamin A in the liver. Carotene colouring fades on exposure to light.",Natural Extract Safe to consume
+41,160a(i),Beta-carotene (synthetic),Colour,"Can be commercially manufactured in the laboratory but beta-carotene, with some alpha-carotene and gamma-carotene present, is normally extracted from carrots and other yellow or orange fruits and vegetables with hexane.Extraction with Hexane is should be cautious.",
+42,160a(ii),Natural extracts,Colour,Natural Produce ,Safe To consume
+43,160b,Annatto extracts,Colour,"Annatto extract, like all carotenoids, is generally considered healthy. Studies show that E160b can cause skin reactions, such as eczema and hives, or asthma attacks in very sensitive allergy sufferers.",https://food-detektiv.de/en/additives/?enummer=Annatto%20bixin
+44,160c,Paprika Oleoresins,Colour,"E160c, commonly known as Paprika Extract or Paprika Oleoresin, is a natural, oil-soluble food coloring and flavoring agent derived from dried and ground red peppers (Capsicum annuum). E160c is derived from a natural source (peppers). However, in extreme cases, it may cause irritation to the eyes, and consumption of very high amounts might temporarily affect taste buds. It is generally considered a safe, natural alternative to synthetic dyes. ",
+45,160d,Lycopene,Colour,"ycopene, is a natural red carotenoid pigment extracted primarily from tomatoes, used as a food coloring agent and antioxidant. It provides a bright red-to-pink color to foods, including soups, sauces, and beverages, and is considered safe for consumption, although it has no vitamin A activit",Safe to consume
+46,160e,Beta-apo-carotental,Colour,"An orange to red colour, normally synthetic when used as a food colour, although it occurs naturally in oranges and tangerines. It is a carotenoid found in spinach and citrus fruits.Like other carotenoids, apocarotenal plays a role as a precursor of vitamin A, even though it has 50% less pro-vitamin A activity than beta-carotene.",Safe to consume 
+47,160f,"Beta-apo-8-carotenic acid, methyl or
+ethyl ester",Colour,"An orange to red colour, normally synthetic when used as a food colour, although it occurs naturally in oranges and tangerines. It is a carotenoid found in spinach and citrus fruits.Like other carotenoids, apocarotenal plays a role as a precursor of vitamin A, even though it has 50% less pro-vitamin A activity than beta-carotene.",Safe to consume
+48,161a,Flavoxanthin,Colour,"The E161 group are Xanthophylls, (from the Greek, Xanthos - yellow). They are yellow pigments, although E161g is more orange, and related to carotene. Extracted using the solvent hexane they normally contain other source plant material.",https://agri.najah.edu/media/filer_public/6e/ea/6eea1877-67b8-4687-870e-5545ea6da141/guide_to_food_additives_-_e-numbers.pdf
+49,161b,Lutein,Colour,"utein can be obtained from the same sources and at the same time as Chlorophyll, E140, and is often used in poultry feed to enhance the colour of egg yolks (see also E160c).",
+50,161c,Krytoxanthin,Colour,"The dyes of the paprika extract, capsanthin and capsarubin, are considered harmless for most people. However, numerous studies show that paprika components and thus also the dye paprika extract can lead to skin reactions, such as eczema and hives, or asthma attacks in some hypersensitive allergy sufferers. ",https://food-detektiv.de/en/additives/?enummer=160c#ergebnis
+51,161d,Rubixanthin,Colour,,
+52,161e,Violoxanthin,Colour,,
+53,161f,Rhodoxanthin,Colour,,
+54,161g,Canthaxanthin,Colour,"Canthaxanthin is also available in some mushrooms, crustaceans and fish, so vegetarians beware, but it is normally obtained commercially from beta-carotene.",
+55,162,Beet red,Colour,"Beetroot Red is a deep red/purple natural extract from beetroot, the principle compound of which is beta-d-glucopyranoside of betanidine.Fairly unstable in many processes and can impart an earthy taste.",
+56,163,Anthocyanins,Colour,"Natural water soluble plant pigments, present in the cell sap, which imparts the red or blue colours in flowers, fruits and vegetables.
+
+
+
+Commercially available anthocyanins are normally extracted from grape skins or red cabbage using water, methanol or ethanol.
+
+
+
+The colour is pH dependant, ranging from an intense red in acid conditions turning bluer as the pH rises. (This makes anthocyanins unsuitable for meat products as they are a purple/blue colour at the pH of meat)",
+57,163(i),Anthocyanins,Colour,,
+58,163(ii),Anthocyanins,Colour,,
+59,163(iii),Blackcurrant extract,Colour,,
+60,164,Gardenia yellow,Colour,a natural food colorant derived from saffron (containing crocetin or crocin). It is primarily used to provide a yellow-orange hue to food products.,
+61,166,Sandalwood,Colour,"INS 166) is a versatile, generally safe food additive used as an acidity regulator and preservative. It helps control the acidity levels in foods and prevents microbial spoilage, commonly utilized in dairy products, sauces, and processed foods. It is often permitted under good manufacturing practices (GMP). ",
+62,170,Calcium carbonates,"Surface colourant, anticaking agent,stabilizer","calcium carbonate, a widely used, natural, white powder additive (E 170) serving as a colorant, stabilizer, anti-caking agent, and acidity regulator in foods like candies, chewing gum, and fortified products. It is generally recognized as safe, derived from minerals, and adds calcium, but may not always be vegan. ",
+63,170(i),Calcium carbonate,anticaking agent," Calcium Carbonate (\(CaCO_{3}\)), a common, safe, and white mineral additive used as an acidity regulator, anti-caking agent, stabilizer, and white pigment (color). It is widely used in confectionery, bakery products, and as a dietary calcium supplement. It is generally recognized as safe (GRAS",
+64,170(ii),Calcium hydrogen carbonate,anticaking agent,"INS 170(ii) is Calcium Hydrogen Carbonate, sometimes referred to as acidic calcium carbonate.It is considered harmless with no known significant side effects. ",
+65,171,Titanium dioxide,Colour,"Titanium dioxide may be used in food to give opacity. The manufacture of paint constitutes the major use of titanium dioxide European Food Safety Authority (EFSA) declared it no longer safe due to concerns over genotoxicity—the potential to damage DNA. While banned in the EU, its regulatory status varies globally",https://www.efsa.europa.eu/en/news/titanium-dioxide-e171-no-longer-considered-safe-when-used-food-additive
+66,172,Iron oxides,Colour,Iron(III) oxide is also used as a major source of elemental iron in industry. Alpha-iron(III) oxide has the corundum structure.They are natural occurring minerals and are generally regarded as safe. Other names for iron oxidation are rust,
+67,172(i),"Iron oxide, black",Colour,Iron(III) oxide is also used as a major source of elemental iron in industry. Alpha-iron(III) oxide has the corundum structure.They are natural occurring minerals and are generally regarded as safe. Other names for iron oxidation are rust,
+68,172(ii),"Iron oxide, red",Colour,Iron(III) oxide is also used as a major source of elemental iron in industry. Alpha-iron(III) oxide has the corundum structure.They are natural occurring minerals and are generally regarded as safe. Other names for iron oxidation are rust,
+69,172(iii),"Iron oxide, yellow",Colour,Iron(III) oxide is also used as a major source of elemental iron in industry. Alpha-iron(III) oxide has the corundum structure.They are natural occurring minerals and are generally regarded as safe. Other names for iron oxidation are rust,
+70,173,Aluminium,Colour," Aluminum, a metallic food coloring additive used primarily for external decoration on confectionery and cakes. It provides a silver-metallic appearance. Due to potential health risks, including links to neurotoxicity and kidney disorders, it is prohibited in certain countries and advised to be avoided. ",
+71,174,Silver,Colour,"As a food additive it is used solely for external decoration where it can be found on chocolate confectionery, in the covering of dragées and the decoration of sugar-coated flour confectionery.Silver is highly coveted, especially colloidal silver, which before the advent of antibiotics was known to kill nearly all viruses and bacterial infections.",
+72,175,Gold,Colour,"As a food additive, Gold is used solely for external decoration where it can be found on chocolate confectionery, in the covering of dragées and the decoration of sugar-coated flour confectionery.Chemically, gold is very inactive and therefore virtually harmless, however as there is no dietary requirement it is maybe best avoided",
+73,180,Lithol rubine BK,Colour,"Litholrubine BK, as a pigment rubine is a reddish coloured azo dye, used solely for colouring cheese rind.May affect people who suffer from asthma, rhinitis or the skin disease urticaria.",
+74,181,"Tannins, food grade","Colour, emulsifier, stabilizer, thickener","Tannins), is a food additive used primarily as a stabilizer, thickener, and clarifying agent, particularly in alcoholic beverages. It is a natural, astringent polyphenol derived from plants, designed to clarify wine and beer by binding to proteins. ",
+75,182,Orchil,Colour," D-Mannitol), a sugar alcohol (polyol) used primarily as a sweetener, anti-caking agent, and bulking agent in food products. It is commonly found in chewing gum, candies, and confectionery, known for its low caloric value, cooling effect, and resistance to absorbing moisture. ",
+76,200,Sorbic acid,Preservative,"a widely used Class II preservative that prevents mold, yeast, and fungal growth in foods. It is a colorless, organic compound frequently applied to cheeses, wine, bakery goods, sauces, and dried fruits to extend shelf life. ",
+77,201,Sodium sorbate,Preservative,"Sodium Sorbate, a chemical preservative used to inhibit mould and yeast growth in foods. As a salt of sorbic acid, it is commonly utilized in dairy products, dried fruits, and processed fish products",
+78,202,Potassium sorbate,Preservative,"Potassium Sorbate, a widely used preservative (E202) that prevents mold, yeast, and fungi growth in foods, drinks, cosmetics, and pharmaceuticals, found in items like juices, sauces, cheeses, and baked goods to extend shelf life by inhibiting microbial growth. It's a safe, tasteless, odorless salt, derived from sorbic acid, generally recognized as low toxicity, though some skin irritation can occur.",
+79,203,Calcium sorbate,Preservative," Calcium Sorbate is an anti fungal and antibacterial preservative, manufactured by neutralisation of Sorbic Acid",
+80,209,Heptyl p-hydroxybenzoate,Preservative,"Food preserved with INS 209 substances is extremely toxic to cats. Food scraps containing this additive must therefore not be fed to them.Heptylparaben has the INS number 209 according to the International Numbering System (INS), but no official E-number. The substance is banned in the European Union, Switzerland and Canada, but permitted in the USA.",
+81,210,Benzoic acid,Preservative,"Benzoic acid (E210) and other benzoates (E211 to E215, E218 and E219) are used as food preservatives to stop yeasts and moulds growing. They are most commonly used in soft drinks. They can also be found naturally in fruit and honey.Benzoates could make the symptoms of asthma and eczema worse in children who already have these conditions.",https://foodadditives.net/preservatives/benzoic-acid/
+82,211,Sodium benzoate,Preservative,"Can be found in many oral medications.People who suffer from asthma, aspirin sensitivity or the skin disease urticaria may have allergic reactions and/or find their symptoms become worse following consumption of benzoic acid, particularly in combination with tartrazine E102.Sodium Benzoate is used as a preservative, both antibacterial and anti fungal but effective in only slightly acid environments. Also used as an antiseptic, as a food preservative and to disguise the taste of poor quality food.",
+83,212,Potassium benzoate,Preservative,"Potassium Benzoate is used as a preservative, both antibacterial and anti fungal but effective in only slightly acid environments. Also used as an antiseptic, as a food preservative and to disguise the taste of poor quality food.Can be found in many oral medications.People who suffer from asthma, aspirin sensitivity or the skin disease urticaria may have allergic reactions and/or find their symptoms become worse following consumption of benzoic acid, particularly in combination with tartrazine E102.",
+84,213,Calcium Benzoate,Preservative,"Calcium Benzoate is used as a preservative, both antibacterial and anti fungal but effective in only slightly acid environments. Also used as an antiseptic, as a food preservative and to disguise the taste of poor quality food.Can be found in many oral medications.People who suffer from asthma, aspirin sensitivity or the skin disease urticaria may have allergic reactions and/or find their symptoms become worse following consumption of benzoic acid, particularly in combination with tartrazine E102.",
+85,214,Ethyl p-hydroxybenzoate,Preservative,"INS 214, or Ethyl p-hydroxybenzoate (Ethylparaben), is a synthetic preservative commonly used in cosmetics, pharmaceuticals, and some food products to inhibit the growth of bacteria and mold. It is a member of the paraben family and is considered a potential allergen.While Ethylparaben is known for having a relatively low incidence of allergic reactions compared to other preservatives when used on intact skin, it can act as a skin allergen, especially in individuals with sensitive skin.",
+86,215,Sodium ethyl p-hydroxybenzoate,Preservative,"INS 215, also known as Sodium ethyl p-hydroxybenzoate (or Sodium ethylparaben), is a preservative commonly used in food, cosmetics, and pharmaceuticals. It belongs to the paraben family, which is recognized as a standardized chemical allergen and a potential skin sensitizer. Parabens (including E215/INS 215) can cause allergic contact dermatitis, especially when applied to damaged or broken skin.",
+87,216,Propyl p-hydroxybenzoate,Preservative,"216 is chemically synthesized and considered safe in certain concentrations by most health organizations around the world, including the European Food Safety Authority (EFSA). However, there is some controversy surrounding its use due to potential estrogen-like effects and health impacts.",
+88,217,Sodium propyl p-hydroxybenzoate,Preservative,"In very rare cases, benzoic acid-containing PHB esters can trigger allergic reactions in the form of asthma attacks or allergic rhinitis. Food preserved with these substances is extremely toxic to cats. Food scraps containing this additive must therefore not be fed to them. PHB esters have been suspected for some time to be so-called endocrine active substances. They exert a hormone-like, estrogenic effect in the body.However, the most likely cause of this is intake via cosmetic products. Whether they are causally involved in the development of the tumors is still unclear.",
+89,218,Methyl p-hydroxybenzoate,Preservative,"INS 218 (Methyl p-hydroxybenzoate) and E214 (Ethyl p-hydroxybenzoate) are paraben-based preservatives known to cause allergic reactions, primarily contact dermatitis. While they are generally recognized as safe (GRAS) in low concentrations by regulatory bodies for food and cosmetics, they are recognized as potential allergens, especially for individuals with skin sensitivities.",
+90,219,Sodium methyl p-hydroxybenzoate,Preservative,"INS 219 (Sodium Methyl p-hydroxybenzoate) and ethyl p-hydroxybenzoate (E214/E215) are synthetic preservatives belonging to the paraben family. While generally recognized as safe within regulated limits, they are known to be potential allergens and sensitizers in certain individuals. ",
+91,220,Sulphur dioxide,"Preservative, antioxidant","hose who frequently eat ready-made meals consume large amounts of these sulfur additives: According to a study by the EU Commission on the use of additives, adults consume up to 2.6 times and children even up to 12 times the acceptable daily intake. This is no wonder, because sulphur dioxide and sulphites are approved as preservatives for 61 food groups throughout Europe. Especially in potato products, such as powdered purees or hash browns, where they prevent the potatoes from turning brown. For some years now, wine labels have had to indicate the sulphur dioxide content. With some wines, the daily acceptable intake of a maximum of 0.7 milligrams per kilogram of body weight is exceeded after one to two glasses. At the maximum permitted amount of 450 milligrams per kilogram for hamburger meat, the permissible daily dose for a 70-kilogram person (49 milligrams) is already exceeded by a single 125-gram meat patty, a child with 15 kilograms has more than four times the daily dose (10.5 milligrams).",
+92,221,Sodium sulphite,"Preservative, antioxidant","INS 221, or Sodium Sulfite, is a commonly used food preservative (often listed as E221 in Europe) known to cause significant allergic-type reactions in sensitive individuals. As a sulfite, it is a key trigger for asthma, hives, skin irritation, headaches, and nausea. It is primarily found in processed foods to prevent discoloration. ",
+93,222,Sodium hydrogen sulphite,"Preservative, antioxidant","Preservatives have been associated with intolerances, particularly among people with asthma. Sulfites (including sodium bisulphite (222), sodium metabisulphite (223) and potassium bisulphite (228)) found in wine, beer and dried fruit, are known to trigger asthmatic episodes and cause migraines in people who are sensitive to them.",
+94,223,Sodium metabisulphite,"Preservative, bleaching agent, antioxidant","INS 223 (Sodium Metabisulfite) is a commonly used sulfite preservative and antioxidant that triggers allergic-type reactions, particularly in sensitive individuals and asthmatics. It can cause respiratory distress (wheezing, asthma), skin irritation (hives, eczema), and severe reactions like anaphylaxis. Common sources include wine, dried fruits, shrimp, and processed potatoes. ",
+95,224,Potassium metabisulphite,"Preservative, antioxidant","INS 224, or Potassium metabisulphite, is a widely used preservative and antioxidant in wine, fruit juices, and dried fruits. As a source of sulphur dioxide, it is a known allergen that can cause severe reactions, including asthma, headaches, and respiratory issues, in sensitive individuals or those with sulfite sensitivity. ",
+96,225,Potassium sulphite,"Preservative, antioxidant","INS 225, or Potassium Sulphite, is a food preservative and antioxidant that acts as a sulphiting agent, which is a recognized food allergen. It is primarily used to prevent spoilage and browning in beverages (wine, beer, juice) and dried foods. Sensitive individuals may experience allergic-type reactions, including asthma attacks, hives, and gastrointestinal issues. ",
+97,226,Calcium sulphite,"Preservative, antioxidant","Over exposure to sulphites in food may cause an asthmatic attack, or cause gastric irritation, low blood pressure and anaphylactic shock.Not recommended for consumption by children.Not permitted in Australia.",
+98,227,Calcium hydrogen sulphite,"Preservative, antioxidant","INS 227, or Calcium bisulphite (also known as Calcium hydrogen sulfite), is a food additive used primarily as a Class II preservative and antioxidant. It acts as a sulfite, inhibiting the growth of microorganisms and preventing browning in various food products. Allergic Reactions: It can trigger sulfite-induced asthma, bronchial constriction, skin irritation (hives), and headaches.
+Sensitive Groups: Individuals with asthma or sensitivity to sulfur compounds should avoid or minimize consumption of foods containing INS 227.
+Nutritional Impact: Sulfites can destroy Vitamin B1 (thiamine). ",
+99,228,Potassium bisulphate,"Preservative, antioxidant","INS 228, known as Potassium Bisulphite (or potassium hydrogen sulphite), is a food additive permitted by the Food Safety and Standards Authority of India (FSSAI) primarily for its preservative and antioxidant properties. It is often used to prevent browning and microbial spoilage in food products. Allergen Warning: Sulphites can trigger allergic reactions (asthma, skin rashes) in sensitive individuals.Labeling: Products containing sulphites must be clearly labeled to inform consumers of their presence.
+Not for Vitamin B1: It should not be used in foods rich in Vitamin B1 (thiamine) as it can destroy the vitamin. ",
+100,230,Diphenyl,Preservative,"Category: Class II Preservative
+Primary Use: Diphenyl is primarily used as a post-harvest preservative on the rind or skin of citrus fruits (such as oranges, lemons, and grapefruit) to prevent mold growth during transport and storage.Well it is not for consumption . So wash product thoroughly before use.",
+101,231,Ortho-phenylphenol,Preservative,"INS 231 refers to Ortho-phenylphenol (sometimes listed with its sodium salt, INS 232, Sodium ortho-phenylphenate), a preservative used primarily as a surface-treatment agent on fruits and vegetables. Under FSSAI regulations, this additive is categorized as a preservative to prevent microbial growth during storage and transport. ",
+102,232,Sodium o-phenylphenol,Preservative,"INS 232, commonly known as Sodium ortho-phenylphenate (or Sodium o-phenylphenol), is a food preservative often used in India to treat the surface of citrus fruits. It acts as an antifungal agent to prevent mold and extend shelf life.  Some studies suggest that high-dose, long-term exposure to ortho-phenylphenol may cause bladder damage in male rats, but it is not conclusively classified as a carcinogen to humans at regulated, low levels.
+Safety Advice: It is generally recommended to wash citrus fruit thoroughly before eating, particularly if the peel is to be used for zest. ",
+103,233,Thiabendazole,Preservative,"INS 233, also known as Thiabendazole (or Tiabendazole), is a food additive used primarily as a preservative and fungicide. Under the International Numbering System (INS), it is designated as a preservative, specifically for surface treatment of fruits and vegetables. While used globally as a post-harvest fungicide, its approval as a direct food additive varies. For instance, it is not approved as a direct food additive in the EU, Australia, and New Zealand.
+Toxicity: In large doses, it is toxic. However, as a surface coating on fruits, the residue levels are typically kept very low (regulated in parts per million).",
+104,234,Nisin,Preservative,"Nisin is a natural anti microbial agent, derived from controlled fermentation of the naturally occurring bacteria Streptococcus lactis, found in milk.It is used as a preservative in heat processed and low pH foods. Nisin cannot be artificially synthesised, so Streptococcus lactis is 'farmed' to synthesise the nisin.",
+105,235,Pimaricin (natamycin),Preservative,"INS 235, commonly known as Natamycin (or Pimaricin), is a natural, broad-spectrum antifungal food preservative produced by the fermentation of the bacterium Streptomyces natalensis. It is widely used to prevent the growth of mold and yeast on the surface of foods, primarily dairy and meat productsWhile generally safe, very rare cases of allergic reactions have been reported, such as swelling or gastrointestinal issues, specifically in people allergic to ""mycin"" antibiotics.
+Sensitive Individuals: People with mold allergies may want to avoid it.",
+106,236,Formic acid,Preservative,,
+107,237,Sodium formate,Preservative,,
+108,238,Calcium formate,Preservative,,
+109,239,Hexamethylene tetramine,Preservative,"INS 239, scientifically known as Hexamethylene tetramine (or Methenamine), is a synthetic food preservative.While permitted in limited quantities, high concentrations have significant side effects. However, these levels are rarely reached in food due to the bitter taste it imparts.While not a common food allergen, some individuals might experience skin rashes or gastrointestinal discomfort due to sensitivity. ",
+110,240,Formaldehyde,Preservative,"INS 240 corresponds to Formaldehyde (or Methyl or Propyl parahydroxybenzoates in some international contexts, but in the context of food adulteration/safety in India, it is often associated with Formaldehyde). While primarily known as a toxic adulterant/preservative, it is strongly associated with adverse health effects and allergic-type reactions,, often showing up in contaminated food rather than as a labeled additive. Banned as Food additive in Europe and USA",
+111,241,Gum guaicum,Preservative,INS 241 is listed as Gum guaiac (or Gum guaicum) and is sometimes marketed as a food preservative/antioxidant. No allergens as such found .,
+112,242,Dimethyl dicarbonate,Preservative,"INS 242, also known as Dimethyl dicarbonate (DMDC) or by its trade name Velcorin, is a synthetic preservative and cold sterilization agent primarily used in beverages",
+113,249,Potassium nitrite,"Preservative, colour fixative","INS 249, or Potassium Nitrite (\(KNO_{2}\)), is a food additive primarily used as a preservative and color fixative in cured meats and cheeses.Excessive ingestion may result in such high concentrations of nitrites in the bloodstream that reduced concentrations of oxygen are carried by haemoglobin in red blood cells, resulting in shortness of breath, dizziness and headaches. Nitrites may also form nitrosamines in the stomach, thought to be carcinogenic agents.Not recommended for consumption by children. Not permitted in foods for infant and young children. Also called: nitrous acid potassium salt.",
+114,250,Sodium nitrite,"Preservative, colour fixative","Sodium nitrite and nitrate in processed meats have been linked to cancer by the World Health Organization, and the International Agency for Research on Cancer has classified processed meat as “probably carcinogenic to humans.” Studies show that consuming nitrites and nitrates may also cause hypertension and reproductive toxicity. ","https://www.ewg.org/news-insights/news/2024/09/what-are-sodium-nitrite-and-sodium-nitrate#:~:text=Although%20the%20Food%20and%20Drug,neurological%20diseases%20and%20heart%20diseases."
+115,251,Sodium nitrate,"Preservative, colour fixative","Nitrates are also used as fertilisers, and leach into watercourses, then subsequently into our drinking water.Not recommended for consumption by children. Not permitted in foods for infant and young children.When heated or in the presence of amino acids, nitrates can convert into nitrites and then into nitrosamines, which are suspected of being carcinogenic (linked to stomach and colorectal cancer).",
+116,252,Potassium nitrate,"Preservative, colour fixative","Acts as a preservative against microorganisms (notably Clostridium botulinum) and as a color fixative, giving cured meats a pinkish-red color instead of grey.Some studies link high, regular consumption of nitrate-preserved meats to a higher risk of Alzheimer’s, diabetes, and Parkinson’s disease.",
+117,260,"Acetic acid, glacial","Preservative, acidity regulator","It acts primarily as an acidity regulator and preservative. It is considered safe in the low doses used in food, though it is not typically permitted in infant foods.",
+118,261,Potassium acetates,"Preservative, acidity regulator"," is a food additive primarily used as a preservative, acidity regulator, and flavor enhancer.t is generally not permitted in foods intended for infants and young children.
+Health Precautions: Individuals with kidney diseases or on potassium-restricted diets should be cautious, as excessive intake may cause hyperkalemia (high potassium levels in the blood). ",
+119,261(i),Potassium acetate,"Preservative, acidity regulator"," is a food additive primarily used as a preservative, acidity regulator, and flavor enhancer.t is generally not permitted in foods intended for infants and young children.
+Health Precautions: Individuals with kidney diseases or on potassium-restricted diets should be cautious, as excessive intake may cause hyperkalemia (high potassium levels in the blood). ",
+120,261(ii),Potassium diacetate,"Preservative, acidity regulator"," is a food additive primarily used as a preservative, acidity regulator, and flavor enhancer.t is generally not permitted in foods intended for infants and young children.
+Health Precautions: Individuals with kidney diseases or on potassium-restricted diets should be cautious, as excessive intake may cause hyperkalemia (high potassium levels in the blood). ",
+121,262,Sodium acetates,"Preservative, acidity regulator,Sequestrant","While rare, some individuals may have sensitivities to this additive. Excessive consumption can contribute to increased total sodium intake, which is a concern for individuals with hypertension or heart conditions. INS 262, known as Sodium Acetate/Sodium Diacetate, is a widely used food additive in India and internationally. It is primarily used as a preservative, pH regulator, and flavoring agent (providing a salt-and-vinegar taste). It is generally considered safe for consumption within recommended, regulated levels. ",
+122,262(i),Sodium acetate,"Preservative, acidity regulator,Sequestrant","While rare, some individuals may have sensitivities to this additive. Excessive consumption can contribute to increased total sodium intake, which is a concern for individuals with hypertension or heart conditions. INS 262, known as Sodium Acetate/Sodium Diacetate, is a widely used food additive in India and internationally. It is primarily used as a preservative, pH regulator, and flavoring agent (providing a salt-and-vinegar taste). It is generally considered safe for consumption within recommended, regulated levels. ",
+123,262(ii),Sodium diacetate,"Preservative, acidity regulator,Sequestrant","While rare, some individuals may have sensitivities to this additive. Excessive consumption can contribute to increased total sodium intake, which is a concern for individuals with hypertension or heart conditions. INS 262, known as Sodium Acetate/Sodium Diacetate, is a widely used food additive in India and internationally. It is primarily used as a preservative, pH regulator, and flavoring agent (providing a salt-and-vinegar taste). It is generally considered safe for consumption within recommended, regulated levels. ",
+124,263,Calcium acetate,"Preservative, stabilizer, acidity Regulator","  It acts as a preservative (inhibiting mold and bacteria, especially in bakery products), a firming agent (keeping canned fruits/vegetables crisp), and a buffering agent to maintain pH levels.High, excessive intake can lead to hypercalcemia (excess calcium in the blood), causing issues like kidney stones or impaired kidney function.
+Infant Food: It is generally not permitted for use in infant foods. ",
+125,264,Ammonium acetate,Acidity regulator,"NS 264, or Ammonium Acetate, is a food additive used primarily as an acidity regulator and preservative, specifically recognized within the acetate group (INS 260–269).it is less common in direct food consumption compared to other acetates (like Sodium Acetate or Calcium Acetate) and may have stricter, limited,",
+126,265,Dehydroacetic acid,Preservative,"NS 264, or Ammonium Acetate, is a food additive used primarily as an acidity regulator and preservative, specifically recognized within the acetate group (INS 260–269).it is less common in direct food consumption compared to other acetates (like Sodium Acetate or Calcium Acetate) and may have stricter, limited,",
+127,266,Sodium dehydroacetate,Preservative,"NS 266, or Ammonium Acetate, is a food additive used primarily as an acidity regulator and preservative, specifically recognized within the acetate group (INS 260–269).it is less common in direct food consumption compared to other acetates (like Sodium Acetate or Calcium Acetate) and may have stricter, limited,",
+128,270,"Lactic acid (L-, Dâ€”and Dl-)",Acidity regulator,"Lactic acid itself is not typically classified as a major food allergen.
+Source Sensitivity: While often derived from corn or sugar beets, it can be produced through the fermentation of whey (milk). Individuals with severe dairy allergies should verify if the lactic acid is dairy-derived, as it may cause sensitivities.
+Metabolic Conditions: Individuals with rare conditions such as metabolic acidosis should monitor their intake. ",
+129,280,Propionic acid,Preservative,"Acts as a preservative (fungistatic) that inhibits molds and some bacteria in food.All propionates are thought to be linked with migraine headaches; propionates occur naturally in fermented foods, human perspiration and ruminants digestive tract.
+",
+130,281,Sodium propionate,Preservative,"While generally safe, high concentrations can cause a slightly bitter taste. In rare cases, some individuals may be sensitive to propionates. Some studies suggest that in rare cases, propionates might cause sensitivity, and high consumption has been linked to potential metabolic issues in some studies, but it is not classified as a common food allergen. ",
+131,282,Calcium propionate,Preservative," It is primarily used to prevent mold and bacterial growth in baked goods, dairy products, and processed meats. While it is generally recognized as safe (GRAS), it has been associated with rare side effects. It is generally safe for kids . The study done 2002 suggest  calcium propionate may cause irritability, restlessness, inattention and sleep disturbance in some children in healthy foods consumed daily.",https://www.ncbi.nlm.nih.gov/pubmed/12173999
+132,283,Potassium propionate,Preservative,"INS 283, known as Potassium Propionate, is a food preservative commonly used to inhibit mold and bacterial growth in baked goods and dairy products. It is widely considered safe, but has minor, rare allergy risks.While rare, some people may experience mild allergic reactions, such as skin irritation or digestive discomfort. Some studies have suggested a potential, though unconfirmed, link to irritability or hyperactivity in children.",
+,284,Boric acid ,Preservative,It is not explicitly banned in India as Food additive but in most of countries it banned for human consumption ,
+133,290,Carbon dioxide,"Carbonating agent, Packing agent","While rare, some people may experience mild allergic reactions, such as skin irritation or digestive discomfort. Some studies have suggested a potential, though unconfirmed, link to irritability or hyperactivity in children.Excessive consumption is not recommended for people with severe stomach or gastrointestinal conditions. ",
+134,291,Malic acid(DL-L-),"Acidity regulator , falvourin agent","Commercial Malic acid is usually a mixture of the two types, synthesised by heating malic acid with dilute sulphuric acid, under pressurreFound naturally in many fruits and vegetables, especially apples. Commercially it is produced by synthesis.Irritant.Infants and young children should avoid it.",
+135,297,Fumaric acid,acidity regulator,"INS 297, known as Fumaric Acid, is a food additive widely used as an acidulant, preservative, and flavoring agent, particularly for providing a sharp, sour taste in dry products.",
+136,300,Ascorbic acid (L),Antioxidant,"INS 300 refers to Ascorbic Acid, which is commonly known as Vitamin C. It is a widely used food antioxidant, acidity regulator, and flour treatment agentIt is allowed in foods for infants and young children.",
+137,301,Sodium ascorbate,Antioxidant," It helps maintain freshness, extends shelf life, stabilizes color in meats, and prevents browning in fruits/vegetables. As a Vitamin C derivative, it acts as a functional antioxidant to protect nutrients. While safe for most, excessive consumption of high doses (hundreds of milligrams) may cause diarrhea, abdominal pain, or, in rare cases, increase the risk of kidney stone formation in sensitive individuals.",
+138,302,Calcium ascorbate,Antioxidant,"INS 302, known as Calcium Ascorbate, is the calcium salt of ascorbic acid (Vitamin C). It is widely permitted as a safe food additive used as an antioxidant, stabilizer, and flour treatment agent. It helps prevent oxidation, maintains color in fruits and vegetables, and is often used to fortify foods with calcium and Vitamin C. While safe for general use, extremely high doses (usually from excessive dietary supplements, not food) can potentially promote the formation of kidney stones or disrupt metabolism in diabetics. ",
+139,303,Potassium ascorbate,Antioxidant," It is the potassium salt of Ascorbic Acid (Vitamin C), acting as an antioxidant to prevent browning and oxidation in food products.Not Permitted (EU, USA, UK): Potassium ascorbate (INS 303) is not approved for use in the European Union (EU), the United Kingdom (UK), or the United States (USA).",
+140,304,Ascorbyl palmitate,Antioxidant,"INS 304, or Ascorbyl Palmitate, is a fat-soluble antioxidant and preservative commonly used in the food industry, particularly to prevent rancidity in fats, oils, and infant formulas. It is a derivative of Vitamin C and palmitic acid, considered generally safe",
+141,305,Ascorbyl stearate,Antioxidant,"INS 305, known as Ascorbyl Stearate, is an antioxidant food additive used to prevent rancidity and spoilage, commonly used in edible fats and oils. It is an ester formed from ascorbic acid (Vitamin C) and stearic acid, often used in margarine. ",
+142,306,Mixed tocopherols,Antioxidant,"INS 306, also known as Tocopherol-rich extracts (natural Vitamin E), is a widely used, safe antioxidant in the food industry. It is primarily used to prevent fats and oils from turning rancid. ",
+143,307,Alpha-tocopherol,Antioxidant,"INS 307 (Alpha-tocopherol) is a widely used, generally recognized as safe (GRAS) food additive, primarily functioning as an antioxidant to prevent rancidity in fatty products. It is a form of Vitamin E According to FSSAI (Labelling & Display) Regulations, if the additive is derived from a known allergen (like soy), it must be declared.",
+144,308,Synthetic gamma-tocopherol,Antioxidant,"INS 308 corresponds to Synthetic Gamma-Tocopherol, a form of Vitamin E used as an antioxidant food additive.",
+145,309,Synthetic delta-tocopherol,Antioxidant,"INS 309, also known as Delta-tocopherol, is a form of Vitamin E used in the food industry as an antioxidant to prevent fats from becoming rancid and to protect food quality.While INS 309 is derived from vegetable oils (such as soy or rice germ), the FSSAI Food Safety and Standards (Labeling & Display) Regulations, 2020, require that if an additive is derived from a known allergen (like soy), it may need to be declared, particularly if it causes allergic reactions. ",
+146,310,Propyl gallate,Antioxidant,"INS 310, known as Propyl Gallate, is a synthetic antioxidant used primarily to prevent fats and oils from becoming rancid in processed foods. While it is permitted by FSSAI for use in specified food categories, it has faced scrutiny regarding potential health risks, with some studies suggesting it may act as an endocrine disruptor, though major regulatory bodies like EFSA and FDA have deemed it safe at established, regulated levels.  It is prohibited in infant food due to potential risks of methemoglobinemia (a condition limiting oxygen uptake in blood), especially in children.",
+147,311,Octyl gallate,Antioxidant,"INS 311, known as Octyl gallate, is a synthetic antioxidant permitted for use in specific food products in India.It is permitted ",
+148,312,Dodecyl gallate,Antioxidant," INS 312 (Dodecyl gallate) is used as an antioxidant to prevent oils and fats from becoming rancid (oxidation).In many jurisdictions, there is a push to replace synthetic gallates with natural alternatives, particularly because of the re-evaluation of safety data. ",
+149,313,Ethyl gallate,Antioxidant,It is the ethyl ester of gallic acid and is used to prevent oxidation. ,
+150,314,Guaiac resin,Antioxidant,No data found ,
+151,315,Isoascorbic acid,Antioxidant,"INS 315, known as Erythorbic Acid (or isoascorbic acid), is a synthetic antioxidant and food preservative widely used to extend the shelf life of processed foods. It is a stereoisomer of Vitamin C (ascorbic acid) but does not have the same nutritional value. Allergen: While rare, some individuals may be sensitive or allergic to Erythorbic Acid.
+Sensitivities: It may cause skin rashes or respiratory issues in sensitive individuals.
+Concentrated Form: In its pure powder form, it may cause skin, eye, and respiratory irritation.",
+152,316,Sodium isoascorbate,Antioxidant,"INS 316, or Sodium Erythorbate (sodium salt of isoascorbic acid), is a widely used antioxidant, preservative, and curing accelerator in the food industry, particularly in processed meats and beverages,odium Erythorbate is generally considered non-GMO and allergen-free",
+153,317,Potassium isoascorbate,Antioxidant,"It acts as a preservative to maintain the shelf life, flavor, and color of processed foods, particularly in cured meats, beverages, and fruits/vegetables. ",
+154,318,Calcium isoascrobate,Antioxidant,"It is utilized to prevent powder-based foods (like dry mixes, powdered milk, or cocoa) from caking, forming lumps, or sticking. luminum compounds are generally recognized as safe when used within specified limits; however, excessive intake of aluminum is often monitored globally due to potential long-term health effects on the nervous system and kidneys. ",
+155,319,Tertiary butylhydroquinone,Antioxidant,"INS 319, commonly known as Tertiary Butylhydroquinone (TBHQ), is a synthetic antioxidant used extensively to prevent oxidation and rancidity in processed foods, thereby extending their shelf life. Despite being ""permitted,"" studies indicate that high doses of TBHQ can cause serious health issues, including:Neurotoxic and Cytotoxic Effects: Potential to cause damage to DNA and cells.Carcinogenicity: Long-term exposure to high doses has been associated with the development of stomach tumors in lab animals. Other Potential Effects: Nausea, vomiting, delirium, and collapse at extremely high doses.",
+156,320,Butylated hydroxyanisole,Antioxidant,"INS 320, or Butylated Hydroxyanisole (BHA), is a synthetic antioxidant used extensively as a food preservative to prevent fats and oils from turning rancid. The International Agency for Research on Cancer (IARC) classifies BHA as a Group 2B carcinogen (""possibly carcinogenic to humans"") based on studies in animal forestomachs, though this is debated as humans lack a forestomach. ",
+157,321,Butylated hydroxytoluene,Antioxidant,"Not permitted in infant foods, can provoke an allergic reaction in some people, may trigger hyperactivity, asthma and other intolerance's; serious concerns over carcinogenic and estrogenic effects, in large doses caused tumours in lab animals.Banned in Japan in 1958, official committees of experts recommended that it be banned in the UK, however due to industry pressure it was not banned, McDonald's eliminated BHT from their US products by 1986 but is still in UK food.",
+158,322,Lecithins,"Antioxidant, emulsifier","INS 322, commonly known as Lecithin, is a widely used food additive that functions primarily as an emulsifier, antioxidant, and flavor protector. Extracted from soybeans, sunflower oil, or egg yolk, it helps stabilize mixtures of oil and water in products like chocolate, mayonnaise, and baked goods.Despite being highly processed, lecithins can contain residual proteins from their source (soya or egg), which may trigger allergic reactions in sensitive individuals.",
+159,323,Anoxomer,Antioxidant,"NS 323, also known as Calcium Stearoyl-2-Lactylate (CSL), is a food additive used primarily as an emulsifier, stabilizer, and dough conditioner in various food products.However, it is a derivative of stearic acid, which can be derived from either vegetable or animal sources. While generally safe, individuals with extreme sensitivity to emulsifiers should monitor for any reaction. ",
+160,324,Ethoxyquin,Antioxidant,"INS 324, also known as Ethoxyquin, is a synthetic antioxidant used primarily to prevent the oxidation of fats and color degradation in specific food products.Studies have indicated that ethoxyquin can be slightly toxic to fish. Research, including that by the U.S. FDA, has linked ethoxyquin to the accumulation of protoporphyrin IX and elevated liver enzymes in animals, although the potential human health implications are still debated. While it's used in animal feed, its presence in human food is generally limited to specific products like spices. Ethoxyquin is not approved for use in human foods in the European Union or Australia.",
+161,325,Sodium lactate,"antioxidant, synergist, humectant, bulkingagent","INS 325, also known as Sodium Lactate, is a widely used food additive that functions as an acidity regulator, humectant (moisture retainer), emulsifying salt, and preservative. It is a sodium salt of lactic acid  Despite its name, it is chemically distinct from lactose (milk sugar) and does not need to be avoided by those with lactose intolerance.",
+162,326,Potassium lactate,"antioxidant, synergist, acidity Regulator","INS 326 refers to Sodium Lactate, a food additive commonly used as a preservative, acidity regulator, and humectant (moisture retainer). ",
+163,327,Calcium lactate,"acidity regulator, flour treatment agent","INS 327, also known as Calcium Lactate, is a widely permitted food additive used to stabilize, thicken, firm, and enhance the flavor of foods. Used to treat calcium deficiencies (hypocalcemia). Calcium lactate does not contain lactose and is generally safe for people with lactose intolerance.are generally not permitted in infant formula/baby food.
+Health Note: Excessive intake can lead to hypercalcemia, so it is best to not exceed daily dietary guidelines. ",
+164,328,Ammonium lactate,"acidity regulator, flour treatment agent","INS 328, also known as Ammonium Lactate, is a food additive primarily used as an acidity regulator, flour treatment agent, and antioxidant. It is a salt derived from lactic acid. ",
+165,329,"Magnesium lactate (D-,L-)","acidity regulator, flour treatment agent","INS 329 is Magnesium Lactate, a food additive commonly used as an acidity regulator, antioxidant, and firming agent. ",
+166,330,Citric acid,"acidity regulator, synergist for Sequestrant","INS 330 is used to regulate the pH of food, provide a tart taste, prevent browning in fruits, and prevent crystallization in sugar. It has an ""Acceptable Daily Intake (ADI) not specified"" rating, meaning it is not considered to be a hazard at normal consumption levels. While rare, some individuals may experience pseudo-allergic reactions (intolerance) to commercial citric acid, such as hives or respiratory issues, which are often linked to residual traces of the mold Aspergillus niger used in its production.",
+167,331,Sodium citrates,"acidity regulator, sequestrant emulsifierstabilizer","Monosodium, Disodium and Trisodium Citrates are sodium salts of citric acid, E330, and are used as an antioxidants in food as well as to improve the effects of other antioxidants. They are also used as acidity regulators and sequestrants.Citric acid, naturally derived from citrus fruit, although commercial synthesis is by fermentation of sugar beet molasses or corn based starch.",
+168,331(i),Sodium dihydrogen citrate,"acidity regulator, sequestrant emulsifer,stabilizer","Monosodium, Disodium and Trisodium Citrates are sodium salts of citric acid, E330, and are used as an antioxidants in food as well as to improve the effects of other antioxidants. They are also used as acidity regulators and sequestrants.Citric acid, naturally derived from citrus fruit, although commercial synthesis is by fermentation of sugar beet molasses or corn based starch.",
+169,331(ii),Disodium monohydrogen citrate,"acidity regulator, stabilizer, sequestrant,emulsifier","Monosodium, Disodium and Trisodium Citrates are sodium salts of citric acid, E330, and are used as an antioxidants in food as well as to improve the effects of other antioxidants. They are also used as acidity regulators and sequestrants.Citric acid, naturally derived from citrus fruit, although commercial synthesis is by fermentation of sugar beet molasses or corn based starch.",
+170,331(iii),Trisodium citrate,"acidity regulator, sequestrant, emulsifier,Stabilizer","Monosodium, Disodium and Trisodium Citrates are sodium salts of citric acid, E330, and are used as an antioxidants in food as well as to improve the effects of other antioxidants. They are also used as acidity regulators and sequestrants.Citric acid, naturally derived from citrus fruit, although commercial synthesis is by fermentation of sugar beet molasses or corn based starch.",
+171,332,Potassium citrates,"acidity regulator, sequestrant, Stabilizer"," Monopotassium and Tripotassium Citrates are potassium salts of citric acid, E330, and are used as an antioxidants in food as well as to improve the effects of other antioxidantsThey are also used as acidity regulators and sequestrants.Citric acid, naturally derived from citrus fruit, although commercial synthesis is by fermentation of sugar beet molasses or corn based starch.",
+172,332(i),Potassium dihydrogen citrate,"acidity regulator, sequestrant, Stabilizer"," Monopotassium and Tripotassium Citrates are potassium salts of citric acid, E330, and are used as an antioxidants in food as well as to improve the effects of other antioxidantsThey are also used as acidity regulators and sequestrants.Citric acid, naturally derived from citrus fruit, although commercial synthesis is by fermentation of sugar beet molasses or corn based starch.",
+173,332(ii),Tripotassium citrate,"acidity regulator, sequestrant, Stabilizer"," Monopotassium and Tripotassium Citrates are potassium salts of citric acid, E330, and are used as an antioxidants in food as well as to improve the effects of other antioxidantsThey are also used as acidity regulators and sequestrants.Citric acid, naturally derived from citrus fruit, although commercial synthesis is by fermentation of sugar beet molasses or corn based starch.",
+174,333,calcium citrates,"acidity regulator, firming agent,Sequestrant"," Monopotassium and Tripotassium Citrates are potassium salts of citric acid, E330, and are used as an antioxidants in food as well as to improve the effects of other antioxidantsThey are also used as acidity regulators and sequestrants.Citric acid, naturally derived from citrus fruit, although commercial synthesis is by fermentation of sugar beet molasses or corn based starch.",
+175,334,Tartaric acid [L(+)-],"acidity regulator, sequestrant, antioxidantsynergist","Tartaric Acid is a natural, widely occurring, plant acid, giving the strong tart taste and the characteristic flavour to acidic fruits such as grapes, lemons and oranges.In fruit it can be free or either combined with potassium, calcium or magnesium. Sometimes deposited as crystals in wine.
+",
+176,335,Sodium tartrates,"Stabilizer, sequestrant,","Monosodium Tartrate and Disodium Tartrate are sodium salts of tartaric acid, E334, used mainly as an antioxidant and synergist in food, as well as an acidity regulator.People with cardiac failure, high blood pressure, damaged liver or kidneys, and fluid retention should avoid this",
+177,335(i),Monosodium tartrate,"Stabilizer, sequestrant","Monosodium Tartrate and Disodium Tartrate are sodium salts of tartaric acid, E334, used mainly as an antioxidant and synergist in food, as well as an acidity regulator.People with cardiac failure, high blood pressure, damaged liver or kidneys, and fluid retention should avoid this",
+178,335(ii),Disodium tartrate,"Stabilizer, sequestrant","Monosodium Tartrate and Disodium Tartrate are sodium salts of tartaric acid, E334, used mainly as an antioxidant and synergist in food, as well as an acidity regulator.People with cardiac failure, high blood pressure, damaged liver or kidneys, and fluid retention should avoid this",
+179,336,Potassium tartrate,"Stabilizer, sequestrant","Monopotassium Tartrate (cream of tartar) and Dipotassium Tartrate are sodium salts of tartaric acid, E334, used mainly as an antioxidant and synergist in food, as well as an acidity regulator.People with cardiac failure, high blood pressure, damaged liver or kidneys, and fluid retention should avoid this. ",
+180,336(i),Monopotassium tartrate,"Stabilizer, sequestrant","Monopotassium Tartrate (cream of tartar) and Dipotassium Tartrate are sodium salts of tartaric acid, E334, used mainly as an antioxidant and synergist in food, as well as an acidity regulator.People with cardiac failure, high blood pressure, damaged liver or kidneys, and fluid retention should avoid this. ",
+181,336(ii),Dipotassium tartrate,"Stabilizer, sequestrant","Monopotassium Tartrate (cream of tartar) and Dipotassium Tartrate are sodium salts of tartaric acid, E334, used mainly as an antioxidant and synergist in food, as well as an acidity regulator.People with cardiac failure, high blood pressure, damaged liver or kidneys, and fluid retention should avoid this. ",
+182,337,Potassium Sodium tartrate,Stabilaizer Sequestrant,"odium potassium tartrate is a derivative of tartaric acid, E334, and is used in food as a buffer and antioxidant.There are no known major adverse health effects and it is used medically as a bowel evacuant.",
+183,338,Orthophosphoric acid,"acidity regulator, antioxidant Synergist","Orthophosphoric acid/Phosphoric acid can only be obtained pure in the crystalline state and slowly undergoes dehydration to diphosphoric acid. Crystalline phosphoric acid has a hydrogen-bonded layer structure in which each molecule is attached to 6 others.Too much in diet leads to loss of calcium in bones and onset of osteoporosis. Phosphoric acid is banned in organic food and drinksPhosphoric acid is a highly acidic ingredient in cola drink, used to offset the extreme sweetness. The way the kidneys excrete it is by bonding it with calcium taken from the bones, which can then leave the bones porous and brittle, and increase the risk of osteoporosis.A study, published in the Archives of Paediatric and Adolescent Medicine in 2000, showed that athletic teenage girls who consume cola drinks have been found to have five times the risk of bone fractures of those who do not.",
+184,339,Sodium phosphates,"acidity regulator, texturizer, sequestrant,stabilizer Emulsifier, water retentionagent","Disodium Phosphate is a sodium salt of Orthophosphoric Acid and is used as an antioxidant synergist, stabiliser and buffering agent in food. It is also used as an emulsifier in the manufacture of pasteurised processed cheese.",
+185,339(i),Monosodium orthophosphate,"Acidity regulator, texturizer, Sequestrant,stabilizer, Emulsifier, water retentionagent","Disodium Phosphate is a sodium salt of Orthophosphoric Acid and is used as an antioxidant synergist, stabiliser and buffering agent in food. It is also used as an emulsifier in the manufacture of pasteurised processed cheese.",
+186,339(ii),Disodium orthophosphate,"acidity regulator, texturizer, sequestrant,stabilizer Emulsifier, water retentionagent","Disodium Phosphate is a sodium salt of Orthophosphoric Acid and is used as an antioxidant synergist, stabiliser and buffering agent in food. It is also used as an emulsifier in the manufacture of pasteurised processed cheese.",
+187,339(iii),Trisodium orthophosphate,"sequestrant, stabilizer, Emulsifier, waterretention agent, acidity regulator,Texturizer","Disodium Phosphate is a sodium salt of Orthophosphoric Acid and is used as an antioxidant synergist, stabiliser and buffering agent in food. It is also used as an emulsifier in the manufacture of pasteurised processed cheese.",
+188,340,Potassium Phosphates,"acidity regulator, texturizer, sequestrant,stabilizer, Emulsifier, water retentionAgent","Monopotassium, Dipotassium and Tripotassium are potassium salts of phosphoric acid used as an antioxidant synergist, buffer and emulsifier in food.Also used in the Merck version of the BCG vaccine (Tuberculosis), this being a controversial additive.Abnormally high intakes of potassium carry potentially harmful effects, including tissue damage, the rupture of blood cells, kidney damage and heart arrhythmia that can lead to cardiac arrest.Intakes greater than 18 grams at once can result in hyperkalemia (too much potassium in the bodily fluids) with serious and even fatal results.",
+189,340(i),Monopotassium orthophosphate,"acidity regulator, texturizer,sequestrant, stabilizer Emulsifier, waterretention Agent","Monopotassium, Dipotassium and Tripotassium are potassium salts of phosphoric acid used as an antioxidant synergist, buffer and emulsifier in food.Also used in the Merck version of the BCG vaccine (Tuberculosis), this being a controversial additive.Abnormally high intakes of potassium carry potentially harmful effects, including tissue damage, the rupture of blood cells, kidney damage and heart arrhythmia that can lead to cardiac arrest.Intakes greater than 18 grams at once can result in hyperkalemia (too much potassium in the bodily fluids) with serious and even fatal results.",
+190,340(ii),Dipotassium orthophosphate,"acidity regulator, texturizer, sequestrant,stabilizer, Emulsifier, water retentionAgent","Monopotassium, Dipotassium and Tripotassium are potassium salts of phosphoric acid used as an antioxidant synergist, buffer and emulsifier in food.Also used in the Merck version of the BCG vaccine (Tuberculosis), this being a controversial additive.Abnormally high intakes of potassium carry potentially harmful effects, including tissue damage, the rupture of blood cells, kidney damage and heart arrhythmia that can lead to cardiac arrest.Intakes greater than 18 grams at once can result in hyperkalemia (too much potassium in the bodily fluids) with serious and even fatal results.",
+191,340(iii),Tripotassium orthophosphate,"acidity regulator, texturizer, sequestrant,stabilizer, Emulsifier, water retentionAgent","Monopotassium, Dipotassium and Tripotassium are potassium salts of phosphoric acid used as an antioxidant synergist, buffer and emulsifier in food.Also used in the Merck version of the BCG vaccine (Tuberculosis), this being a controversial additive.Abnormally high intakes of potassium carry potentially harmful effects, including tissue damage, the rupture of blood cells, kidney damage and heart arrhythmia that can lead to cardiac arrest.Intakes greater than 18 grams at once can result in hyperkalemia (too much potassium in the bodily fluids) with serious and even fatal results.",
+192,341,Calcium phosphates,"acidity regulator, texturizer, waterretention agent, flour treatment agent,raising agent, firming agent, anticakingagent","Monocalcium Phosphate is available commercially in the anhydrous or monohydrate form.Both are used as a leavening acid to replace cream of tartar in foods, 'straight baking powder' is a mixture of monocalcium phosphate monohydrate and sodium hydrogen carbonate.Monocalcium Phosphate typical products include self-raising flour, baking powder, cake and pastry mixes, cakes and other pastry products, medicines as an antacid and polishing agent in enamels and as baking agent. In some self raising flour",
+193,341(i),Monocalcium orthophosphate,"acidity regulator, texturizer, waterretention agent, flour treatment agent,firming agent, anticaking agent","Monocalcium Phosphate is available commercially in the anhydrous or monohydrate form.Both are used as a leavening acid to replace cream of tartar in foods, 'straight baking powder' is a mixture of monocalcium phosphate monohydrate and sodium hydrogen carbonate.Monocalcium Phosphate typical products include self-raising flour, baking powder, cake and pastry mixes, cakes and other pastry products, medicines as an antacid and polishing agent in enamels and as baking agent. In some self raising flour",
+194,341(ii),Dicalcium orthophophate,"acidity regulator, texturizer, flour treatment agent, raising agent, firming agent, anticaking Agent","Monocalcium Phosphate is available commercially in the anhydrous or monohydrate form.Both are used as a leavening acid to replace cream of tartar in foods, 'straight baking powder' is a mixture of monocalcium phosphate monohydrate and sodium hydrogen carbonate.Monocalcium Phosphate typical products include self-raising flour, baking powder, cake and pastry mixes, cakes and other pastry products, medicines as an antacid and polishing agent in enamels and as baking agent. In some self raising flour",
+195,341(iii),Tricalcium orthophosphate,"acidity regulator, texturizer, waterretention agent, flourtreatment agent, firming agent,anticaking agent","Monocalcium Phosphate is available commercially in the anhydrous or monohydrate form.Both are used as a leavening acid to replace cream of tartar in foods, 'straight baking powder' is a mixture of monocalcium phosphate monohydrate and sodium hydrogen carbonate.Monocalcium Phosphate typical products include self-raising flour, baking powder, cake and pastry mixes, cakes and other pastry products, medicines as an antacid and polishing agent in enamels and as baking agent. In some self raising flour",
+196,342,Ammonium phosphates,"acidity regulator, flourtreatment agent","NS 342, or Ammonium Phosphates (including Ammonium dihydrogen phosphate and Diammonium hydrogen phosphate), is a food additive used primarily as a leavening agent, acidity regulator, and dough conditioner. It is generally regarded as safe for consumption within permitted levels but has limited or no authorization in certain regions, such as the European Union. While not listed as a high-risk allergy-causing ingredient according to typical labeling lists, excessive intake of phosphates can lead to electrolyte imbalances. ",
+197,342(i),Monoamonium orthophosphate,"acidity regulator, flourtreatment agent","NS 342, or Ammonium Phosphates (including Ammonium dihydrogen phosphate and Diammonium hydrogen phosphate), is a food additive used primarily as a leavening agent, acidity regulator, and dough conditioner. It is generally regarded as safe for consumption within permitted levels but has limited or no authorization in certain regions, such as the European Union. While not listed as a high-risk allergy-causing ingredient according to typical labeling lists, excessive intake of phosphates can lead to electrolyte imbalances. ",
+198,342(ii),Diammonium orthophosphate,"acidity regulator, flourtreatment agent","NS 342, or Ammonium Phosphates (including Ammonium dihydrogen phosphate and Diammonium hydrogen phosphate), is a food additive used primarily as a leavening agent, acidity regulator, and dough conditioner. It is generally regarded as safe for consumption within permitted levels but has limited or no authorization in certain regions, such as the European Union. While not listed as a high-risk allergy-causing ingredient according to typical labeling lists, excessive intake of phosphates can lead to electrolyte imbalances. ",
+199,343,Magnesium phosphates,"acidity regulator, anticakingAgent","INS 343 refers to Magnesium Phosphates (monomagnesium phosphate, dimagnesium phosphate, or trimagnesium phosphate), which are inorganic mineral salts used as food additives..excessive consumption of phosphate additives, including magnesium phosphate, can lead to unhealthy levels of phosphorus in the body. This is linked to:",
+200,343(i),Monomagnesium orthophosphate,"acidity regulator, anticakingAgent","INS 343 refers to Magnesium Phosphates (monomagnesium phosphate, dimagnesium phosphate, or trimagnesium phosphate), which are inorganic mineral salts used as food additives..excessive consumption of phosphate additives, including magnesium phosphate, can lead to unhealthy levels of phosphorus in the body. This is linked to:",
+201,343(ii),Dimagnesium orthophosphate,"acidity regluator, anticakingAgent","INS 343 refers to Magnesium Phosphates (monomagnesium phosphate, dimagnesium phosphate, or trimagnesium phosphate), which are inorganic mineral salts used as food additives..excessive consumption of phosphate additives, including magnesium phosphate, can lead to unhealthy levels of phosphorus in the body. This is linked to:",
+202,343(iii),Trimagnesium orthophosphate,"acidity regulator, anticakingAgent","INS 343 refers to Magnesium Phosphates (monomagnesium phosphate, dimagnesium phosphate, or trimagnesium phosphate), which are inorganic mineral salts used as food additives..excessive consumption of phosphate additives, including magnesium phosphate, can lead to unhealthy levels of phosphorus in the body. This is linked to:",
+203,344,Lecithin citrate,Preservative," Lecithin Citrate (INS 344) is primarily used to prolong the shelf life of foods by acting as an antioxidant, and as an emulsifier.: Lecithin can be derived from soy, eggs, or sunflower. If the lecithin citrate is derived from soy or eggs, it is considered a potential allergen and must be declared according to FSSAI (Labelling & Display) Regulations.",
+204,345,Magnesium citrate,acidity regulator," It acts as a firming agent for canned vegetables, a thickener, and a stabilizer. It is also used to enhance the texture of fruits and reduce browning.While not a direct allergen, like all food additives, sensitive individuals might experience rare adverse reactions, but it is not classified as a high-risk allergen. ",
+205,349,Ammonium malate,acidity regulator,"INS 349 refers to Sodium L(+)-tartrate, which is permitted for use as a food additive in India, primarily acting as an acidity regulator, sequestrant, and emulsifier. While not a common top-tier allergen, individuals with extreme sensitivity to tartrates might experience adverse reactions, though this is rare. ",
+206,350,Sodium malates,"acidity regulator, humectant","Sodium  Malate is a sodium salt of malic acid E296, a natural acid present in fruits. It is used as a buffer and flavouring.Commercial Malic acid is usually a mixture of the two types, synthesised by heating malic acid with dilute sodium salt, under pressure.Mostly safe but they are not allowed in infant food, as infants lack the necessary enzymes to metabolise these compounds.",
+207,350(i),Sodium hydrogen malate,"acidity regulator, humectant","Sodium  Malate is a sodium salt of malic acid E296, a natural acid present in fruits. It is used as a buffer and flavouring.Commercial Malic acid is usually a mixture of the two types, synthesised by heating malic acid with dilute sodium salt, under pressure.Mostly safe but they are not allowed in infant food, as infants lack the necessary enzymes to metabolise these compounds.",
+208,350(ii),Sodium malate,"acidity regulator, humectant","Sodium  Malate is a sodium salt of malic acid E296, a natural acid present in fruits. It is used as a buffer and flavouring.Commercial Malic acid is usually a mixture of the two types, synthesised by heating malic acid with dilute sodium salt, under pressure.Mostly safe but they are not allowed in infant food, as infants lack the necessary enzymes to metabolise these compounds.",
+209,351,Potassium malates.,acidity regulator,"Potassium Malate is a sodium salt of malic acid E296, a natural acid present in fruits. It is used as a buffer and flavouring.Commercial Malic acid is usually a mixture of the two types, synthesised by heating malic acid with dilute potassium salt, under pressure.Mostly safe but they are not allowed in infant food, as infants lack the necessary enzymes to metabolise these compounds.",
+210,351(i),Potassium hydrogen malate,acidity regulator,"Potassium Malate is a sodium salt of malic acid E296, a natural acid present in fruits. It is used as a buffer and flavouring.Commercial Malic acid is usually a mixture of the two types, synthesised by heating malic acid with dilute potassium salt, under pressure.Mostly safe but they are not allowed in infant food, as infants lack the necessary enzymes to metabolise these compounds.",
+211,351(ii),Potassium malate,acidity regulator,"Potassium Malate is a sodium salt of malic acid E296, a natural acid present in fruits. It is used as a buffer and flavouring.Commercial Malic acid is usually a mixture of the two types, synthesised by heating malic acid with dilute potassium salt, under pressure.Mostly safe but they are not allowed in infant food, as infants lack the necessary enzymes to metabolise these compounds.",
+212,352,Calcium malates,acidity regulator,"alcium Malate is a calcium salt of malic acid E296, a natural acid present in fruits. It is used as a buffer and flavouring.Mostly safe but they are not allowed in infant food, as infants lack the necessary enzymes to metabolise these compounds.Commercial Malic acid is usually a mixture of the two types, synthesised by heating malic acid with dilute potassium salt, under pressure.Found naturally in many fruits and vegetables, especially apples. Commercially it is produced by synthesis. Also known as (i) Calcium malate (ii) Calcium hydrogen mala",
+213,352(i),Calcium hydrogen malate,acidity regulator,"alcium Malate is a calcium salt of malic acid E296, a natural acid present in fruits. It is used as a buffer and flavouring.Mostly safe but they are not allowed in infant food, as infants lack the necessary enzymes to metabolise these compounds.Commercial Malic acid is usually a mixture of the two types, synthesised by heating malic acid with dilute potassium salt, under pressure.Found naturally in many fruits and vegetables, especially apples. Commercially it is produced by synthesis. Also known as (i) Calcium malate (ii) Calcium hydrogen mala",
+214,352(ii),Calcium malate,acidity regulator,"alcium Malate is a calcium salt of malic acid E296, a natural acid present in fruits. It is used as a buffer and flavouring.Mostly safe but they are not allowed in infant food, as infants lack the necessary enzymes to metabolise these compounds.Commercial Malic acid is usually a mixture of the two types, synthesised by heating malic acid with dilute potassium salt, under pressure.Found naturally in many fruits and vegetables, especially apples. Commercially it is produced by synthesis. Also known as (i) Calcium malate (ii) Calcium hydrogen mala",
+215,353,Metatartaric acid,acidity regulator,"Metatartaric Acid, present in sugar cane and produced from glucose. It is an acidity regulator and metal scavenger. In fruit it can be free or either combined with potassium, calcium or magnesium. Sometimes deposited as crystals in wine.80% of ingested tartaric acid is destroyed by bacteria in the intestine, with the fraction that is absorbed into the bloodstream being excreted in the urine.Large amounts can cause gastro-enteritis. No known adverse effects in small quantiti.",
+216,354,Calcium tartrate,acidity regulator,"alcium Tartrate is a calcium salt of tartaric acid, E334, a natural acid present in fruits. It is also used as an acidity regulator and preservative.In fruit it can be free or either combined with potassium, calcium or magnesium. Sometimes deposited as crystals in wine. Safe to consume",
+217,355,Adipic acid,acidity regulator," It is used to add a tart or sour taste to foods, manage pH levels, and improve the texture of powders.Based on current toxicological evaluations, it is generally considered safe when used within approved limits.",
+218,356,Sodium adipates,acidity regulator,"Sodium salt of adipic acid. Adipic Acid is a synthetic food acid from nitric acid or from beetroot. As it is synthetic using highly toxic petroleum hexanes, it would not be sensible to use this product on any long term basis.Sodium Adipic is used as an acidity regulator.",
+219,357,Potassium adipates,acidity regulator,It is used commercially as an antioxidant and preservative in various food items to maintain stability and prevent spoilage.,
+220,359,Ammonium adipates,acidity regulator,"It acts as an acidity regulator (acidity regulator, acid, acidifier, alkali, base, buffer) to control the pH of food products.
+Application: It is used in processed foods, including snacks, savory items (e.g., bhujia, namkeen), sweets, and Instant mixes.",
+221,363,Succinic acid,acidity regulator,"INS 363, known as Succinic Acid (or Amber Acid), is a food additive used primarily as an acidity regulator and flavor enhancer. It provides a mild, sour, and savory (umami) taste to foods. ",
+222,364(i),Monosodium succinate,"acidity regulator, flavourEnhancer",,
+223,364(ii),Disodium succinate,"acidity regulator, flavourEnhancer",,
+224,365,Sodium fumarates,acidity regulator,,
+225,366,Potassium fumarates,acidity regulator,,
+226,367,Calcium fumarates,acidity regulator,,
+227,368,Ammonium fumarates,acidity regulator,,
+228,370,"1, 4-Heptonolactone","acidity regulator, sequestrant",,
+229,375,Nicotinic acid,Colour retention agent,,
+230,380,Ammonium citrates,acidity regulator,,
+231,381,Ferric ammonium citrate,anticaking agent,,
+232,383,Calcium glycerophosphate,"Thickener, gelling agent,Stabilizer",,
+233,384,Isopropyl citrates,"Antioxidant, Preservative,Sequestrant",,
+234,385,"Calcium disodium ethylene-diamine-tetra-acetate","Antioxidant, Preservative,Sequestrant",,
+235,386,"Disodium ethylene-diamine-tetra-acetate","Antioxidant, Preservative,Sequestrant",,
+236,387,Oxy stearin,"Antioxidant, sequestrant",,
+237,388,Thiodipropionic acid,Antioxidant,,
+238,389,Dilauryl thiodipropionate,Antioxidant,,
+239,390,Distearyl thiodipropionate,Antioxidant,,
+240,391,Phytic acid,Antioxidant,,
+241,399,Calcium lactobionate,Stabilizer,,
+242,400,Alginic acid,"Thickener, stabilizer",,
+243,401,Sodium alginate,"Thickener, stabilizer, gellingAgent",,
+244,402,Potassium alginate,"Thickener, stabilizer",,
+245,403,Ammonium alginate,"Thickener, stabilizer",,
+246,404,Calcium alginate,"Thickener, stabilizer, gellingAgent, antifoaming agent",,
+247,405,Propylene glycol alginate,"Thickener, emulsifier",,
+248,406,Agar,"Thickener, gelling agent, Stabilizer",,
+249,407,"Carrageenan and its Na, K,NH4 salts (includes furcellaran)","Thickener, gelling agent,Stabilizer",,
+250,407a,Processed Euchema Seaweed (PES),"Thickener, stabilizer",,
+251,408,Bakers yeast glycan,"Thickener, gelling agent,Stabilizer",,
+252,409,Arabinogalactan,"Thickener, gelling agent, Stabilizer",,
+253,410,Carob bean gum,"Thickener, Stabilizer",,
+254,411,Oat gum,"Thickener, Stabilizer",,
+255,412,Guar gum,"Thickener, Stabilizer,Emulsifier",,
+256,413,Tragacanth gum,"Thickener, Stabilizer,Emulsifier",,
+257,414,Gum arabic (acacia gum),"Thickener, Stabilizer",,
+258,415,Xanthan gum,"Thickener, Stabilizer,emulsifier, foaming agent",,
+259,416,Karaya gum,"Thickener, Stabilizer",,
+260,417,Tara gum,"Thickener, Stabilizer",,
+261,418,Gellan gum,"Thickener, Stabilizer, gellingAgent",,
+262,419,Gum ghatti,"Thickener, Stabilizer,Emulsifier",,
+263,420,Sorbitol and sorbitol syrup,"Sweetener, Humectant,sequestrant, Texturizer,Emulsifier",,
+264,421,Mannitol,"Sweetener, anticaking agent",,
+265,422,Glycerol,"Humectant, bodying agent",,
+266,424,Curd lan,"Thickener, Stabilizer",,
+267,425,Konjac flour,Thickener,,
+268,429,Peptones,Emulsifier,,
+269,430,Polyoxyethylene (8) stearate,Emulsifier,,
+270,431,Polyoxyethylene (40) stearate,Emulsifier,,
+271,432,Polyoxyethylene (20) sorbitan Monolaurate,,,
+272,433,"Polyoxyethylene (20) sorbitan
+Monoleate","Emulsifier, dispersing agent",,
+273,434,"Polyoxyethylene (20) sorbitanMonopalmitate","Emulsifier, dispersing agent",,
+274,435,"Polyoxyethylene (20) sorbitanMonostearate","Emulsifier, dispersing agent",,
+275,436,"Polyoxyethylene (20) sorbitanTristearate","Emulsifier, dispersing agent",,
+276,440,Pectins,"Thickener, emulsifier,Stabilizer, gelling agent",,
+277,441,"Superglycerinated hydrogenatedrapeseed oil",Emulsifier,,
+278,442,"Ammonium salts of phosphatidicAcid",Emulsifier,,
+279,443,Brominated vegetable oil,"Emulsifier, stabilizer",,
+280,444,Sucrose acetate isobutyrate,"Emulsifier, stabilizer",,
+281,445,Glycerol esters of wood resin,"Emulsifier, stabilizer",,
+282,446,Succistearin,Emulsifier,,
+283,450,Diphosphates,"acidity regulator, texturizer, sequestrant, stabilizer, Emulsifier, water retention Agent",,
+284,450(i),Disodium diphosphate,"acidity regulator, texturizer,sequestrant, stabilizer,Emulsifier, water retention",,
+285,450(ii),Trisodium diphosphate,"acidity regulator, texturizer, sequestrant, stabilizer, Emulsifier, water retention Agent",,
+286,450(iii),Tetrasodium diphosphate,"acidity regulator, texturizer, sequestrant, stabilizer, Emulsifier, water retention Agent",,
+287,450(iv),Dipotassium diphosphate,"acidity regulator, texturizer, sequestrant, stabilizer, Emulsifier, water retention Agent",,
+288,450(v),Tetrapotassium diphosphate,"Emulsifier, Stabilizer, acidity regulator, raising agent Sequestrant, water retention Agent",,
+289,450(vi),Dicalcium diphosphate,Agent,,
+290,450(vii),Calcium dihydrogen diphosphate,"Emulsifier, raising agent, stabilizer, sequestrant, acidity, regulator, water retention agent",,
+291,450(viii),Dimagnesium diphosphate,"Emulsifier, water retention",,
+292,451,Triphosphates,Agent,,
+293,451(i),Pentasodium,"Sequestrant, acidity regulatorTexturizer",,
+294,451(ii),Pentapotassium triphosphate,"Sequestrant, acidity regulator,Texturizer",,
+295,452,Polyphosphates,"Sequestrant, acidity regulator,Texturizer",,
+296,452(i),Sodium polyphosphate,"acidity regulator, texturizer,sequestrant stabilizer,Emulsifier, water retentionAgent",,
+297,452(ii),Potassium Polyphosphate,"acidity regulator, texturizer,sequestrant stabilizer,Emulsifier, water retentionAgent",,
+298,452(iii),Sodium calcium polyphosphate,"acidity regulator, texturizer,sequestrant stabilizer,Emulsifier, water retentionAgent",,
+299,452(iv),Calcium polyphosphates,"Emulsifier, Stabilizer, acidityregulator, raising agent,Sequestrant, water retentionAgent",,
+300,452(v),Ammonium polyphosphates,"Emulsifier, Stabilizer, acidity regulator, raising agent, Sequestrant, water retention Agent",,
+301,458,Gamma Cyclodextrin,"Emulsifier, Stabilizer, acidityregulator, raising agent,Sequestrant, water retentionAgent",,
+302,459,Beta-cyclodextrin,"Stabilizer, binder",,
+303,460,Cellulose,"Stabilizer, binder",,
+304,460(i),Microcystalline cellulose,"Emulsifier, dispersing agent,anticaking agent, texturizer",,
+305,460(ii),Powdered cellulose,"Emulsifier, dispersing agent,anticaking agent",,
+306,461,Methyl cellulose,"Emulsifier dispersing agent,anticaking agent",,
+307,462,Ethyl cellulose,"Thickener, Emulsifier,Stabilizer",,
+308,463,Hydroxypropyl cellulose,"Binder, filler",,
+309,464,Hydroxypropyl methyl cellulose,"Thickener, Emulsifier,Stabilizer",,
+310,465,Methyl ethyl cellulose,"Thickener, Emulsifier,Stabilizer",,
+311,466,Sodium carboxymethyl cellulose,"Thickener antifoaming agent,Emulsifier, stabilizer",,
+312,467,Ethyl hydroxyethyl cellulose,"Thickener, Emulsifier,Stabilizer",,
+313,468,Croscaramellose,"Thickener, Emulsifier,Stabilizer",,
+314,469,"Sodium carboxymethyl cellulose,enzymatically hydrolysed","Stabilizer, binder",,
+315,470,"Salts of fatty acids (with base Al,Ca, Na, Mg, K, and NH4)","Thickener, stabilizer",,
+316,471,"Mono-and di-glycerides of fattyacids","Emulsifier, Stabilizer,anticaking agent",,
+317,472a,"Acetic and fatty acid esters ofglycerol","Emulsifier, Stabilizer",,
+318,472b,"Lactic and fatty acid esters ofglycerol","Emulsifier, StabilizerSequestrant",,
+319,472c,"Citric and fatty acid esters ofglycerol","Emulsifier, Stabilizer,Sequestrant",,
+320,472d,"Tartaric acid esters of mono anddiglycerides of fatty acids","Emulsifier, Stabilizer,Sequestrant",,
+321,472e,"Diacetyltartric and fatty acid ester ofglycerol","Emulsifier, Stabilizer,Sequestrant",,
+322,472f,"Mixed tartaric, acetic and fattyacid esters of glycerol","Emulsifier, Stabilizer,Sequestrant",,
+323,472g,Succinylated monoglycerides,"Emulsifier, Stabilizers,Sequestrant",,
+324,473,Sucrose esters of fatty acids,"Emulsifier, Stabilizer,Sequestrant",,
+325,474,Sucroglycerides,"Emulsifier, Stabilizer,Sequestrant",,
+326,475,Polyglycerol esters of fatty acid,"Emulsifier, Stabilizer,Sequestrant",,
+327,476,"Polyglycerol esters of interesteri-fied ricinoleic acid",Sequestrant,,
+328,477,"Propylene glycol esters of fattyAcids","Emulsifier, Stabilizer,Sequestrant",,
+329,478,"Lactylated fatty acid esters ofglycerol and propylene glycol","Emulsifier, Stabilizer,Sequestrant",,
+330,479,"Thermally oxidized soya beanoil with mono-and di-glyceridesof fatty acids","Emulsifier, Stabilizer,Sequestrant",,
+331,480,Dioctyl sodium sulphosuccinate,"Emulsifier, Stabilizer,Sequestrant",,
+332,481,Sodium lactylate,"Emulsifier, wetting agent",,
+333,481(i),Sodium stearoyl lactylates,"Emulsifier, Stabilizer",,
+334,481(ii),Sodium oleyl lactylate,"Emulsifier, Stabilizer",,
+335,482,Calcium lactylates,"Emulsifier, Stabilizer",,
+336,482(i),Calcium stearoyl lactylate,"Emulsifier, Stabilizer",,
+337,482(ii),Calcium oleyl lactylates,"Emulsifier, Stabilizer",,
+338,483,Stearyl tartrate,"Emulsifier, Stabilizer",,
+339,484,Stearyl citrate,Flour treatment agent,,
+340,485,Sodium stearoyl fumarate,"Emulsifier, sequestrant",,
+341,486,Calcium stearoyl fumarate,Emulsifier,,
+342,487,Sodium laurylsulphate,Emulsifier,,
+343,488,Ethoxylated mono-and di-glycerides,Emulsifier,,
+344,489,Methyl glucoside-coconut oil ester,Emulsifier,,
+345,491,Sorbitan monostearate,Emulsifier,,
+346,492,Sorbitan tristearate,Emulsifier,,
+347,493,Sorbitan monolaurate,Emulsifier,,
+348,494,Sorbitan monooleate,Emulsifier,,
+349,495,Sorbitan monopalmitate,Emulsifier,,
+350,496,Sorbitan trioleate,Emulsifier,,
+351,500,Sodium carbonates,"Stabilizer, Emulsifier",,
+352,500(i),Sodium carbonate,"acidity regulator, raising agent,anticaking agent",,
+353,500(ii),Sodium hydrogen carbonate,"acidity regluator, raising agent,anticaking agent",,
+354,500(iii),Sodium sesquicarbonate,"acidity regulator, raising agent,anticaking agent",,
+355,501,Potassium carbonates,"acidity regulator, raising agent,anticaking agent",,
+356,501(i),Potassium carbonate,"acidity regulator, stabilizer",,
+357,501(ii),Potassium hydrogen carbonate,"acidity regulator, stabilizer",,
+358,503,Ammonium carbonates,"acidity regulator, stabilizer",,
+359,503(i),Ammonium carbonate,"acidity regulator, raising agent",,
+360,503(ii),Ammonium hydrogen carbonate,"acidity regulator, raising agent",,
+361,504,Magnesium carbonates,"acidity regulator, raising agent",,
+362,504(i),Magnesium carbonate,"acidity regulator, anticakingagent, colour retention agent",,
+363,504(ii),Magnesium hydrogen carbonate,"acidity regulator, anticakingagent, colour retention agent",,
+364,505,Ferrous carbonate,"acidity regulator, anticakingagent, colour retention agent",,
+365,507,Hydrochloric acid,acidity regulatory acid,,
+366,508,Potassium chloride,gelling agent,,
+367,509,Calcium chloride,firming agent,,
+368,510,Ammonium chloride,flour treatment agent,,
+369,511,Magnesium chloride,firming agent,,
+370,512,Stannous chloride,"Antioxidant, colour retentionAgent",,
+371,513,Sulphuric acid,acidity regulator,,
+372,514,Sodium sulphates,acidity regulator,,
+373,515,Potassium sulphates,Acidity regulator,,
+374,516,Calcium Sulphate,"Dough conditioner,Sequestrant, firming agent",,
+375,517,Ammonium sulphate,"Flour treatment agent, stabilizer",,
+376,518,Magnesium sulphate,firming agent,,
+377,519,Cupric sulphate,"colour fixative, preservative",,
+378,520,Aluminium sulphate,firming agent,,
+379,521,Aluminium sodium Sulphate,firming agent,,
+380,522,Aluminium potassium Sulphate,"Acidity regulator, stabilizer",,
+381,523,Aluminium ammonium Sulphate,"Stabilizer, firming agent",,
+382,524,Sodium hydroxide,acidity regulator,,
+383,525,Potassium hydroxide,acidity regulator,,
+384,526,Calcium hydroxide,"acidity regulator, firming agent",,
+385,527,Ammonium hydroxide,acidity regulator,,
+386,528,Magnesium hydroxide,"acidity regulator, colourretention agent",,
+387,529,Calcium oxide,"acidity regulator, colourretention agent",,
+388,530,Magnesium oxide,anticaking agent,,
+389,535,Sodium ferrocyanide,anticaking agent,,
+390,536,Potassium ferrocyanide,anticaking agent,,
+391,537,Ferrous hexacyanomanganate,anticaking agent,,
+392,538,Calcium ferrocyanide,anticaking agent,,
+393,539,Sodium thiosulphate,"antioxidant, sequestrant",,
+394,541,Sodium aluminium phosphate,"acidity regulator, emulsifier",,
+395,541(i),Sodium aluminium phosphate-acidic,"acidity regulator, emulsifier",,
+396,541(ii),Sodium aluminium phosphate-basic,"acidity regulator, emulsifier",,
+397,542,"Bone phosphate (essentially calciumphosphate, tribasic)","Emulsifier, anticaking agent,water retention agent",,
+398,550,Sodium silicates,anticaking agent,,
+399,550(i),Sodium silicate,anticaking agent,,
+400,550(ii),Sodium metasilicate,anticaking agent,,
+401,551,"Silicon dioxide, amorphous",anticaking agent,,
+402,552,Calcium silicate,anticaking agent,,
+403,553,Magnesium silicates,"anticaking agent, dustingPowder",,
+404,553(i),Magnesium silicate,"anticaking agent, dustingPowder",,
+405,553(ii),Magnesium trisilicate,"anticaking agent, dustingPowder",,
+406,553(iii),Talc,"anticaking agent, dustingPowder",,
+407,554,Sodium aluminosilicate,anticaking agent,,
+408,555,Potassium aluminium silicate,anticaking agent,,
+409,556,Calcium aluminium silicate,anticaking agent,,
+410,557,Zinc silicate,anticaking agent,,
+411,558,Bentonite,anticaking agent,,
+412,559,Aluminium silicate,anticaking agent,,
+413,560,Potassium silicate,anticaking agent,,
+414,570,Fatty acids,"foam stabilizer, glazing agent,antifoaming agent",,
+415,574,Gluconic acid (D-),"acidity regulator, raising agent",,
+416,575,Glucono delta-lactone,"acidity regulator, raising agent",,
+417,576,Sodium gluconate,Sequestrant,,
+418,577,Potassium gluconate,Sequestrant,,
+419,578,Calcium gluconate,"acidity regluator, firming agent",,
+420,579,Ferrous gluconate,Colour retention agent,,
+421,580,Magnesium gluconate,"acidity regulator, firming agent",,
+422,585,Ferrous lactate,colour retention agent,,
+423,586,4-Hexylresorcinol,"colour retention agent,Antioxidant",,
+424,620,Glutamic acid (L (+)-),flavour enhancer,,
+425,621,Monosodium glutamate,flavour enhancer,,
+426,622,Monopotassium glutamate,flavour enhancer,,
+427,623,Calcium glutamate,flavour enhancer,,
+428,624,Monoammonium glutamate,flavour enhancer,,
+429,625,Magnesium glutamate,flavour enhancer,,
+430,626,Guanylic acid,flavour enhancer,,
+431,627,Disodium 5'-guanylate,flavour enhancer,,
+432,628,Dipoatassium 5'-guanlyate,flavour enhancer,,
+433,629,Calcium 5'-guanylate,flavour enhancer,,
+434,630,Inosinic acid,flavour enhancer,,
+435,631,Disodium 5'-inosinate,flavour enhancer,,
+436,632,Potassium Inosate,flavour enhancer,,
+437,633,Calcium 5'-inosinate,flavour enhancer,,
+438,634,Calcium 5'-ribonucleotides,flavour enhancer,,
+439,635,Disodium 5'-ribonucleotides,flavour enhancer,,
+440,636,Maltol,flavour enhancer,,
+441,637,Ethyl maltol,flavour enhancer,,
+442,638,Sodium L-Aspartate,flavour enhancer,,
+443,639,DL-Alanine,flavour enhancer,,
+444,640,Glycine,flavour enhancer,,
+445,641,L-Leucine,flavour enhancer,,
+446,642,Lysin hydrochloride,flavour enhancer,,
+447,900a,Polydimethylsiloxane,"antifoaming agent, anticakingagent, emulsifier",,
+448,900b,Methylphenylpolysiloxane,antifoaming agent,,
+449,901,"Beeswax, white and yellow","glazing agent, release agent",,
+450,902,Candeilla Wax,glazing agent,,
+451,903,Carnaubawax,glazing agent,,
+452,904,Shellac,glazing agent,,
+453,905a,"Mineral oil, food grade","glazing agent, release agentsealing agent",,
+454,905b,Petrolatum Petroleumielly,"glazing agent, release agent,sealing agent",,
+455,905c,Petroleum wax,"glazing agent, release agent, sealing agent ",,
+456,905c(i),Microcrystallinewax,glazing agent,,
+457,905c(ii),Paraffin wax,glazing agent,,
+458,906,Benzoin gum,glazing agent,,
+459,907,Hydrogenated poly-1 decene,glazing agent,,
+460,908,Rice bran wax,glazing agent,,
+461,909,Spermaceti wax,glazing agent,,
+462,910,Wax esters,glazing agent,,
+463,911,Methyl esters of fatty acids,glazing agent,,
+464,913,Lanolin,glazing agent,,
+465,915,"Glycerol-, methyl-, or penta-erithrytol esters of colophane",glazing agent,,
+466,916,Calcium iodate,flour treatment agent,,
+467,917,Potassium iodate,flour treatment agent,,
+468,918,Nitrogen oxide,flour treatment agent,,
+469,919,Nitrosyl chloride,flour treatment agent,,
+470,920,"L-Cysteine and its hydrochlorides-sodium and potassium salts",flour treatment agent,,
+471,921,"L-Cysteine and its hydrochlorides-sodium and potassium salts",flour treatment agent,,
+472,922,Potassium persulphate,flour treatment agent,,
+473,923,Ammonium persulphate,flour treatment agent,,
+474,924a,Potassium bromate,flour treatment agent,,
+475,924b,Calcium bromate,flour treatment agent,,
+476,925,Chlorine,flour treatment agent,,
+477,926,Chlorine dioxide,flour treatment agent,,
+478,927a,Azodicarbonamide,flour treatment agent,,
+479,927b,Carbamide (urea),flour treatment agent,,
+480,928,Benzoyl peroxide,"flour treatment agent,Preservative",,
+481,929,Acetone peroxide,flour treatment agent,,
+482,930,Calcium peroxide,flour treatment agent,,
+483,938,Argon,packing gas,,
+484,939,Helium,packing gas,,
+485,940,Dichlorodifluoromethane,"Propellant, liquid freezant",,
+486,941,Nitrogen,"Packing gas, freezant",,
+487,942,Nitrous oxide,Propellant,,
+488,943a,Butane,Propellant,,
+489,943b,Isobutane,Propellant,,
+490,944,Propane,Propellant,,
+491,945,Chloropentafluoroethane,Propellant,,
+492,946,Octafluorocyclobutane,Propellant,,
+493,948,Oxygen,packing gas,,
+494,950,Acesulfame potassium,"Sweetener, flavour enhancer",,
+495,951,Aspartame,"Sweetener, flavour enhancer",,
+496,952,"Cyclamic acid (and Na, K, Ca Salts)",Sweetener,,
+497,953,Isomalt (isomaltitol),"Sweetener, anticaking agent,bulking agent, glazing agent",,
+498,954,"Saccharin (and Na, K, Ca salts)",Sweetener,,
+499,955,Sucralose (trichlorogalactosucrose),Sweetener,,
+500,956,,,,
+957,956,Thaumatin,"Sweetener, flavour enhancer",,
+502,958,Glycyrrhizin,"Sweetener, flavour enhancer",,
+503,959,Neohesperidine dihydrochalcone,Sweetener,,
+504,960,Stevioside,Sweetener,,
+505,964,Polyglycitol syrup,Sweetener,,
+506,965,Maltitol and matitol Syrup,"Sweetener, stabilizer, emulsifier",,
+507,966,Lactitol,"Sweetener, texturizer",,
+508,967,Xylitol,"Sweetener, humectant,stabilizer, Emulsifier, thickener",,
+509,968,Erythritol,"Sweetener, flavour enhancer,Humectant",,
+510,999,Qulillaia extracts,foaming agent,,
+511,1000,Cholic acid,Emulsifier,,
+512,1001,Choline salts and esters,Emulsifier,,
+513,1001(i),Choline acentate,Emulsifier,,
+514,1001(ii),Choline carbonate,Emulsifier,,
+515,1001(iii),Choline chloride,Emulsifier,,
+516,1001(iv),Choline citrate,Emulsifier,,
+517,1001(v),Choline tartrate,Emulsifier,,
+518,1001(vi),Choline lactate,Emulsifier,,
+519,1100,Amylases,flour treatment agent,,
+520,1101,Proteases,"flour treatment agent, stabilizer,tenderizer, flavour enhancer",,
+521,1101(i),Protease,"flour treatment agent, stabilizer,tenderizer, flavour enhancer",,
+522,1101(ii),Papain,"flour treatment agent, stabilizer,tenderizer, flavour enhancer",,
+523,1101(iii),Bromelain,"flour treatment agent, stabilizer,tenderizer, flavour enhancer",,
+524,1101(iv),Ficin,"flour treatment agent, stabilizer,tenderizer, flavour enhancer",,
+525,1102,Glucose oxidase,Antioxidant,,
+526,1103,Invertases,Stabilizer,,
+527,1104,Lipases,flavour enhancer,,
+528,1105,Lysozyme,Preservative,,
+529,1200,Polydextroses A and N,"bulking agent, stabilizer,thickener, Humectant texturizer",,
+530,1201,Polyvinylpyrrolidone,"bodying agent, stabilizer,clarifying agent, dispersingAgent",,
+531,1202,Polyvinylpolypyrrolidone,"colour stabilizer, colloidal,Stabilizer",,
+532,1503,Castor oil,release agent,,
+533,1505,Triethyl citrate,foam stabilizer,,
+534,1518,Triacetin,Humectant,,
+535,1520,Propylene glycol,"Humectant, Wetting agent,dispersing agent",,
+536,1521,Polyethylene glycol,antifoaming agent,,
+Supplementary List-Modified Starches,,,,,
+537,1400,"Dextrins, roasted starch whiteand yellow","Stabilizer, thickener, binder",,
+538,1401,Acid-treated starch,"Stabilizer, thickener, binder",,
+539,1402,Alkaline treated starch,"Stabilizer, thickener, binder",,
+540,1403,Bleached starch,"Stabilizer, thickener, binder",,
+541,1404,Oxidised starch,"Stabilizer, thickener, binder",,
+542,1405,"Starches, enzyme-treated",Thickener,,
+543,1410,Monostarch phosphate,"Stabilizer, thickener, binder",,
+544,1411,Distarch glycerol,"Stabilizer, thickener, binder",,
+545,1412,"Distarch phosphate esterified withsodium trimetaphosphate;","Stabilizer, thickener, binder",,
+546,1413,Phosphated distarch phosphate,"Stabilizer, thickener, binder",,
+547,1414,Acetylated distarch phosphate,"Emulsifier, thickener, binder",,
+548,1420,"Starch acetate esterified withAcetic anhydride","Stabilizer, thickener",,
+549,1421,"Starch acetate esterified withvinyl acetate","Stabilizer, thickener",,
+550,1422,Acetylated distarch adipate,"Stabilizer, thickener, binder,Emulsifier",,
+551,1423,Acetylated distarch glycord,"Stabilizer, thickener",,
+552,1440,Hydroxypropyl starch,"Stabilizer, thickener, binder,Emulsifier",,
+553,1442,Hydroxypropyl distarch phosphate,"Stabilizer, thickener",,
+554,1443,Hydroxypropyl distarch,"Stabilizer, thickener",,
+555,1450,Starch sodium octenyl succinate,"Stabilizer, thickener, binder.",,

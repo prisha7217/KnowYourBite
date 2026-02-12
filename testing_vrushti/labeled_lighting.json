@@ -1,0 +1,341 @@
+{
+    "test1.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test2.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test3.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test4.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test5.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test6.jpeg": {
+        "status": "success",
+        "ingredient_count": 7,
+        "ingredients": [
+            "Cocoa Solids",
+            "Almond Its",
+            "Vegetable Fat Emulsifier",
+            "e442",
+            "And Flavor",
+            "Fat In Traditional To Cocoa Butter",
+            "Gamay Containing Wheat And Soy"
+        ]
+    },
+    "test7.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test8.jpeg": {
+        "status": "success",
+        "ingredient_count": 6,
+        "ingredients": [
+            "Starch Extra Hot Fillets Cep",
+            "Sugar",
+            "Salt Distilled Vinegar Preservative",
+            "Potassium Soba",
+            "e202",
+            "Stabilizer Xanthan Gum"
+        ]
+    },
+    "test9.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test10.jpeg": {
+        "status": "success",
+        "ingredient_count": 31,
+        "ingredients": [
+            "Flour",
+            "Maida",
+            "Vegetable Fat",
+            "Palm Oil",
+            "Sugar",
+            "Maltodextrin",
+            "Cocoa Powder",
+            "Lactose",
+            "Starch",
+            "Corn",
+            "Tapioca",
+            "Whey",
+            "Raising Agent",
+            "Ammonium Carbonate",
+            "e503ii",
+            "Sodium Carbonate",
+            "e500ii",
+            "Disodium Diphosphate",
+            "e450i",
+            "Calcium Carbonate",
+            "Salt",
+            "Milk Powder",
+            "Flavouring",
+            "Pitted Flavour Enhancer",
+            "e621",
+            "e322i",
+            "Soya",
+            "Butter",
+            "Milk Fat",
+            "Dehydrated Vegetable",
+            "Parsley"
+        ]
+    },
+    "test11.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test12.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test13.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test14.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test15.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test16.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test17.jpeg": {
+        "status": "success",
+        "ingredient_count": 20,
+        "ingredients": [
+            "Vegetable Oil",
+            "Palm Olein",
+            "Starch",
+            "Cocoa Powder",
+            "Whey Powder",
+            "Milk",
+            "Emulsifier",
+            "Soya Lecithin",
+            "e322",
+            "Salt",
+            "Artificial Flavouring",
+            "Hazelnut",
+            "Vanilla",
+            "Maida",
+            "Corn Starch",
+            "Vegetable",
+            "Oil",
+            "Raisin",
+            "Sodium Carbonate",
+            "e500ii"
+        ]
+    },
+    "test18.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test19.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test20.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test21.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test22.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test23.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test24.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test25.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test26.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test27.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test28.jpeg": {
+        "status": "success",
+        "ingredient_count": 20,
+        "ingredients": [
+            "Milk Solids",
+            "Cocoa Butter",
+            "Cocoa",
+            "Salt",
+            "Fat",
+            "Palm Oil",
+            "Emulsifier",
+            "e322",
+            "e476",
+            "Humectant",
+            "e422",
+            "Raisin",
+            "Almond",
+            "Containing Vegetable Fat In",
+            "Traditional To Cocoa Butter",
+            "Containing Milk",
+            "Soya",
+            "Tree Nut",
+            "Gamay Containing Wheat",
+            "Barley"
+        ]
+    },
+    "test29.jpeg": {
+        "status": "success",
+        "ingredient_count": 13,
+        "ingredients": [
+            "Cocoa Butter",
+            "Cocoa Solids",
+            "Fractionated Fat",
+            "Emulsifier",
+            "Flat Sal Pan Vinifera",
+            "Almonds",
+            "Glazing Agent",
+            "e904",
+            "Stabilizer",
+            "Sugar",
+            "Milk",
+            "Tree Nut",
+            "Soy Gamay Containing Other Tree Nuts Sal"
+        ]
+    },
+    "test30.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test31.jpeg": {
+        "status": "success",
+        "ingredient_count": 40,
+        "ingredients": [
+            "Refined Wheat Flour",
+            "Maida",
+            "Palm Olein Oil",
+            "Egg",
+            "Cocoa Fillets",
+            "Sugar",
+            "Hydrogenated Fat",
+            "Vegetable Fat",
+            "Cocoa Solids",
+            "Emulsifier",
+            "e491",
+            "Dextrose",
+            "e322i",
+            "Tuna Turtle Flavouring Substances",
+            "Milk",
+            "Milk Chocolate Chips",
+            "Cocoa Butter",
+            "Milk Solids",
+            "Cocoa",
+            "Tuna Turtle Flavouring",
+            "High Maltose Syrup",
+            "Glucose",
+            "Iodised Salt",
+            "Brown Magnatum",
+            "Vanilla",
+            "Flavouring Substances",
+            "Colour",
+            "E150D",
+            "e471",
+            "Preservative",
+            "e202",
+            "e282",
+            "Stabilizer",
+            "e415",
+            "Baking Powder",
+            "Acidity Regulator",
+            "e330",
+            "Cucumbers In Rocket Ras Peri Traditional Meringue Stem",
+            "Containing Wheat",
+            "Milk And Soya Grit"
+        ]
+    },
+    "test32.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test33.jpeg": {
+        "status": "success",
+        "ingredient_count": 14,
+        "ingredients": [
+            "Processed Cheese Milk Products",
+            "Milk Solids",
+            "Cheese",
+            "Water",
+            "e339ii",
+            "Vitamin A",
+            "Butter",
+            "Emulsifier",
+            "e452i",
+            "e200",
+            "e235",
+            "Iodised Salt",
+            "Minerals",
+            "Preservative Zinc Noir Traditional Meringue Stem"
+        ]
+    },
+    "test34.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test35.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    },
+    "test36.jpeg": {
+        "status": "skipped",
+        "error": "File not found",
+        "ingredients": []
+    }
+}

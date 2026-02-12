@@ -1,0 +1,34 @@
+{
+    "test4.jpeg": {
+        "status": "success",
+        "extracted_text": "Iodized Salt, Mixed Spices (Chilli, Black Pepper), Dehydrated Garlic Powder, Starch, Tamarind Powder, Sugar, Onion Powder, Herbs (Parsley, Oregano), Natural & Nature Identical Flavours, Acidity Regulator (INS 330), Yeast Extract Powder, Anticaking Agent (INS 551)"
+    },
+    "test5.jpeg": {
+        "status": "success",
+        "extracted_text": "Water, Vegetable oil (soybean oil and rapeseed oil -low erucic),distilled vinegar, high fructose corn syrup, salt, garlic, sugar, onion, herbs and spices (oregano, red bell pepper), natural flavour (garlic), lemon juice concentrate, emulsifier: xanthan gum (415), sequestering agent: calcium disodium EDTA(385), color: annatto (160b), paprika (160c) caramel color (150d)"
+    },
+    "test9.jpeg": {
+        "status": "success",
+        "extracted_text": "Milk Chocolate (74%), (Sugar, Milk Solids (16%*), Cocoa Butter, Cocoa Solids, Fractionated Fat, Emulsifiers (442, 476), Flavours (Natural, Nature Identical and Artificial (Vanilla) Flavouring, Substances)). Almonds (22%), Glazing Agent (904), Stabilizers (414, 1400), Sugar, Liquid Glucose"
+    },
+    "test14.jpeg": {
+        "status": "success",
+        "extracted_text": "Refined Wheat Flour (Maida), Edible Vegetable Fat [Interesterified (Palm Oil & Palm Kernel Oil) & Fractionated Palm Oil] & Edible Vegetable Oil (Palm Oil), Sugar, Milk Solids (12.9%), Emulsifiers [INS 322(i) & INS 473], Leavening Agents [INS 503(ii) & INS 500(ii)], Edible Common Salt, Maltodextrin, Malt Extract (Barley), Hydrolysed Vegetable Protein, Yeast, Flour Treatment Agents [INS 1101(ii) & INS 1100(iii)], Yoghurt Powder & Flavour Enhancers (INS 627 & INS 631)."
+    },
+    "test18.jpeg": {
+        "status": "success",
+        "extracted_text": "Wheat Flour (38%), Oat (25%), Vegetable Oil (Palm Oil), Sugar, Strawberry Pieces (2.3%), Glucose Syrup, Leavening Agents [Ammonium Bicarbonate (INS 503(ii)), Sodium Bicarbonate (INS 500(ii))], Salt, Emulsifier [Soya Lecithin (INS 322(i))], Inulin, Flavourings (Contains Milk)."
+    },
+    "test20.jpeg": {
+        "status": "success",
+        "extracted_text": "Sugar, Fruit Pulp (25%) (Papaya 20.5%, Apple 4%, Strawberry 0.5%), Invert Sugar, Liquid Glucose, Thickener (INS 440), Acidity Regulators (INS 330, INS 331 (iii), INS 296), Vitamin C (As Ascorbic Acid 0.04%), Flavour (Nature - Identical), Colour (INS 150d)."
+    },
+    "test32.jpeg": {
+        "status": "success",
+        "extracted_text": "Sugar, Refined Wheat Flour (Maida), Eggs, Margarine, Liquid Glucose, Humectants [420(i), 422], Choco Drizzle (5%) {Sugar, Hydrogenated Vegetable Fat (Palm), Cocoa Solids, Emulsifier (322(i), 476), Natural & Artificial (Vanilla & Chocolate) Flavouring Substances}, Invert Syrup, Cocoa Solids (2.3%), Refined Sunflower Oil, Dextrose, Milk Solids, Colours [150c, 150d, 129, 102, 122, 132, 133], High Maltose Syrup, Liquid Shortening {Emulsifiers [477, 471, 322(i)] & Antioxidant (304)}, Emulsifiers [322(i), 471], Nature Identical & Artificial Flavouring Substances (Vanilla & Chocolate Truffle), Raising Agents [450(i), 500(ii)], Cake Gel {Emulsifiers [471, 475, 477 & 491] & Humectants (1520, 422)}, Preservatives (200, 282 & 202), Cake Mix {Thickeners (415, 1414), Emulsifier (471), Flour Treatment Agent (1100(iii))}, Iodised Salt, Stabilizer (415), Acidity Regulator (330)"
+    },
+    "test36.jpeg": {
+        "status": "success",
+        "extracted_text": "Cheese, emulsifying salts (452, 339, 331), iodized salt, class II preservatives (200, 234)."
+    }
+}

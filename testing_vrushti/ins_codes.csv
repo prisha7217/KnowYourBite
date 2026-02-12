@@ -1,0 +1,556 @@
+Code,Name,Technical functions
+100,Curcumins,Colour
+100(i),Curcumin,Colour
+100(ii),Turmeric,Colour
+101,Riboflavins,Colour
+101(i),Riboflavin,Colour
+101(ii),"Riboflavin 5-phosphate, sodium",Colour
+102,Tartrazine,Colour
+104,Quinoline yellow,Colour
+107,Yellow 2G,Colour
+110,Sunset yellow FCF,Colour
+120,Carmines,Colour
+121,Citrus red 2,Colour
+122,Azorubine / Carmoisine,Colour
+123,Amaranth,Colour
+124,Ponceau 4R,Colour
+125,Ponceau SX,Colour
+127,Erythrosine,Colour
+128,Red 2G,Colour
+129,Allurared AC/Fast Red E,Colour
+130,Manascorubin,Colour
+131,Patent blue V,Colour
+132,Indigotine,Colour
+133,Brilliant blue FCF,Colour
+140,Chlorophyll,Colour
+141,Copper chlorophylls,Colour
+141(i),"Chlorophyll copper complex,",Colour
+141(ii),"Chlorophyll copper complex, sodiumand potassium Salts",Colour
+142,Green S,Colour
+143,Fast green FCF,Colour
+150a,Caramel I-plain,Colour
+150b,Caramel II – caustic sulphite process,Colour
+150d,"Caramel IV-ammonia sulphiteProcess",Colour
+151,Brilliant black PN,Colour
+152,Carbon black (hydrocarbon),Colour
+153,Vegetable carbon,Colour
+154,Brown FK,Colour
+155,Brown HT,Colour
+160a,Carotenes,Colour
+160a(i),Beta-carotene (synthetic),Colour
+160a(ii),Natural extracts,Colour
+160b,Annatto extracts,Colour
+160c,Paprika Oleoresins,Colour
+160d,Lycopene,Colour
+160e,Beta-apo-carotental,Colour
+160f,"Beta-apo-8-carotenic acid, methyl or
+ethyl ester",Colour
+161a,Flavoxanthin,Colour
+161b,Lutein,Colour
+161c,Krytoxanthin,Colour
+161d,Rubixanthin,Colour
+161e,Violoxanthin,Colour
+161f,Rhodoxanthin,Colour
+161g,Canthaxanthin,Colour
+162,Beet red,Colour
+163,Anthocyanins,Colour
+163(i),Anthocyanins,Colour
+163(ii),Anthocyanins,Colour
+163(iii),Blackcurrant extract,Colour
+164,Gardenia yellow,Colour
+166,Sandalwood,Colour
+170,Calcium carbonates,"Surface colourant, anticaking agent,stabilizer"
+170(i),Calcium carbonate,anticaking agent
+170(ii),Calcium hydrogen carbonate,anticaking agent
+171,Titanium dioxide,Colour
+172,Iron oxides,Colour
+172(i),"Iron oxide, black",Colour
+172(ii),"Iron oxide, red",Colour
+172(iii),"Iron oxide, yellow",Colour
+173,Aluminium,Colour
+174,Silver,Colour
+175,Gold,Colour
+180,Lithol rubine BK,Colour
+181,"Tannins, food grade","Colour, emulsifier, stabilizer, thickener"
+182,Orchil,Colour
+200,Sorbic acid,Preservative
+201,Sodium sorbate,Preservative
+202,Potassium sorbate,Preservative
+203,Calcium sorbate,Preservative
+209,Heptyl p-hydroxybenzoate,Preservative
+210,Benzoic acid,Preservative
+211,Sodium benzoate,Preservative
+212,Potassium benzoate,Preservative
+213,Calcium Benzoate,Preservative
+214,Ethyl p-hydroxybenzoate,Preservative
+215,Sodium ethyl p-hydroxybenzoate,Preservative
+216,Propyl p-hydroxybenzoate,Preservative
+217,Sodium propyl p-hydroxybenzoate,Preservative
+218,Methyl p-hydroxybenzoate,Preservative
+219,Sodium methyl p-hydroxybenzoate,Preservative
+220,Sulphur dioxide,"Preservative, antioxidant"
+221,Sodium sulphite,"Preservative, antioxidant"
+222,Sodium hydrogen sulphite,"Preservative, antioxidant"
+223,Sodium metabisulphite,"Preservative, bleaching agent, antioxidant"
+224,Potassium metabisulphite,"Preservative, antioxidant"
+225,Potassium sulphite,"Preservative, antioxidant"
+226,Calcium sulphite,"Preservative, antioxidant"
+227,Calcium hydrogen sulphite,"Preservative, antioxidant"
+228,Potassium bisulphate,"Preservative, antioxidant"
+230,Diphenyl,Preservative
+231,Ortho-phenylphenol,Preservative
+232,Sodium o-phenylphenol,Preservative
+233,Thiabendazole,Preservative
+234,Nisin,Preservative
+235,Pimaricin (natamycin),Preservative
+236,Formic acid,Preservative
+237,Sodium formate,Preservative
+238,Calcium formate,Preservative
+239,Hexamethylene tetramine,Preservative
+240,Formaldehyde,Preservative
+241,Gum guaicum,Preservative
+242,Dimethyl dicarbonate,Preservative
+249,Potassium nitrite,"Preservative, colour fixative"
+250,Sodium nitrite,"Preservative, colour fixative"
+251,Sodium nitrate,"Preservative, colour fixative"
+252,Potassium nitrate,"Preservative, colour fixative"
+260,"Acetic acid, glacial","Preservative, acidity regulator"
+261,Potassium acetates,"Preservative, acidity regulator"
+261(i),Potassium acetate,"Preservative, acidity regulator"
+261(ii),Potassium diacetate,"Preservative, acidity regulator"
+262,Sodium acetates,"Preservative, acidity regulator,Sequestrant"
+262(i),Sodium acetate,"Preservative, acidity regulator,Sequestrant"
+262(ii),Sodium diacetate,"Preservative, acidity regulator,Sequestrant"
+263,Calcium acetate,"Preservative, stabilizer, acidity Regulator"
+264,Ammonium acetate,Acidity regulator
+265,Dehydroacetic acid,Preservative
+266,Sodium dehydroacetate,Preservative
+270,"Lactic acid (L-, D—and Dl-)",Acidity regulator
+280,Propionic acid,Preservative
+281,Sodium propionate,Preservative
+282,Calcium propionate,Preservative
+283,Potassium propionate,Preservative
+284,Boric acid ,Preservative
+290,Carbon dioxide,"Carbonating agent, Packing agent"
+291,Malic acid(DL-L-),"Acidity regulator , falvourin agent"
+297,Fumaric acid,acidity regulator
+300,Ascorbic acid (L),Antioxidant
+301,Sodium ascorbate,Antioxidant
+302,Calcium ascorbate,Antioxidant
+303,Potassium ascorbate,Antioxidant
+304,Ascorbyl palmitate,Antioxidant
+305,Ascorbyl stearate,Antioxidant
+306,Mixed tocopherols,Antioxidant
+307,Alpha-tocopherol,Antioxidant
+308,Synthetic gamma-tocopherol,Antioxidant
+309,Synthetic delta-tocopherol,Antioxidant
+310,Propyl gallate,Antioxidant
+311,Octyl gallate,Antioxidant
+312,Dodecyl gallate,Antioxidant
+313,Ethyl gallate,Antioxidant
+314,Guaiac resin,Antioxidant
+315,Isoascorbic acid,Antioxidant
+316,Sodium isoascorbate,Antioxidant
+317,Potassium isoascorbate,Antioxidant
+318,Calcium isoascrobate,Antioxidant
+319,Tertiary butylhydroquinone,Antioxidant
+320,Butylated hydroxyanisole,Antioxidant
+321,Butylated hydroxytoluene,Antioxidant
+322,Lecithins,"Antioxidant, emulsifier"
+323,Anoxomer,Antioxidant
+324,Ethoxyquin,Antioxidant
+325,Sodium lactate,"antioxidant, synergist, humectant, bulkingagent"
+326,Potassium lactate,"antioxidant, synergist, acidity Regulator"
+327,Calcium lactate,"acidity regulator, flour treatment agent"
+328,Ammonium lactate,"acidity regulator, flour treatment agent"
+329,"Magnesium lactate (D-,L-)","acidity regulator, flour treatment agent"
+330,Citric acid,"acidity regulator, synergist for Sequestrant"
+331,Sodium citrates,"acidity regulator, sequestrant emulsifierstabilizer"
+331(i),Sodium dihydrogen citrate,"acidity regulator, sequestrant emulsifer,stabilizer"
+331(ii),Disodium monohydrogen citrate,"acidity regulator, stabilizer, sequestrant,emulsifier"
+331(iii),Trisodium citrate,"acidity regulator, sequestrant, emulsifier,Stabilizer"
+332,Potassium citrates,"acidity regulator, sequestrant, Stabilizer"
+332(i),Potassium dihydrogen citrate,"acidity regulator, sequestrant, Stabilizer"
+332(ii),Tripotassium citrate,"acidity regulator, sequestrant, Stabilizer"
+333,calcium citrates,"acidity regulator, firming agent,Sequestrant"
+334,Tartaric acid [L(+)-],"acidity regulator, sequestrant, antioxidantsynergist"
+335,Sodium tartrates,"Stabilizer, sequestrant,"
+335(i),Monosodium tartrate,"Stabilizer, sequestrant"
+335(ii),Disodium tartrate,"Stabilizer, sequestrant"
+336,Potassium tartrate,"Stabilizer, sequestrant"
+336(i),Monopotassium tartrate,"Stabilizer, sequestrant"
+336(ii),Dipotassium tartrate,"Stabilizer, sequestrant"
+337,Potassium Sodium tartrate,Stabilaizer Sequestrant
+338,Orthophosphoric acid,"acidity regulator, antioxidant Synergist"
+339,Sodium phosphates,"acidity regulator, texturizer, sequestrant,stabilizer Emulsifier, water retentionagent"
+339(i),Monosodium orthophosphate,"Acidity regulator, texturizer, Sequestrant,stabilizer, Emulsifier, water retentionagent"
+339(ii),Disodium orthophosphate,"acidity regulator, texturizer, sequestrant,stabilizer Emulsifier, water retentionagent"
+339(iii),Trisodium orthophosphate,"sequestrant, stabilizer, Emulsifier, waterretention agent, acidity regulator,Texturizer"
+340,Potassium Phosphates,"acidity regulator, texturizer, sequestrant,stabilizer, Emulsifier, water retentionAgent"
+340(i),Monopotassium orthophosphate,"acidity regulator, texturizer,sequestrant, stabilizer Emulsifier, waterretention Agent"
+340(ii),Dipotassium orthophosphate,"acidity regulator, texturizer, sequestrant,stabilizer, Emulsifier, water retentionAgent"
+340(iii),Tripotassium orthophosphate,"acidity regulator, texturizer, sequestrant,stabilizer, Emulsifier, water retentionAgent"
+341,Calcium phosphates,"acidity regulator, texturizer, waterretention agent, flour treatment agent,raising agent, firming agent, anticakingagent"
+341(i),Monocalcium orthophosphate,"acidity regulator, texturizer, waterretention agent, flour treatment agent,firming agent, anticaking agent"
+341(ii),Dicalcium orthophophate,"acidity regulator, texturizer, flour treatment agent, raising agent, firming agent, anticaking Agent"
+341(iii),Tricalcium orthophosphate,"acidity regulator, texturizer, waterretention agent, flourtreatment agent, firming agent,anticaking agent"
+342,Ammonium phosphates,"acidity regulator, flourtreatment agent"
+342(i),Monoamonium orthophosphate,"acidity regulator, flourtreatment agent"
+342(ii),Diammonium orthophosphate,"acidity regulator, flourtreatment agent"
+343,Magnesium phosphates,"acidity regulator, anticakingAgent"
+343(i),Monomagnesium orthophosphate,"acidity regulator, anticakingAgent"
+343(ii),Dimagnesium orthophosphate,"acidity regluator, anticakingAgent"
+343(iii),Trimagnesium orthophosphate,"acidity regulator, anticakingAgent"
+344,Lecithin citrate,Preservative
+345,Magnesium citrate,acidity regulator
+349,Ammonium malate,acidity regulator
+350,Sodium malates,"acidity regulator, humectant"
+350(i),Sodium hydrogen malate,"acidity regulator, humectant"
+350(ii),Sodium malate,"acidity regulator, humectant"
+351,Potassium malates.,acidity regulator
+351(i),Potassium hydrogen malate,acidity regulator
+351(ii),Potassium malate,acidity regulator
+352,Calcium malates,acidity regulator
+352(i),Calcium hydrogen malate,acidity regulator
+352(ii),Calcium malate,acidity regulator
+353,Metatartaric acid,acidity regulator
+354,Calcium tartrate,acidity regulator
+355,Adipic acid,acidity regulator
+356,Sodium adipates,acidity regulator
+357,Potassium adipates,acidity regulator
+359,Ammonium adipates,acidity regulator
+363,Succinic acid,acidity regulator
+364(i),Monosodium succinate,"acidity regulator, flavourEnhancer"
+364(ii),Disodium succinate,"acidity regulator, flavourEnhancer"
+365,Sodium fumarates,acidity regulator
+366,Potassium fumarates,acidity regulator
+367,Calcium fumarates,acidity regulator
+368,Ammonium fumarates,acidity regulator
+370,"1, 4-Heptonolactone","acidity regulator, sequestrant"
+375,Nicotinic acid,Colour retention agent
+380,Ammonium citrates,acidity regulator
+381,Ferric ammonium citrate,anticaking agent
+383,Calcium glycerophosphate,"Thickener, gelling agent,Stabilizer"
+384,Isopropyl citrates,"Antioxidant, Preservative,Sequestrant"
+385,"Calcium disodium ethylene-diamine-tetra-acetate","Antioxidant, Preservative,Sequestrant"
+386,"Disodium ethylene-diamine-tetra-acetate","Antioxidant, Preservative,Sequestrant"
+387,Oxy stearin,"Antioxidant, sequestrant"
+388,Thiodipropionic acid,Antioxidant
+389,Dilauryl thiodipropionate,Antioxidant
+390,Distearyl thiodipropionate,Antioxidant
+391,Phytic acid,Antioxidant
+399,Calcium lactobionate,Stabilizer
+400,Alginic acid,"Thickener, stabilizer"
+401,Sodium alginate,"Thickener, stabilizer, gellingAgent"
+402,Potassium alginate,"Thickener, stabilizer"
+403,Ammonium alginate,"Thickener, stabilizer"
+404,Calcium alginate,"Thickener, stabilizer, gellingAgent, antifoaming agent"
+405,Propylene glycol alginate,"Thickener, emulsifier"
+406,Agar,"Thickener, gelling agent, Stabilizer"
+407,"Carrageenan and its Na, K,NH4 salts (includes furcellaran)","Thickener, gelling agent,Stabilizer"
+407a,Processed Euchema Seaweed (PES),"Thickener, stabilizer"
+408,Bakers yeast glycan,"Thickener, gelling agent,Stabilizer"
+409,Arabinogalactan,"Thickener, gelling agent, Stabilizer"
+410,Carob bean gum,"Thickener, Stabilizer"
+411,Oat gum,"Thickener, Stabilizer"
+412,Guar gum,"Thickener, Stabilizer,Emulsifier"
+413,Tragacanth gum,"Thickener, Stabilizer,Emulsifier"
+414,Gum arabic (acacia gum),"Thickener, Stabilizer"
+415,Xanthan gum,"Thickener, Stabilizer,emulsifier, foaming agent"
+416,Karaya gum,"Thickener, Stabilizer"
+417,Tara gum,"Thickener, Stabilizer"
+418,Gellan gum,"Thickener, Stabilizer, gellingAgent"
+419,Gum ghatti,"Thickener, Stabilizer,Emulsifier"
+420,Sorbitol and sorbitol syrup,"Sweetener, Humectant,sequestrant, Texturizer,Emulsifier"
+421,Mannitol,"Sweetener, anticaking agent"
+422,Glycerol,"Humectant, bodying agent"
+424,Curd lan,"Thickener, Stabilizer"
+425,Konjac flour,Thickener
+429,Peptones,Emulsifier
+430,Polyoxyethylene (8) stearate,Emulsifier
+431,Polyoxyethylene (40) stearate,Emulsifier
+432,Polyoxyethylene (20) sorbitan Monolaurate,
+433,"Polyoxyethylene (20) sorbitan
+Monoleate","Emulsifier, dispersing agent"
+434,"Polyoxyethylene (20) sorbitanMonopalmitate","Emulsifier, dispersing agent"
+435,"Polyoxyethylene (20) sorbitanMonostearate","Emulsifier, dispersing agent"
+436,"Polyoxyethylene (20) sorbitanTristearate","Emulsifier, dispersing agent"
+440,Pectins,"Thickener, emulsifier,Stabilizer, gelling agent"
+441,"Superglycerinated hydrogenatedrapeseed oil",Emulsifier
+442,"Ammonium salts of phosphatidicAcid",Emulsifier
+443,Brominated vegetable oil,"Emulsifier, stabilizer"
+444,Sucrose acetate isobutyrate,"Emulsifier, stabilizer"
+445,Glycerol esters of wood resin,"Emulsifier, stabilizer"
+446,Succistearin,Emulsifier
+450,Diphosphates,"acidity regulator, texturizer, sequestrant, stabilizer, Emulsifier, water retention Agent"
+450(i),Disodium diphosphate,"acidity regulator, texturizer,sequestrant, stabilizer,Emulsifier, water retention"
+450(ii),Trisodium diphosphate,"acidity regulator, texturizer, sequestrant, stabilizer, Emulsifier, water retention Agent"
+450(iii),Tetrasodium diphosphate,"acidity regulator, texturizer, sequestrant, stabilizer, Emulsifier, water retention Agent"
+450(iv),Dipotassium diphosphate,"acidity regulator, texturizer, sequestrant, stabilizer, Emulsifier, water retention Agent"
+450(v),Tetrapotassium diphosphate,"Emulsifier, Stabilizer, acidity regulator, raising agent Sequestrant, water retention Agent"
+450(vi),Dicalcium diphosphate,Agent
+450(vii),Calcium dihydrogen diphosphate,"Emulsifier, raising agent, stabilizer, sequestrant, acidity, regulator, water retention agent"
+450(viii),Dimagnesium diphosphate,"Emulsifier, water retention"
+451,Triphosphates,Agent
+451(i),Pentasodium,"Sequestrant, acidity regulatorTexturizer"
+451(ii),Pentapotassium triphosphate,"Sequestrant, acidity regulator,Texturizer"
+452,Polyphosphates,"Sequestrant, acidity regulator,Texturizer"
+452(i),Sodium polyphosphate,"acidity regulator, texturizer,sequestrant stabilizer,Emulsifier, water retentionAgent"
+452(ii),Potassium Polyphosphate,"acidity regulator, texturizer,sequestrant stabilizer,Emulsifier, water retentionAgent"
+452(iii),Sodium calcium polyphosphate,"acidity regulator, texturizer,sequestrant stabilizer,Emulsifier, water retentionAgent"
+452(iv),Calcium polyphosphates,"Emulsifier, Stabilizer, acidityregulator, raising agent,Sequestrant, water retentionAgent"
+452(v),Ammonium polyphosphates,"Emulsifier, Stabilizer, acidity regulator, raising agent, Sequestrant, water retention Agent"
+458,Gamma Cyclodextrin,"Emulsifier, Stabilizer, acidityregulator, raising agent,Sequestrant, water retentionAgent"
+459,Beta-cyclodextrin,"Stabilizer, binder"
+460,Cellulose,"Stabilizer, binder"
+460(i),Microcystalline cellulose,"Emulsifier, dispersing agent,anticaking agent, texturizer"
+460(ii),Powdered cellulose,"Emulsifier, dispersing agent,anticaking agent"
+461,Methyl cellulose,"Emulsifier dispersing agent,anticaking agent"
+462,Ethyl cellulose,"Thickener, Emulsifier,Stabilizer"
+463,Hydroxypropyl cellulose,"Binder, filler"
+464,Hydroxypropyl methyl cellulose,"Thickener, Emulsifier,Stabilizer"
+465,Methyl ethyl cellulose,"Thickener, Emulsifier,Stabilizer"
+466,Sodium carboxymethyl cellulose,"Thickener antifoaming agent,Emulsifier, stabilizer"
+467,Ethyl hydroxyethyl cellulose,"Thickener, Emulsifier,Stabilizer"
+468,Croscaramellose,"Thickener, Emulsifier,Stabilizer"
+469,"Sodium carboxymethyl cellulose,enzymatically hydrolysed","Stabilizer, binder"
+470,"Salts of fatty acids (with base Al,Ca, Na, Mg, K, and NH4)","Thickener, stabilizer"
+471,"Mono-and di-glycerides of fattyacids","Emulsifier, Stabilizer,anticaking agent"
+472a,"Acetic and fatty acid esters ofglycerol","Emulsifier, Stabilizer"
+472b,"Lactic and fatty acid esters ofglycerol","Emulsifier, StabilizerSequestrant"
+472c,"Citric and fatty acid esters ofglycerol","Emulsifier, Stabilizer,Sequestrant"
+472d,"Tartaric acid esters of mono anddiglycerides of fatty acids","Emulsifier, Stabilizer,Sequestrant"
+472e,"Diacetyltartric and fatty acid ester ofglycerol","Emulsifier, Stabilizer,Sequestrant"
+472f,"Mixed tartaric, acetic and fattyacid esters of glycerol","Emulsifier, Stabilizer,Sequestrant"
+472g,Succinylated monoglycerides,"Emulsifier, Stabilizers,Sequestrant"
+473,Sucrose esters of fatty acids,"Emulsifier, Stabilizer,Sequestrant"
+474,Sucroglycerides,"Emulsifier, Stabilizer,Sequestrant"
+475,Polyglycerol esters of fatty acid,"Emulsifier, Stabilizer,Sequestrant"
+476,"Polyglycerol esters of interesteri-fied ricinoleic acid",Sequestrant
+477,"Propylene glycol esters of fattyAcids","Emulsifier, Stabilizer,Sequestrant"
+478,"Lactylated fatty acid esters ofglycerol and propylene glycol","Emulsifier, Stabilizer,Sequestrant"
+479,"Thermally oxidized soya beanoil with mono-and di-glyceridesof fatty acids","Emulsifier, Stabilizer,Sequestrant"
+480,Dioctyl sodium sulphosuccinate,"Emulsifier, Stabilizer,Sequestrant"
+481,Sodium lactylate,"Emulsifier, wetting agent"
+481(i),Sodium stearoyl lactylates,"Emulsifier, Stabilizer"
+481(ii),Sodium oleyl lactylate,"Emulsifier, Stabilizer"
+482,Calcium lactylates,"Emulsifier, Stabilizer"
+482(i),Calcium stearoyl lactylate,"Emulsifier, Stabilizer"
+482(ii),Calcium oleyl lactylates,"Emulsifier, Stabilizer"
+483,Stearyl tartrate,"Emulsifier, Stabilizer"
+484,Stearyl citrate,Flour treatment agent
+485,Sodium stearoyl fumarate,"Emulsifier, sequestrant"
+486,Calcium stearoyl fumarate,Emulsifier
+487,Sodium laurylsulphate,Emulsifier
+488,Ethoxylated mono-and di-glycerides,Emulsifier
+489,Methyl glucoside-coconut oil ester,Emulsifier
+491,Sorbitan monostearate,Emulsifier
+492,Sorbitan tristearate,Emulsifier
+493,Sorbitan monolaurate,Emulsifier
+494,Sorbitan monooleate,Emulsifier
+495,Sorbitan monopalmitate,Emulsifier
+496,Sorbitan trioleate,Emulsifier
+500,Sodium carbonates,"Stabilizer, Emulsifier"
+500(i),Sodium carbonate,"acidity regulator, raising agent,anticaking agent"
+500(ii),Sodium hydrogen carbonate,"acidity regluator, raising agent,anticaking agent"
+500(iii),Sodium sesquicarbonate,"acidity regulator, raising agent,anticaking agent"
+501,Potassium carbonates,"acidity regulator, raising agent,anticaking agent"
+501(i),Potassium carbonate,"acidity regulator, stabilizer"
+501(ii),Potassium hydrogen carbonate,"acidity regulator, stabilizer"
+503,Ammonium carbonates,"acidity regulator, stabilizer"
+503(i),Ammonium carbonate,"acidity regulator, raising agent"
+503(ii),Ammonium hydrogen carbonate,"acidity regulator, raising agent"
+504,Magnesium carbonates,"acidity regulator, raising agent"
+504(i),Magnesium carbonate,"acidity regulator, anticakingagent, colour retention agent"
+504(ii),Magnesium hydrogen carbonate,"acidity regulator, anticakingagent, colour retention agent"
+505,Ferrous carbonate,"acidity regulator, anticakingagent, colour retention agent"
+507,Hydrochloric acid,acidity regulatory acid
+508,Potassium chloride,gelling agent
+509,Calcium chloride,firming agent
+510,Ammonium chloride,flour treatment agent
+511,Magnesium chloride,firming agent
+512,Stannous chloride,"Antioxidant, colour retentionAgent"
+513,Sulphuric acid,acidity regulator
+514,Sodium sulphates,acidity regulator
+515,Potassium sulphates,Acidity regulator
+516,Calcium Sulphate,"Dough conditioner,Sequestrant, firming agent"
+517,Ammonium sulphate,"Flour treatment agent, stabilizer"
+518,Magnesium sulphate,firming agent
+519,Cupric sulphate,"colour fixative, preservative"
+520,Aluminium sulphate,firming agent
+521,Aluminium sodium Sulphate,firming agent
+522,Aluminium potassium Sulphate,"Acidity regulator, stabilizer"
+523,Aluminium ammonium Sulphate,"Stabilizer, firming agent"
+524,Sodium hydroxide,acidity regulator
+525,Potassium hydroxide,acidity regulator
+526,Calcium hydroxide,"acidity regulator, firming agent"
+527,Ammonium hydroxide,acidity regulator
+528,Magnesium hydroxide,"acidity regulator, colourretention agent"
+529,Calcium oxide,"acidity regulator, colourretention agent"
+530,Magnesium oxide,anticaking agent
+535,Sodium ferrocyanide,anticaking agent
+536,Potassium ferrocyanide,anticaking agent
+537,Ferrous hexacyanomanganate,anticaking agent
+538,Calcium ferrocyanide,anticaking agent
+539,Sodium thiosulphate,"antioxidant, sequestrant"
+541,Sodium aluminium phosphate,"acidity regulator, emulsifier"
+541(i),Sodium aluminium phosphate-acidic,"acidity regulator, emulsifier"
+541(ii),Sodium aluminium phosphate-basic,"acidity regulator, emulsifier"
+542,"Bone phosphate (essentially calciumphosphate, tribasic)","Emulsifier, anticaking agent,water retention agent"
+550,Sodium silicates,anticaking agent
+550(i),Sodium silicate,anticaking agent
+550(ii),Sodium metasilicate,anticaking agent
+551,"Silicon dioxide, amorphous",anticaking agent
+552,Calcium silicate,anticaking agent
+553,Magnesium silicates,"anticaking agent, dustingPowder"
+553(i),Magnesium silicate,"anticaking agent, dustingPowder"
+553(ii),Magnesium trisilicate,"anticaking agent, dustingPowder"
+553(iii),Talc,"anticaking agent, dustingPowder"
+554,Sodium aluminosilicate,anticaking agent
+555,Potassium aluminium silicate,anticaking agent
+556,Calcium aluminium silicate,anticaking agent
+557,Zinc silicate,anticaking agent
+558,Bentonite,anticaking agent
+559,Aluminium silicate,anticaking agent
+560,Potassium silicate,anticaking agent
+570,Fatty acids,"foam stabilizer, glazing agent,antifoaming agent"
+574,Gluconic acid (D-),"acidity regulator, raising agent"
+575,Glucono delta-lactone,"acidity regulator, raising agent"
+576,Sodium gluconate,Sequestrant
+577,Potassium gluconate,Sequestrant
+578,Calcium gluconate,"acidity regluator, firming agent"
+579,Ferrous gluconate,Colour retention agent
+580,Magnesium gluconate,"acidity regulator, firming agent"
+585,Ferrous lactate,colour retention agent
+586,4-Hexylresorcinol,"colour retention agent,Antioxidant"
+620,Glutamic acid (L (+)-),flavour enhancer
+621,Monosodium glutamate,flavour enhancer
+622,Monopotassium glutamate,flavour enhancer
+623,Calcium glutamate,flavour enhancer
+624,Monoammonium glutamate,flavour enhancer
+625,Magnesium glutamate,flavour enhancer
+626,Guanylic acid,flavour enhancer
+627,Disodium 5'-guanylate,flavour enhancer
+628,Dipoatassium 5'-guanlyate,flavour enhancer
+629,Calcium 5'-guanylate,flavour enhancer
+630,Inosinic acid,flavour enhancer
+631,Disodium 5'-inosinate,flavour enhancer
+632,Potassium Inosate,flavour enhancer
+633,Calcium 5'-inosinate,flavour enhancer
+634,Calcium 5'-ribonucleotides,flavour enhancer
+635,Disodium 5'-ribonucleotides,flavour enhancer
+636,Maltol,flavour enhancer
+637,Ethyl maltol,flavour enhancer
+638,Sodium L-Aspartate,flavour enhancer
+639,DL-Alanine,flavour enhancer
+640,Glycine,flavour enhancer
+641,L-Leucine,flavour enhancer
+642,Lysin hydrochloride,flavour enhancer
+900a,Polydimethylsiloxane,"antifoaming agent, anticakingagent, emulsifier"
+900b,Methylphenylpolysiloxane,antifoaming agent
+901,"Beeswax, white and yellow","glazing agent, release agent"
+902,Candeilla Wax,glazing agent
+903,Carnaubawax,glazing agent
+904,Shellac,glazing agent
+905a,"Mineral oil, food grade","glazing agent, release agentsealing agent"
+905b,Petrolatum Petroleumielly,"glazing agent, release agent,sealing agent"
+905c,Petroleum wax,"glazing agent, release agent, sealing agent "
+905c(i),Microcrystallinewax,glazing agent
+905c(ii),Paraffin wax,glazing agent
+906,Benzoin gum,glazing agent
+907,Hydrogenated poly-1 decene,glazing agent
+908,Rice bran wax,glazing agent
+909,Spermaceti wax,glazing agent
+910,Wax esters,glazing agent
+911,Methyl esters of fatty acids,glazing agent
+913,Lanolin,glazing agent
+915,"Glycerol-, methyl-, or penta-erithrytol esters of colophane",glazing agent
+916,Calcium iodate,flour treatment agent
+917,Potassium iodate,flour treatment agent
+918,Nitrogen oxide,flour treatment agent
+919,Nitrosyl chloride,flour treatment agent
+920,"L-Cysteine and its hydrochlorides-sodium and potassium salts",flour treatment agent
+921,"L-Cysteine and its hydrochlorides-sodium and potassium salts",flour treatment agent
+922,Potassium persulphate,flour treatment agent
+923,Ammonium persulphate,flour treatment agent
+924a,Potassium bromate,flour treatment agent
+924b,Calcium bromate,flour treatment agent
+925,Chlorine,flour treatment agent
+926,Chlorine dioxide,flour treatment agent
+927a,Azodicarbonamide,flour treatment agent
+927b,Carbamide (urea),flour treatment agent
+928,Benzoyl peroxide,"flour treatment agent,Preservative"
+929,Acetone peroxide,flour treatment agent
+930,Calcium peroxide,flour treatment agent
+938,Argon,packing gas
+939,Helium,packing gas
+940,Dichlorodifluoromethane,"Propellant, liquid freezant"
+941,Nitrogen,"Packing gas, freezant"
+942,Nitrous oxide,Propellant
+943a,Butane,Propellant
+943b,Isobutane,Propellant
+944,Propane,Propellant
+945,Chloropentafluoroethane,Propellant
+946,Octafluorocyclobutane,Propellant
+948,Oxygen,packing gas
+950,Acesulfame potassium,"Sweetener, flavour enhancer"
+951,Aspartame,"Sweetener, flavour enhancer"
+952,"Cyclamic acid (and Na, K, Ca Salts)",Sweetener
+953,Isomalt (isomaltitol),"Sweetener, anticaking agent,bulking agent, glazing agent"
+954,"Saccharin (and Na, K, Ca salts)",Sweetener
+955,Sucralose (trichlorogalactosucrose),Sweetener
+956,Thaumatin,"Sweetener, flavour enhancer"
+958,Glycyrrhizin,"Sweetener, flavour enhancer"
+959,Neohesperidine dihydrochalcone,Sweetener
+960,Stevioside,Sweetener
+964,Polyglycitol syrup,Sweetener
+965,Maltitol and matitol Syrup,"Sweetener, stabilizer, emulsifier"
+966,Lactitol,"Sweetener, texturizer"
+967,Xylitol,"Sweetener, humectant,stabilizer, Emulsifier, thickener"
+968,Erythritol,"Sweetener, flavour enhancer,Humectant"
+999,Qulillaia extracts,foaming agent
+1000,Cholic acid,Emulsifier
+1001,Choline salts and esters,Emulsifier
+1001(i),Choline acentate,Emulsifier
+1001(ii),Choline carbonate,Emulsifier
+1001(iii),Choline chloride,Emulsifier
+1001(iv),Choline citrate,Emulsifier
+1001(v),Choline tartrate,Emulsifier
+1001(vi),Choline lactate,Emulsifier
+1100,Amylases,flour treatment agent
+1101,Proteases,"flour treatment agent, stabilizer,tenderizer, flavour enhancer"
+1101(i),Protease,"flour treatment agent, stabilizer,tenderizer, flavour enhancer"
+1101(ii),Papain,"flour treatment agent, stabilizer,tenderizer, flavour enhancer"
+1101(iii),Bromelain,"flour treatment agent, stabilizer,tenderizer, flavour enhancer"
+1101(iv),Ficin,"flour treatment agent, stabilizer,tenderizer, flavour enhancer"
+1102,Glucose oxidase,Antioxidant
+1103,Invertases,Stabilizer
+1104,Lipases,flavour enhancer
+1105,Lysozyme,Preservative
+1200,Polydextroses A and N,"bulking agent, stabilizer,thickener, Humectant texturizer"
+1201,Polyvinylpyrrolidone,"bodying agent, stabilizer,clarifying agent, dispersingAgent"
+1202,Polyvinylpolypyrrolidone,"colour stabilizer, colloidal,Stabilizer"
+1503,Castor oil,release agent
+1505,Triethyl citrate,foam stabilizer
+1518,Triacetin,Humectant
+1520,Propylene glycol,"Humectant, Wetting agent,dispersing agent"
+1521,Polyethylene glycol,antifoaming agent
+1400,"Dextrins, roasted starch whiteand yellow","Stabilizer, thickener, binder"
+1401,Acid-treated starch,"Stabilizer, thickener, binder"
+1402,Alkaline treated starch,"Stabilizer, thickener, binder"
+1403,Bleached starch,"Stabilizer, thickener, binder"
+1404,Oxidised starch,"Stabilizer, thickener, binder"
+1405,"Starches, enzyme-treated",Thickener
+1410,Monostarch phosphate,"Stabilizer, thickener, binder"
+1411,Distarch glycerol,"Stabilizer, thickener, binder"
+1412,"Distarch phosphate esterified withsodium trimetaphosphate;","Stabilizer, thickener, binder"
+1413,Phosphated distarch phosphate,"Stabilizer, thickener, binder"
+1414,Acetylated distarch phosphate,"Emulsifier, thickener, binder"
+1420,"Starch acetate esterified withAcetic anhydride","Stabilizer, thickener"
+1421,"Starch acetate esterified withvinyl acetate","Stabilizer, thickener"
+1422,Acetylated distarch adipate,"Stabilizer, thickener, binder,Emulsifier"
+1423,Acetylated distarch glycord,"Stabilizer, thickener"
+1440,Hydroxypropyl starch,"Stabilizer, thickener, binder,Emulsifier"
+1442,Hydroxypropyl distarch phosphate,"Stabilizer, thickener"
+1443,Hydroxypropyl distarch,"Stabilizer, thickener"
+1450,Starch sodium octenyl succinate,"Stabilizer, thickener, binder."

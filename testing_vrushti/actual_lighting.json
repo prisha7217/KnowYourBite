@@ -1,0 +1,34 @@
+{
+    "test6.jpeg": {
+        "status": "success",
+        "extracted_text": "Sugar., Mik Sollids (#22%), Cocoa Solids (#11%), Almond Bits (#11%), Cocoa Butter, Fractionated Vegetable Fat, Emulsifiers (442, 476) and Flavor (Artificial Flavoring Substance - Vanilla)"
+    },
+    "test8.jpeg": {
+        "status": "success",
+        "extracted_text": "Chilli (56%), Garlic, Sugar,  Distilled vinegar, Preservitive: Potassium sorbate (INS 202), Stabilizer: Xanthan gum (INS 415)"
+    },
+    "test10.jpeg": {
+        "status": "success",
+        "extracted_text": "Refined Wheat Flour (Maida), Vegetable Fat, (Palm Oil), Sugar, Maltodextrin, Cocoa Powder (2%), Lactose Starch (Corn, Tapioca), Whey Powder, Raising Agents, {Ammonium Bicarbonate [E503 (ii)], Sodium Bicarbonate [E500 (ii)], Disodium Diphosphate, [E450 (i)]}, Calcium Carbonate, Salt, Milk Powder, Flavourings, Permitted Flavour Enhancer, (Monosodium Glutamate E621), Emulsifier - Lecithin (E322i), (Soy), Butter (Milk Fat) and Dehydrated Vegetable  (Parsley)."
+    },
+    "test17.jpeg": {
+        "status": "success",
+        "extracted_text": "67% Cream: Sugar, Vegetable Oil (Palm Olein), Corn Starch, Cocoa Powder, Whey Powder (Milk), Emulsifier [Soy Lecithin (INS322 / E322)], Salt, Artificial Flavours (Hazelnut, Vanilla). 33% Wafer Cube: Refined Wheat Flour (Maida), Corn Starch, Vegetable Oil (Palm Olein), Emulsifier [Soy Lecithin (INS322 / E322)], Raising Agent [Sodium Bicarbonate (INS 500(ii) / E500(ii))], Salt"
+    },
+    "test28.jpeg": {
+        "status": "success",
+        "extracted_text": "Milk chocolate 85%: Sugar, Milk solids, Cocoa butter, Cocoa solids, Edible vegetable fats <5% (Sal fat, Palm oil), Emulsifiers (322, 476), Humectant (422). Inclusion (15%): Raisin (10%), Almond (5%)."
+    },
+    "test29.jpeg": {
+        "status": "success",
+        "extracted_text": "Milk Chocolate (74%) (Sugar, Milk Solids (16%), Cocoa Butter, Cocoa Solids, Fractionated Fat, Emulsifiers (442, 476), Flavours (Natural, Nature Identical and Artificial (Vanilla) Flavouring Substances)), Almonds (22%*), Glazing Agent (904), Stabilizers (414, 1400), Sugar, Liquid Glucose"
+    },
+    "test31.jpeg": {
+        "status": "success",
+        "extracted_text": "Sugar, Refined Wheat Flour (Maida), Refined Palmolein Oil, Eggs, Choco Callets (10%) [Sugar, Hydrogenated Vegetable Fat, Cocoa Solids, Emulsifier (491), Dextrose, Emulsifier [322(i)] & Natural Flavouring Substances], Milk Chocolate Chips (8%) [Sugar, Cocoa Butter, Milk Solids, Cocoa Solids, Dextrose, Emulsifier [322(i)] & Natural Flavouring Substances], Cocoa Solids (2%), High Maltose Syrup, Liquid Glucose, Iodised Salt, Artificial (Brownie Magnum & Vanilla) Flavouring Substances, Colour (150d), Emulsifier (471), Preservatives (202 & 282), Stabilizer (415), Baking Powder and Acidity Regulator (330)."
+    },
+    "test33.jpeg": {
+        "status": "success",
+        "extracted_text": "Cheese, Water, Milk Products (Milk Solids & Butter), Emulsifiers [452(i) & 339(iii)], Vitamins and Mineral*, Preservatives (200 & 235), Iodized Salt."
+    }
+}

@@ -1,0 +1,10 @@
+flask
+pandas
+numpy
+torch
+transformers
+accelerate
+sentencepiece
+huggingface-hub
+scikit-learn
+tqdm

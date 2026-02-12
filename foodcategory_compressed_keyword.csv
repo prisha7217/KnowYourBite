@@ -1,0 +1,222 @@
+﻿Category_Code,Base Type,Product Nature,Keywords (for matching / explanation)
+1,dairy,any,"dairy, milk, rennet, culture, starter culture"
+1.1,dairy,beverage,"milk, dairy drink,low fat milk ,skimmed milk"
+1.1.1,dairy,beverage,"milk, buttermilk,plain milk"
+1.1.1.1,dairy,beverage,"milk,cow milk,buffalo milk , toned milk, pasterurized milk"
+1.1.1.2,dairy,beverage,"buttermilk,bacterial culture,lactic acid "
+1.1.2,dairy,beverage,"flavoured milk, plain yoghurt drink"
+1.2,dairy,coagulated milk,"fermented milk, curd,flavoured milk,curdled milk, coagulated milk "
+1.3,dairy,condensed milk,"condensed milk, sweetened milk ,evaporated milk "
+1.3.1,dairy,condensed milk,"khoya, sweetened milk, condensed milk ,dairy whitener"
+1.3.2.2,non dairy whitener,non dairy whitener,"cream substitute,vegetable protein,vegetable fat with milk"
+1.4,dairy,cream,"cream,high-fat milk, full cream milk,whipping cream,heavy cream,milk fat"
+1.4.3,dairy,sour cream,"thickened cream, sour cream, cream substitute,"
+1.5,dairy,milk powder,"milk powder, dairy powder,milk protein"
+1.6,dairy,cheese,"cheese,cheese powder, paneer, chhana"
+1.6.1,cheese,unripe cheese,"fresh cheese,flavoured cheese,cream cheese,cottage cheese, malai paneer"
+1.6.2,cheese,ripe cheese,"moulded cheese,gouda,cheddar,cheese in brine"
+1.6.2.2,cheese,rind  of cheese,cheese rind 
+1.6.2.3,cheese powder,cheese powder,"spray- dried cheese,"
+1.6.3,whey chees ,whey cheese,"semi solid cheese, whey cheese"
+1.6.4,processed cheese,processed cheese,"flavoured cheese ,whey protein cheese"
+1.6.5,chesse ,imitation cheese,"imitation cheese,imtitation cheese powder,imitation cheese mix"
+1.7,dairy,dairy based dessert ,"ice cream, dairy dessert,dairy based filling,flavoured yoghurt,frozen dessert with milk,cream,chhena, khoya ,"
+1.8,dairy,liquid/powder,"whey,caesin,acid whey dried whey "
+2,fat,fat/oil,"fat, oil"
+2.1,fat,cooking medium,"edible oil, cooking oil"
+2.1.1,milk fat,cooking fat,"ghee, butter, anhydrous milk fat"
+2.1.2,vegetable fat,cooking oil,"vegetable oil,virgin oil,cold pressed oil,salad oil, sunflower oil, mustard oil, soybean oil, palm oil, rice bran oil, groundnut oil"
+2.1.3,animal fat,cooking fat,"animal fat, fish oil,lard"
+2.2,fat,spread,"butter, fat spread,dairy fat "
+2.2.1,milk fat,spread,butter
+2.2.2,fat blend,spread,"margarine, spread"
+2.3,fat,cream/topping,"non-dairy fat,vegetable fat,non dairy whipping cream,vegetable cream,imitation milk fat"
+2.4,fat,dessert,"vegetable fat dessert , non dairy dessert"
+3,water-based,frozen dessert,"ice, frozen, water-based,sorbets, flavoured ice "
+4,plant-based,fruit,"fruit, vegetable, plant-based,nuts, seeds , fungi, seaweeds,tuber, pulses, legumes"
+4.1,fruit,any,"apple, banana, orange, mango, grape, pineapple, strawberry, blueberry, lemon, lime, papaya, watermelon, melon"
+4.1.1,fruit,fresh,"fresh fruit,raw fruit"
+4.1.2,fruit,processed,"processed fruits,frozen fruits,dried fruits, dried nuts,dried seeds,dehydrated fruit,cured fruit ,preserved fruits,pickled fruits candied fruits ,canned fruits,sterilised, pasterusied,canned fruit"
+4.1.2.5,fruit,"fruit spread, jams","jams, fruit spread ,jelly, marmalades,fruit pulp,fruit puree"
+4.1.2.6,fruit,fruit chutney,"fruit paste, vegetable paste,chutney , mix"
+4.1.2.7,fruit,candied fruit,"glazed ,dried ,crystallised"
+4.1.2.8,fruit,fruit topping,"fruit pulp,cocnut milk,fruit sauce,coconut cream,concentrate"
+4.1.2.9,fruit,fruit based dessert,"rote gruze,fruit compote,frutgrod,nat de coco,mitsumame"
+4.1.2.10,fruit,fermented fruit,pickled fruit
+4.1.2.12,fruit,cooked fruit,"steamed,bakes,fried"
+4.2,vegetable,any,"potato, tomato, onion, garlic, ginger, carrot, cauliflower, cabbage, spinach, peas, corn, mushroom, pumpkin, cucumber"
+4.2.1,vegetable,fresh,"vegetable,fresh, raw, whole,seeds"
+4.2.2,vegetable,processed,"vegetable, processed, cooked, dried, canned, frozen, pickled, puree, paste, fermented"
+4.2.2.3,vegetable,processed,"oil,brine,salt,pickled,marinated"
+4.2.2.4,vegetable,canned,"pasteurized vegetable,canned,blanched,preserved"
+4.2.2.5,vegetable,puree,"puree, steamed"
+4.2.2.6,vegetable,dessert,"vegetable extract,pulp,sweet"
+4.2.2.8,vegetable,cooked vegetable,"steamed,boiled, baked, fried"
+5,sugar-based,any,"confectionery, sugar, sweet, cocoa butter, cocoa mass"
+5.1,cocoa-based,any,"cocoa, chocolate"
+5.1.1,cocoa-based,ingredient / mix,"cocoa powder, cocoa mass, cocoa mix,cocoa dust,cocoa l"
+5.1.2,cocoa-based,syrup,"cocoa syrup, chocolate syrup"
+5.1.3,cocoa-based,solid confectionery,"chocolate, cocoa butter, milk chocolate"
+5.1.4,cocoa-like,solid confectionery,"chocolate substitute, cocoa analogue"
+5.2,sugar-based,confectionery,"sugar candy, sweet"
+5.2.1,sugar-based,hard confectionery,"hard candy, lozenge, boiled sweet"
+5.2.2,sugar-based,soft confectionery,"soft candy, toffee, caramel, jelly"
+5.2.3,nut & sugar-based,confectionery,"nougat, marzipan, nut confectionery"
+5.3,gum-based,chewing product,"chewing gum, gum base"
+5.4,sugar-based,topping / sauce,"icing, frosting, sweet sauce, topping,flavoured syrups"
+6,cereal-based,any,"cereal, grain, pulse, legume"
+6.1,cereal-based,grain,"rice, wheat, maize, millet, oats"
+6.2,cereal-based,flour/starch,"flour, starch, atta, maida, semolina, suji, rava, besan, gram flour"
+6.2.1,cereal-based,flour,"wheat flour, rice flour"
+6.2.2,starch-based,starch,"starch, tapioca"
+6.3,cereal-based,ready-to-eat cereal,"cornflakes, oats, cereal"
+6.4,cereal-based,pasta/noodle,"pasta, noodles, vermicelli"
+6.4.1,cereal-based,pasta/noodle,fresh noodles
+6.4.2,cereal-based,pasta/noodle,dried pasta
+6.4.3,cereal-based,pre-cooked,instant noodles
+6.5,cereal-based,dessert,"halwa, pudding"
+6.6,cereal-based,batter/mix,"dosa mix, idli mix"
+6.7,cereal-based,pre-cooked,"poha, upma"
+6.8,soy-based,soy product,"soybean, soy protein"
+6.8.1,soy-based,beverage,soy milk
+6.8.3,soy-based,solid,tofu
+6.8.6,soy-based,fermented,fermented soy
+7,cereal-based,baked food,"bakery, baked, pizza, pizza base, yeast, baking powder, baking soda, raising agent, improver, shortening, gluten, leavening, dough conditioner"
+7.1,cereal-based,bread,"bread, bakery"
+7.1.1,cereal-based,bread,"bread, roll, roti, naan, paratha, kulcha, chapati, tortilla, bagel, croissant, bun, pav"
+7.1.1.1,cereal-based,bread,yeast bread
+7.1.1.2,cereal-based,bread,soda bread
+7.1.2,cereal-based,savoury snack,"cracker, savoury"
+7.1.3,cereal-based,baked food,"biscuit, muffin"
+7.1.4,cereal-based,bread-derived,"breadcrumbs, dough"
+7.1.5,cereal-based,bread,steamed bun
+7.1.6,cereal-based,baking mix,bread mix
+7.2,cereal-based,sweet bakery,"cake, cookie"
+7.2.1,cereal-based,sweet dessert,"cake, cookie, pie"
+7.2.2,cereal-based,sweet baked food,"doughnut, waffle"
+7.2.3,cereal-based,baking mix,"cake mix, pancake mix"
+8,meat-based,any,"meat, poultry, chicken, mutton, beef, pork, lamb, casing"
+8.1,meat-based,fresh,"raw meat, fresh poultry"
+8.1.1,meat-based,fresh cuts,"meat cuts, raw meat"
+8.1.2,meat-based,minced,minced meat
+8.2,meat-based,processed cuts,processed meat
+8.2.1,meat-based,cured/dried,"cured meat, salted meat"
+8.2.1.1,meat-based,cured,"cured meat, smoked meat"
+8.2.1.2,meat-based,dried,dried meat
+8.2.1.3,meat-based,fermented,fermented meat
+8.2.2,meat-based,cooked,cooked meat
+8.2.3,meat-based,frozen,frozen meat
+8.3,meat-based,minced processed,"sausage, minced meat"
+8.3.1,meat-based,cured minced,cured sausage
+8.3.1.1,meat-based,cured minced,sausage
+8.3.1.2,meat-based,dried minced,dried sausage
+8.3.1.3,meat-based,fermented,fermented sausage
+8.3.2,meat-based,cooked minced,cooked sausage
+8.3.3,meat-based,frozen minced,frozen sausage
+8.4,casing-based,casing,sausage casing
+9,aquatic-based,any,"fish, seafood"
+9.1,aquatic-based,fresh,"fresh fish, fresh seafood"
+9.1.1,aquatic-based,fresh,fish
+9.1.2,aquatic-based,fresh,"shrimp, crab, shellfish"
+9.2,aquatic-based,processed,processed fish
+9.2.1,aquatic-based,frozen,"frozen fish, frozen seafood"
+9.2.2,aquatic-based,frozen coated,battered fish
+9.2.3,aquatic-based,frozen minced,"fish paste, surimi"
+9.2.4,aquatic-based,cooked,cooked fish
+9.2.4.3,aquatic-based,fried,fried fish
+9.2.5,aquatic-based,preserved,"smoked fish, dried fish"
+9.3,aquatic-based,semi-preserved,"pickled fish, marinated fish"
+9.3.3,aquatic-based,roe,"fish roe, caviar"
+9.4,aquatic-based,canned / preserved,canned fish
+10,egg-based,any,egg / egg derivatives present
+10.1,egg-based,fresh,"whole egg, shell egg"
+10.2,egg-based,processed,"egg used as ingredient, not shell"
+10.2.1,egg-based,liquid processed,"liquid egg, pasteurised egg"
+10.2.2,egg-based,frozen,frozen egg
+10.2.3,egg-based,dried,"egg powder, dried egg"
+10.3,egg-based,preserved,"salted egg, preserved egg"
+10.4,egg-based,dessert,"custard, flan, egg pudding"
+11,sweetener-based,any,sugar / syrup / honey / sweetener present
+11.1,sugar-based,solid crystalline,"sugar, glucose, fructose"
+11.1.1,sugar-based,refined solid,"white sugar, dextrose, fructose"
+11.1.2,sugar-based,powdered,"icing sugar, powdered sugar"
+11.1.3,sugar-based,moist / syrup,"brown sugar, glucose syrup"
+11.1.4,milk-sugar,solid,lactose
+11.1.5,sugar-based,refined solid,refined sugar
+11.1.6,natural sugar,solid unrefined,"jaggery, gur"
+11.2,sugar-based,coarse solid,"demerara, lump sugar"
+11.3,sugar-based,liquid syrup,"invert sugar, molasses, HFCS"
+11.4,sugar-based,flavoured syrup,"caramel syrup, maple syrup"
+11.5,natural sweetener,natural liquid,honey
+11.6,high-intensity,non-nutritive,"stevia, aspartame, sucralose"
+12,mixed,any,"salt, spice, sauce, soup, seasoning"
+12.1,mineral,seasoning,"salt, sodium chloride"
+12.1.1,mineral,seasoning,"salt, iodized salt"
+12.1.2,mineral blend,seasoning,"low sodium salt, potassium chloride"
+12.2,plant-based,seasoning,"spice, masala, seasoning"
+12.2.1,plant-based,seasoning,"chilli, turmeric, cumin, masala"
+12.2.2,mixed,topping,"seasoning mix, noodle seasoning"
+12.3,fermented,liquid seasoning,"vinegar, acetic acid"
+12.4,seed-based,condiment,"mustard, mustard paste"
+12.5,mixed,prepared food,"soup, broth"
+12.5.1,mixed,ready-to-eat,"ready soup, canned soup"
+12.5.2,mixed,dry mix,"soup powder, stock cube"
+12.6,mixed,condiment,"sauce, gravy"
+12.6.1,fat-based,emulsified sauce,"mayonnaise, salad dressing"
+12.6.2,water-based,liquid sauce,"ketchup, chilli sauce, pizza sauce, pasta sauce, salsa, schezwan sauce"
+12.6.3,mixed,dry mix,"sauce mix, gravy mix"
+12.6.4,fermented,liquid seasoning,"soy sauce, fish sauce"
+12.7,mixed,semi-solid,"sandwich spread, salad"
+12.8,microbial,fermenting agent,yeast
+12.9,soy-based,seasoning,"soy sauce, miso"
+12.9.1,soy-based,paste,"miso, fermented soy"
+12.9.2,soy-based,liquid seasoning,soy sauce
+12.1,protein-based,protein isolate,"wheat gluten, pea protein"
+13,special-purpose,regulated food,"infant, medical, dietetic, supplement"
+13.1,infant-nutrition,regulated formula,"infant formula, baby formula"
+13.1.1,infant-nutrition,infant formula,"infant formula, 0–6 months"
+13.1.2,infant-nutrition,infant formula,"follow-up formula, 6–12 months"
+13.2,infant-nutrition,baby food,"weaning food, infant cereal"
+13.3,medical-nutrition,medical food,"medical nutrition, FSMP"
+13.4,dietetic,weight-loss formula,"meal replacement, slimming"
+13.5,dietetic,functional food,dietary supplement food
+13.6,supplement-based,supplement,"vitamin, mineral, supplement"
+14,water,beverage,"beverage, drink, liquid"
+14.1,water,non-alcoholic beverage,"soft drink, non alcoholic"
+14.1.1,water,plain beverage,"mineral water, drinking water"
+14.1.1.1,water,plain water,"mineral water, spring water"
+14.1.1.2,water,plain water,"bottled water, purified"
+14.1.2,fruit/vegetable,juice,"juice, extract"
+14.1.2.1,fruit,juice,"fruit juice, juice"
+14.1.2.2,vegetable,juice,vegetable juice
+14.1.2.3,fruit,concentrate,juice concentrate
+14.1.2.4,vegetable,concentrate,vegetable concentrate
+14.1.3,fruit/vegetable,diluted juice,nectar
+14.1.3.1,fruit,nectar,fruit nectar
+14.1.3.2,vegetable,nectar,vegetable nectar
+14.1.3.3,fruit,concentrate,nectar concentrate
+14.1.3.4,vegetable,concentrate,nectar concentrate
+14.1.4,water,flavoured beverage,"soft drink, flavoured"
+14.1.4.1,water,carbonated beverage,"soda, cola, carbonated"
+14.1.4.2,water,still beverage,"juice drink, iced tea"
+14.1.4.3,water,drink concentrate,"squash, syrup, powder"
+14.1.5,plant,brewed beverage,"coffee, tea,infusion"
+14.2,alcohol,alcoholic beverage,"alcohol, liquor"
+14.2.1,grain,alcoholic beverage,"beer, malt"
+14.2.2,fruit,alcoholic beverage,"cider, perry"
+14.2.3,grape,alcoholic beverage,wine
+14.2.3.1,grape,alcoholic beverage,still wine
+14.2.3.2,grape,alcoholic beverage,sparkling wine
+14.2.3.3,grape,alcoholic beverage,fortified wine
+14.2.4,fruit/grain,alcoholic beverage,"fruit wine, rice wine"
+14.2.5,honey,alcoholic beverage,"mead, honey wine"
+14.2.6,distilled alcohol,spirit,"whisky, vodka, rum"
+14.2.7,mixed,flavoured alcohol,"cocktails, alcopop"
+15,mixed,snack,"snack, savoury"
+15.1,cereal / tuber / pulse,fried or baked snack,"chips, namkeen, bhujia, sev, farsan, papad, murukku, chiwda, popcorn, crisps, nachos, puff"
+15.2,nuts,roasted / coated snack,"roasted nuts, coated nuts, nut mix, trail mix"
+15.3,fish,dried / flavoured snack,"fish snack, fish cracker, dried fish"
+4.2,vegetable,fresh,tomato
+4.2,vegetable,fresh,potato
+4.2,vegetable,fresh,onion
+4.2,vegetable,fresh,garlic

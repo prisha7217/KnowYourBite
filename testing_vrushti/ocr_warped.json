@@ -1,0 +1,174 @@
+{
+    "test1.jpeg": {
+        "status": "success",
+        "extracted_text": "INGREDIENTS: Noodles: Refined wheat flour, potato starch, palm, oil, mineral salts (INS 339(ii), INS 452(i), INS 500(), INS 501(i)), seasoning (yeast extract, soy sauce, salt, wheat starch, garlic, maltodextrin), colour (INS 101)., Soup Base: Seasoning (hydrolyzed vegetable protein, (contains soy), maltodextrin, yeast extract, soy sauce, vegetables, soybean oil, refined wheat flour), salt, spices, flavor enhancer (INS 621, INS 627, INS 631), sugar, glucose, shiitake mushroom., Flakes: Dried bok choy (25%), textured vegetable, protein soy, soy sauce, wheat gluten), drid shiitake, mushroom (20%), dried carrot (15%), dried red pepper (10%), dried green onion (10%). ALLERGV"
+    },
+    "test2.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test3.jpeg": {
+        "status": "success",
+        "extracted_text": "INGREDIENTS, Noodles: Refined wheat flour (Maida), Palm oil, lodized salt, Whe, luten Thickeners (508 & 412) Acidity regulators (501) & 500, Humectant (451@), Masala *TASTEMAKER® Mixed Spices (36.5%) (Garlic powder, Red dhili, powder, Red chilli bits, Black pepper powder, Ginger powder, Cury spie, extract blend), Soya sauce powder (Soya sauce (4.1%), Maltodextrin S, Color (150c)), lodized salt, Sugar, Thickeners (508 & 412), Starch, Flavou, enhancer (635), Acidity regulator (330), Dehydrated spring onion (2%), Yeast extract powder, Palm oil and Color (150d)., Allergen Note: Contains Wheat, Sesame and Soy., May Contain Oats & Milk."
+    },
+    "test4.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test5.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test6.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test7.jpeg": {
+        "status": "success",
+        "extracted_text": "DRANGE & LIME: INAEDIENTS:SUGAR, LIQUID GLUCOSE, ACIDITY REGULATORS [INS 330, INS 270, INS 29, NS 325, INS 331) ARTIFICIAL FLAVOURING SUBSTANCES (ORANGE), HUMECTANT NS 422, NATURE IDENTICAL FLAVOURING SUBSTANCES (LIME), ORANGE FRUT POWDER (0.01%)ND COLOURS (INS S110, INS 102, INS 133), ACTAIOY, KE  NUTRITIONAL INEORMATION.JA NEOCEDL"
+    },
+    "test8.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test9.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test10.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test11.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test12.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test13.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test14.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test15.jpeg": {
+        "status": "success",
+        "extracted_text": "INGREDIENTS: REFINED WHEAT FLOUR (MAIDA), EDIBLE, VEGETABLE FAT [PARTIALL GENATED VEGETABLE FAT], CHOCOLATE CHIP MILK (T7%) [SUGAR EDIBLE VEGETABLE FAT, (HYDROGENATED), MILK SOLIDS & COCOA SOLIDS, EMULSIFIER, (INS 322, INS 476). CONTAINS ADDED ARTIFICIAL AND NATURAL, FLAVOUR- VANILLAT SUGAR, DESSICATED COCONUT POWDER, (6%), INVERT SYRUP SOYA FLOUR, POTATO STARCH, MILK, SOLIDS(0.5%), RAISING AGENT (INS 50O(), INS 503(i)), IODISED SALT, EMULSIFIER (INS A72() & INS 464), ANTIOXIDANT(INS 320), PRESERVATIVE (INS 2O2)., CONTAINS TRANS FAT NOT MORE THAN SE, CONTAINS SATURATED FAT NOT MORE THA, (Numbers in brackets as per Intermational Numbering System), ALLERGEN INFORMATION: CONTAINS CEREALS, MILK, PRODUCTS.AND SOYA."
+    },
+    "test16.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test17.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test18.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test19.jpeg": {
+        "status": "success",
+        "extracted_text": "SUGAR BOILED CONFECTIONERY - SOFT CANDY, Ingredients: Sugar, Liquid Glucose, Thickeners, (INS 1401, INS 1404), Acidity Regulators [INS 330, INS 296, INS 350 i,INS 331 (i Flavr, aure-identicalFlavoringSubstances) Colus, (S 10, INS , INS T, INS 1, IS )"
+    },
+    "test20.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test21.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test22.jpeg": {
+        "status": "success",
+        "extracted_text": "Emulsifier (442), Almond); Milk Chocolate (44% *) (Sugar, E, Milk Solids (9% \"), Cocoa Butter, Cocoa Solids, Fractionated Fat, Emulsifiers (442, 476), Flavours (Natural, Nature, Identical and Artificial (Vanilla) Flavouring Substances))., CONTAINS COCOA BUTTER EQUIVALENT IN ADDITION TO COCOA BUTTER, Allergen Information: Contains Mik, Tree Nuts (Almonds, Cashews), Sulphites and Soy. May Contain Other Tree Nuts."
+    },
+    "test23.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test24.jpeg": {
+        "status": "success",
+        "extracted_text": "Ingredients: Sugar, Liquid Glucose, Milk Solids, Invert Sugar, Hydrogenated Oil, Cocoa, Solids, Cocoa Butter, Fractionated Fat, Emulsifiers (442, 471, 476), Hydrolyzed Vegetable, Protein, lodised Salt, Flavours (Natural, Nature Identical and Artificial (Milk, Caramel and, Vanilla) Flavouring Substances)., Allergen Information: Contains Milk, Soy, Sulphites., May Contain Peanut,Wheat, Barley and Tree Nut."
+    },
+    "test25.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test26.jpeg": {
+        "status": "success",
+        "extracted_text": "Ingredients: Liquid  Glucose, Sugar, Refined Wheat Flour (Maida), Invert Sugar, Acidity Regulators (INS 296, INS 330), Hydrogenated, Vegetable Oil, Flavour. (Nature Identical), Colours (INS1 133, INS, 110,INS 102, INS 129)"
+    },
+    "test27.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test28.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test29.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test30.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test31.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test32.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test33.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test34.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test35.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test36.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    }
+}

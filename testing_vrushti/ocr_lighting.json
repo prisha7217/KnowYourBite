@@ -1,0 +1,174 @@
+{
+    "test1.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test2.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test3.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test4.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test5.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test6.jpeg": {
+        "status": "success",
+        "extracted_text": "COMPOSITE CHOCOLATE, Ingredients: Sugar. Mik Solids (#22%), Cocoa Solids, (#11%), Almond Bits (11%). Cocoa Butte Fractionated, Vegetable Fat. Emulsifiers (442. 476) and Flavor (Artificial, Flavoring Substance - Vanila, CONTAINS COCOA BUTTER EQUIVALENT / VEGETABLE, FAT IN ADDITION TO COCOA BUTTER, ALLERGEN INFORMATION: CONTAINS MILK AND NUT., MAY CONTAIN WHEAT AND SOY."
+    },
+    "test7.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test8.jpeg": {
+        "status": "success",
+        "extracted_text": "Stiracha Extra Hot ChilltS ce, Ingredlents: Chi 56%, GarSugar, Salt Distilled vinegar. Presertive, Potaissium sorbate (INS 202), Stabilizer: Xanthan gum (INS15)"
+    },
+    "test9.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test10.jpeg": {
+        "status": "success",
+        "extracted_text": "INGREDIENTS: Refined Wheat, Flour (Maida), Vegetable Fat, (Palm Oil), Sugar, Maltodextrin, Cocoa Powder (2%), Lactose, Starch (Corn, Tapioca), Whey, Powder,  Raising Agents, {Ammonium Bicarbonate [E503, (ii)], Sodium Bicarbonate [E500, (ii)j, Disodium Diphosphate, [E450 (i)]}, Calcium Carbonate, Salt, Milk Powder, Flavourings, Permitted Flavour Enhancer, (Monosodium Glutamate E621), Emulsifier - Lecithin (E322i), (Soy), Butter (Milk Fat) and, Dehydrated Vegetable (Parsley)."
+    },
+    "test11.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test12.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test13.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test14.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test15.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test16.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test17.jpeg": {
+        "status": "success",
+        "extracted_text": "Ingredients: 67% Cream: Sugar, Vegetable Oil (Palm Olein), Com, Starch, Cocoa Powder, Whey Powder (Milk), Emulsifier r [Soy Lecithin, (INS322 /E322)], Salt, Artificial Plavours (Hazelnut, Vanilla)., 33% Water Cube: Refined Wheat Four (Maida),  Corn Starch, Vegetable, Oil (Palm Olein), Emulsifier [Soy Lecthin (INS322 / E322)], Raising, Agent [Sodium Bicarbonate (INSE0O0) /E500(ii))). 1, Salt., VANILLA). CONTAINS PERMITTED ADDEDRTIFICIAL FLAVOURS (HAZEL.NUT"
+    },
+    "test18.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test19.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test20.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test21.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test22.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test23.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test24.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test25.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test26.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test27.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test28.jpeg": {
+        "status": "success",
+        "extracted_text": "Product Category: Composite Chocolate., Ingredients: : Milk chocolate 85%: Sugar, Milk solids, Cocoa butter, Cocoa, solids, Edible vegetable fats <5% (Sal, at, Palm oil), Emulsifiers (322, 476), Humectant (422). Inclusion (15%): Raisin (10%), Almond (5%)., CONTAINS VEGETABLE FAT IN, ADDITION TO COCOA BUTTER., Contains Milk, Soy, Treenuts., May contain wheat, barley"
+    },
+    "test29.jpeg": {
+        "status": "success",
+        "extracted_text": "Filled Chocolate. Ingredients: Mik Chocolate   Milk Solids, 6%), Cocoa Butter, Coco Solids, Fractionated Fat, Emulsifiers 2, Flatat al anf niFa, Substances). Almonds (2%) Glazing Agent (904), Stabilizers (4 40., Sugar, LiQuId GlUCOSe. CONTAINS COCOA BUTTER EQUIVALENT IN, ADDITION TO COCOA BUTTER Allergen 1 Information: Contains, Milk, Tree Nut (Almonds), Soy. May Contain Other Tree Nuts. ksal"
+    },
+    "test30.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test31.jpeg": {
+        "status": "success",
+        "extracted_text": "PROPRIETARY FOOD (CAKE - 7.2.1), INGREDIENTS: SUGAR, REFINED WHEAT FLOUR (MAIDA), REFINED, PALMOLEIN OIL, EGGS, CHOCO CALLETS (10%) [SUGAR, HYDROGENATED, VEGETABLE FAT, COCOA SOLIDS, EMULSIFIER (491), DEXTROSE, EMULSIFIER [322(i)] & NA TURAL FLAVOURING SUBSTANCES], MILK, CHOCOLATE CHIPS (8%) [SUGAR, COCOA BUTTER, MILK SOLIDS, COCOA, SOLIDS, DEXTROSE, EMULSIFIER [322(i)] & NA TURAL FLAVOURING, SUBSTANCESI, COCOA SOLIDS (2%), HIGH MALTOSE SYRUP, LIQUID, GLUCOSE, IODISED SALT, ARTIFICIAL (BROWNIE MAGNUM & VANILLA), FLAVOURING SUBSTANCES, COLOUR (150d), EMULSIFIER (471), PRESERVATIVES (202 & 282), STABILIZER (415), BAKING POWDER AND, ACIDITY REGULATOR (330)., (Numbers in brackets as per International. Numbering System, CONTAINS WHEAT, EGGS, MILK  AND SOYA BRIT"
+    },
+    "test32.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test33.jpeg": {
+        "status": "success",
+        "extracted_text": "PROCESSED CHEESE MILK PRODUCTS (MILK SOLIDS, INGREDIENTS: CHEESE, WATER, & 339(ii), VITAMINS AND, & BUTTER), EMULSIFIERS [452(i) (200 & 235), IODIZED SALT., MINERAL* PRESERVATIVES NC nor International Numbering System)"
+    },
+    "test34.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test35.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    },
+    "test36.jpeg": {
+        "status": "error",
+        "error": "File not found",
+        "extracted_text": ""
+    }
+}

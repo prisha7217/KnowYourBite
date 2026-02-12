@@ -1,0 +1,172 @@
+.about {
+    padding-top: 48px;
+    padding-bottom: 60px;
+}
+
+.about__header {
+    margin-bottom: 40px;
+}
+
+/* ── Stats ────────────────────────────────────────────────────────── */
+.about__stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 36px;
+}
+
+.about__stat {
+    padding: 28px 20px;
+    text-align: center;
+}
+
+.about__stat-number {
+    display: block;
+    font-size: 2.2rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, var(--accent-green), var(--accent-blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1.1;
+    margin-bottom: 6px;
+}
+
+.about__stat-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--text-muted);
+}
+
+/* ── Sections ────────────────────────────────────────────────────── */
+.about__section {
+    padding: 32px;
+    margin-bottom: 28px;
+}
+
+.about__section-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent-blue);
+    margin-bottom: 24px;
+}
+
+/* ── Methodology ─────────────────────────────────────────────────── */
+.about__methodology {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.about__method-card {
+    display: flex;
+    gap: 18px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    transition: border-color var(--transition-fast);
+}
+
+.about__method-card:hover {
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.about__method-num {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent-green), var(--accent-blue));
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.about__method-title {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.about__method-desc {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    line-height: 1.65;
+}
+
+/* ── Tech Stack Grid ─────────────────────────────────────────────── */
+.about__tech-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.about__tech-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 14px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-subtle);
+}
+
+.about__tech-name {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.about__tech-desc {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* ── Datasets ────────────────────────────────────────────────────── */
+.about__datasets {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.about__dataset-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-subtle);
+}
+
+.about__dataset-name {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.about__dataset-count {
+    font-size: 0.82rem;
+    color: var(--accent-green);
+    font-weight: 600;
+}
+
+@media (max-width: 800px) {
+    .about__stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about__tech-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about__method-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
