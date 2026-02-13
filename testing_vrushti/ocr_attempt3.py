@@ -3,17 +3,15 @@ import numpy as np
 import os
 import re
 import logging
+import logging
+import psutil
 from paddleocr import PaddleOCR
 
 logging.getLogger("ppocr").setLevel(logging.ERROR)
 
 class FoodLabelOCR:
     def __init__(self, lang='en', debug_dir='ocr_debug'):
-        self.ocr_model = PaddleOCR(
-            use_textline_orientation=True,
-            lang=lang,
-            enable_mkldnn=False
-        )
+        self.ocr_model = PaddleOCR(use_angle_cls=True, lang='en')
         self.debug_dir = debug_dir
         if not os.path.exists(self.debug_dir):
             os.makedirs(self.debug_dir)
@@ -27,17 +25,29 @@ class FoodLabelOCR:
             cv2.BORDER_CONSTANT, value=[255, 255, 255]
         )
 
+    def log_memory(self, step_name, image=None):
+        process = psutil.Process(os.getpid())
+        mem = process.memory_info().rss / 1024 / 1024  # MB
+        dims = f"{image.shape[:2]}" if image is not None else "N/A"
+        print(f"[DIAGNOSIS] Step: {step_name} | Memory: {mem:.1f} MB | Dims: {dims}")
+
     def preprocess(self, image_path):
+        self.log_memory("Start Preprocess")
         img = cv2.imread(image_path)
         if img is None:
             print("Error: Could not read image.")
             return None
 
+        # Reverted downscaling logic as per user request
+        # MAX_DIM = 2048 ... (removed)
+
         self.save_step(img, "01_original")
+        self.log_memory("After Read", img)
 
         # 1. Perspective Correction
         warped = self._correct_perspective(img)
         self.save_step(warped, "02_warped_perspective")
+        self.log_memory("After Perspective", warped)
 
         # 2. GATED Deblur
         gray_for_blur_check = cv2.cvtColor(warped, cv2.COLOR_BGR2GRAY)
@@ -92,15 +102,26 @@ class FoodLabelOCR:
 
         # 5. CONDITIONAL UPSCALING (CAPPED)
         upscaled = self._upscale_by_text_height(gray_clahe, target_height=32)
+        
+        # MEMORY OPTIMIZATION: Cap final image size to prevent OOM on large images
+        up_h, up_w = upscaled.shape[:2]
+        if max(up_h, up_w) > 1500:
+            cap_scale = 1500 / max(up_h, up_w)
+            upscaled = cv2.resize(upscaled, None, fx=cap_scale, fy=cap_scale, interpolation=cv2.INTER_AREA)
+            print(f"[DEBUG] Post-upscale cap: {up_w}x{up_h} -> {upscaled.shape[1]}x{upscaled.shape[0]}")
+        
         self.save_step(upscaled, "05_upscaled_resolution")
+        self.log_memory("After Upscale", upscaled)
 
         # 6. DENOISE ONLY (NO MORPHOLOGY)
         denoised = cv2.fastNlMeansDenoising(upscaled, h=5)
         self.save_step(denoised, "06_denoised")
+        self.log_memory("After Denoise", denoised)
 
         # 7. Padding (Final Step before OCR)
         padded = self.add_padding(denoised, padding=40)
         self.save_step(padded, "07_final_with_padding")
+        self.log_memory("Final Preprocessed", padded)
 
         return padded
 
@@ -134,6 +155,8 @@ class FoodLabelOCR:
         # --- PHASE 2: Fallback to Deskewing (For images like test34) ---
         # This detects the angle of the text lines and straightens them.
         coords = np.column_stack(np.where(edged > 0))
+        if coords.size == 0:
+            return image
         angle = cv2.minAreaRect(coords)[-1]
         
         # Adjust angle logic for cv2.minAreaRect behavior

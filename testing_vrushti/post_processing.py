@@ -196,6 +196,9 @@ class IngredientRefiner:
 
     def process_ocr(self, raw_ocr):
 
+        if not raw_ocr or not isinstance(raw_ocr, str):
+            return []
+
         # Initial cleanup
 
         cleaned = raw_ocr.lower()

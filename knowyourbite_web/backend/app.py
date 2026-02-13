@@ -106,14 +106,23 @@ def health():
 # ── Main analysis endpoint ────────────────────────────────────────────────
 @app.route("/api/analyze", methods=["POST"])
 def analyze():
-    data = request.get_json(force=True)
+    try:
+        data = request.get_json(force=True)
+    except Exception:
+        return jsonify({"error": "Invalid JSON body."}), 400
+    if not data or not isinstance(data, dict):
+        return jsonify({"error": "Invalid request body."}), 400
     ingredients = data.get("ingredients", "").strip()
     product_name = data.get("product_name", "").strip()
 
     if not ingredients:
         return jsonify({"error": "Ingredients text is required."}), 400
 
-    result = engine.analyze(ingredients_text=ingredients, product_name=product_name)
+    try:
+        result = engine.analyze(ingredients_text=ingredients, product_name=product_name)
+    except Exception as e:
+        traceback.print_exc()
+        return jsonify({"error": f"Analysis engine error: {str(e)}"}), 500
 
     # Optional SLM explanation
     if _slm_explain:
@@ -219,6 +228,13 @@ def ocr_extract():
     if file.filename == "":
         return jsonify({"error": "Empty filename."}), 400
 
+    # Check file size (max 10 MB)
+    file.seek(0, 2)
+    size = file.tell()
+    file.seek(0)
+    if size > 10 * 1024 * 1024:
+        return jsonify({"error": "File too large. Maximum 10 MB."}), 413
+
     # Save to a temp file
     suffix = os.path.splitext(file.filename)[1] or ".jpg"
     tmp = tempfile.NamedTemporaryFile(delete=False, suffix=suffix)
@@ -233,6 +249,15 @@ def ocr_extract():
 
         # 2. OCR extraction
         raw_text = _ocr_pipeline.extract(clean_image)
+
+        # 2b. FALLBACK: If preprocessed image yields nothing, try raw image
+        if (not raw_text or not raw_text.strip()):
+            import cv2
+            raw_img = cv2.imread(tmp.name)
+            if raw_img is not None:
+                print("INFO: Preprocessed OCR empty, trying raw image fallback...")
+                raw_text = _ocr_pipeline.extract(raw_img)
+
         if not raw_text or not raw_text.strip():
             return jsonify({"error": "No text could be extracted from the image."}), 422
 
@@ -278,6 +303,13 @@ def ocr_analyze():
     file = request.files["image"]
     product_name = request.form.get("product_name", "").strip()
 
+    # Check file size (max 10 MB)
+    file.seek(0, 2)
+    size = file.tell()
+    file.seek(0)
+    if size > 10 * 1024 * 1024:
+        return jsonify({"error": "File too large. Maximum 10 MB."}), 413
+
     suffix = os.path.splitext(file.filename)[1] or ".jpg"
     tmp = tempfile.NamedTemporaryFile(delete=False, suffix=suffix)
     try:
@@ -291,6 +323,15 @@ def ocr_analyze():
             return jsonify({"error": "Image preprocessing failed."}), 422
 
         raw_text = _ocr_pipeline.extract(clean_image)
+
+        # FALLBACK: If preprocessed image yields nothing, try raw image
+        if not raw_text or not raw_text.strip():
+            import cv2
+            raw_img = cv2.imread(tmp.name)
+            if raw_img is not None:
+                print("INFO: Preprocessed OCR empty, trying raw image fallback...")
+                raw_text = _ocr_pipeline.extract(raw_img)
+
         if not raw_text or not raw_text.strip():
             return jsonify({"error": "No text could be extracted."}), 422
 
@@ -336,4 +377,4 @@ def ocr_analyze():
 # ── Run ────────────────────────────────────────────────────────────────────
 if __name__ == "__main__":
     print("KnowYourBite API running on http://localhost:5001")
-    app.run(debug=True, port=5001)
+    app.run(debug=True, port=5001, use_reloader=False)

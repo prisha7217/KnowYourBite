@@ -183,7 +183,9 @@ class RegulatoryEngine:
         for name, ins in self.data.name_to_ins_map.items():
             if len(name) > 3 and name in t:
                  found.add(ins)
-                 
+        
+        # Post-filter: only keep numbers that exist in our INS database
+        found = {ins for ins in found if ins in self.data.ins_map}
         return sorted(found)
 
     def _find_contexts(self, ingredients_text, product_name=""):
