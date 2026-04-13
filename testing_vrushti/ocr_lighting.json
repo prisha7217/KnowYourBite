@@ -78,7 +78,7 @@
     },
     "test17.jpeg": {
         "status": "success",
-        "extracted_text": "Ingredients: 67% Cream: Sugar, Vegetable Oil (Palm Olein), Com, Starch, Cocoa Powder, Whey Powder (Milk), Emulsifier r [Soy Lecithin, (INS322 /E322)], Salt, Artificial Plavours (Hazelnut, Vanilla)., 33% Water Cube: Refined Wheat Four (Maida),  Corn Starch, Vegetable, Oil (Palm Olein), Emulsifier [Soy Lecthin (INS322 / E322)], Raising, Agent [Sodium Bicarbonate (INSE0O0) /E500(ii))). 1, Salt., VANILLA). CONTAINS PERMITTED ADDEDRTIFICIAL FLAVOURS (HAZEL.NUT"
+        "extracted_text": "Ingredients: 67% Cream: Sugar, Vegetable Oil (Palm Olein), Com, Starch, Cocoa Powder, Whey Powder (Milk), Emulsifier [Soy Lecithin, (INS322 /E322)], Salt Artificial Flavours (Hazelnut, Vanilla)., 33% Wafer Cube: Refined Wheat Flour (Maida), Corn Starch, Vegetable, Oil (Palm Olein), Emulsifier [Soy Lecithin (INS322 E322)], Raising, Agent[ [Sodium Bicarbonate (INS5000) E500(i))). Salt., CONTAINS PERMITTED ADDEDRTIFICIAL FLAVOURS (HAZELNUT, VANILLA)."
     },
     "test18.jpeg": {
         "status": "error",
@@ -132,11 +132,11 @@
     },
     "test28.jpeg": {
         "status": "success",
-        "extracted_text": "Product Category: Composite Chocolate., Ingredients: : Milk chocolate 85%: Sugar, Milk solids, Cocoa butter, Cocoa, solids, Edible vegetable fats <5% (Sal, at, Palm oil), Emulsifiers (322, 476), Humectant (422). Inclusion (15%): Raisin (10%), Almond (5%)., CONTAINS VEGETABLE FAT IN, ADDITION TO COCOA BUTTER., Contains Milk, Soy, Treenuts., May contain wheat, barley"
+        "extracted_text": "Product Category: Composite Chocolate., Ingredients: Milk chocolate 85%: Sugar, Milk solids, Cocoa butter, Cocoa, solids, Edible vegetable fats <5% (Sal, fat, Palm oil), Emulsifiers (322, 476), Humectant (422). Inclusion (15%): Raisin (10%), Almond (5%)., CONTAINS VEGETABLE FAT IN, ADDITION TO COCOA BUTTER., Contains Milk, Soy, Treenuts., May contain wheat, barley"
     },
     "test29.jpeg": {
         "status": "success",
-        "extracted_text": "Filled Chocolate. Ingredients: Mik Chocolate   Milk Solids, 6%), Cocoa Butter, Coco Solids, Fractionated Fat, Emulsifiers 2, Flatat al anf niFa, Substances). Almonds (2%) Glazing Agent (904), Stabilizers (4 40., Sugar, LiQuId GlUCOSe. CONTAINS COCOA BUTTER EQUIVALENT IN, ADDITION TO COCOA BUTTER Allergen 1 Information: Contains, Milk, Tree Nut (Almonds), Soy. May Contain Other Tree Nuts. ksal"
+        "extracted_text": "Filled Chocolate. Ingredients: Milk Chocolate nihs) (%tL) Milk Solids, \"(4%91) Cocoa Butter, Cocoa Solids. Fractionated Fat, Emulsifiers (442, 476), Flavours (Natural, Nature Identical and Artificial (Vanilla) Flavouring, Substances)). Almonds (22%*), Glazing Agent (904).s Stabilizers (414, 1400), Sugar, Liquid Glucose, CONTAINS COCOA BUTTER EQUIVALENT IN, ADDITION TO COCOA BUTTER Allergen Information: :Contains, Milk, Tree Nut (Almonds), Soy. May Contain Other Tree Nuts., ksal"
     },
     "test30.jpeg": {
         "status": "error",
@@ -145,7 +145,7 @@
     },
     "test31.jpeg": {
         "status": "success",
-        "extracted_text": "PROPRIETARY FOOD (CAKE - 7.2.1), INGREDIENTS: SUGAR, REFINED WHEAT FLOUR (MAIDA), REFINED, PALMOLEIN OIL, EGGS, CHOCO CALLETS (10%) [SUGAR, HYDROGENATED, VEGETABLE FAT, COCOA SOLIDS, EMULSIFIER (491), DEXTROSE, EMULSIFIER [322(i)] & NA TURAL FLAVOURING SUBSTANCES], MILK, CHOCOLATE CHIPS (8%) [SUGAR, COCOA BUTTER, MILK SOLIDS, COCOA, SOLIDS, DEXTROSE, EMULSIFIER [322(i)] & NA TURAL FLAVOURING, SUBSTANCESI, COCOA SOLIDS (2%), HIGH MALTOSE SYRUP, LIQUID, GLUCOSE, IODISED SALT, ARTIFICIAL (BROWNIE MAGNUM & VANILLA), FLAVOURING SUBSTANCES, COLOUR (150d), EMULSIFIER (471), PRESERVATIVES (202 & 282), STABILIZER (415), BAKING POWDER AND, ACIDITY REGULATOR (330)., (Numbers in brackets as per International. Numbering System, CONTAINS WHEAT, EGGS, MILK  AND SOYA BRIT"
+        "extracted_text": "PROPRIETARY FOOD (CAKE - 7.2.1), INGREDIENTS: SUGAR, REFINED WHEAT FLOUR (MAIDA), REFINED, PALMOLEIN OIL, EGGS, CHOCO CALLETS (10%) [SUGAR, HYDROGENATED, VEGETABLE FAT, COCOA SOLIDS, EMULSIFIER (491), DEXTROSE, EMULSIFIER [322(i)] & NA TURAL FLAVOURING SUBSTANCES], MILK, CHOCOLATE CHIPS (8%) [SUGAR, COCOA BUTTER, MILK SOLIDS, COCOA, SOLIDS, DEXTROSE, EMULSIFIER [322(ij)] & NA TURAL FLAVOURING, SUBSTANCES, COCOA SOLIDS (2%), HIGH MALTOSE SYRUP, LIQUID, GLUCOSE, IODISED SALT, ARTIFICIAL (BROWNIE MAGNUM & VANILLA), FLAVOURING SUBSTANCES, COLOUR (150d), EMULSIFIER (471), PRESERVATIVES (202 & 282), STABILIZER (415), BAKING POWDER AND, ACIDITY REGULATOR (330)., (Numbers in brackets as per International. Numbering System, CONTAINS WHEAT, EGGS, I MILK AND SOYA BRIT"
     },
     "test32.jpeg": {
         "status": "error",
@@ -154,7 +154,7 @@
     },
     "test33.jpeg": {
         "status": "success",
-        "extracted_text": "PROCESSED CHEESE MILK PRODUCTS (MILK SOLIDS, INGREDIENTS: CHEESE, WATER, & 339(ii), VITAMINS AND, & BUTTER), EMULSIFIERS [452(i) (200 & 235), IODIZED SALT., MINERAL* PRESERVATIVES NC nor International Numbering System)"
+        "extracted_text": "PROCESSED CHEESE MILKPRODUCTS (MILK SOLIDS, INGREDIENTS: CHEESE, WATER, & 339(i)), VITAMINS AND, & BUTTER), EMULSIFIERS [452(i) (200 & 235), IODIZED SALT., MINERAL* PRESERVATIVES ner International Numbering System)"
     },
     "test34.jpeg": {
         "status": "error",

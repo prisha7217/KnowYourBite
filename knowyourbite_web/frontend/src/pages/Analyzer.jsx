@@ -355,6 +355,39 @@ export default function Analyzer() {
                         </div>
                     )}
 
+                    {/* ML Health Risk Score */}
+                    {result.health_risk && (
+                        <div className="analyzer__section glass-card" style={{ borderLeft: '4px solid #28a745' }}>
+                            <h2 className="analyzer__section-title">ML Health Risk Score</h2>
+                            <div className="analyzer__meta-item" style={{ marginBottom: 0 }}>
+                                <span className={`badge`} style={{ 
+                                    backgroundColor: result.health_risk.tier_id === 0 ? '#d4edda' : result.health_risk.tier_id === 1 ? '#fff3cd' : '#f8d7da',
+                                    color: result.health_risk.tier_id === 0 ? '#155724' : result.health_risk.tier_id === 1 ? '#856404' : '#721c24',
+                                    padding: '8px 12px', fontSize: '14px'
+                                }}>
+                                    Risk Tier: {result.health_risk.tier_label} (Score: {result.health_risk.estimated_score}/100)
+                                </span>
+                                {result.health_risk.is_ml_prediction && (
+                                    <small style={{ color: 'green', display: 'block', marginTop: '8px' }}>✓ Random Forest Prediction</small>
+                                )}
+                            </div>
+                        </div>
+                    )}
+
+                    {/* RAG Context */}
+                    {result.rag_context && (
+                        <div className="analyzer__section glass-card" style={{ borderLeft: '4px solid #f6a821' }}>
+                            <h2 className="analyzer__section-title">Regulatory Context (RAG)</h2>
+                            <div style={{
+                                fontFamily: 'monospace', fontSize: '12px', background: '#eee', 
+                                padding: '10px', borderRadius: '4px', whiteSpace: 'pre-wrap', 
+                                maxHeight: '200px', overflowY: 'auto', color: '#333'
+                            }}>
+                                {result.rag_context}
+                            </div>
+                        </div>
+                    )}
+
                     {/* Regulatory */}
                     {result.regulatory_analysis && Object.keys(result.regulatory_analysis).length > 0 && (
                         <div className="analyzer__section glass-card">
@@ -393,9 +426,12 @@ export default function Analyzer() {
 
                     {/* SLM Explanation */}
                     {result.slm_explanation && (
-                        <div className="analyzer__section glass-card">
-                            <h2 className="analyzer__section-title">AI Explanation</h2>
-                            <p className="analyzer__slm-text">{result.slm_explanation}</p>
+                        <div className="analyzer__section glass-card" style={{ borderLeft: '4px solid #6f42c1' }}>
+                            <h2 className="analyzer__section-title">AI Dietary & Regulatory Explanation (Phi-3)</h2>
+                            <p className="analyzer__slm-text" style={{ whiteSpace: 'pre-wrap', lineHeight: '1.6' }}>
+                                {result.slm_explanation}
+                            </p>
+                            <small style={{ color: '#666', marginTop: '10px', display: 'block' }}>Powered by locally-hosted Ollama</small>
                         </div>
                     )}
                 </div>

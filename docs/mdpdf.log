@@ -1,0 +1,440 @@
+    INFO: 2026-03-25 18:52:44,047:               log.py:   20: Logging to /Users/BindiGandhi1/Desktop/sem 6/KnowYourBite/mdpdf.log
+   DEBUG: 2026-03-25 18:52:44,047:               cli.py:  103: /Users/BindiGandhi1/.gemini/antigravity/brain/9e1e69aa-75df-4c58-af66-8d4f95ba7bd3/rag_ml_feasibility.md
+    INFO: 2026-03-25 18:52:44,051:         converter.py:   14: /Users/BindiGandhi1/.gemini/antigravity/brain/9e1e69aa-75df-4c58-af66-8d4f95ba7bd3/rag_ml_feasibility.md
+   DEBUG: 2026-03-25 18:52:44,060:      pdf_renderer.py:  470: printSegment: KnowYourBite — RAG Rules + ML Health Scoring: Feasibility 
+   DEBUG: 2026-03-25 18:52:44,076:      pdf_renderer.py:  470: printSegment: &
+   DEBUG: 2026-03-25 18:52:44,077:      pdf_renderer.py:  470: printSegment: 
+   DEBUG: 2026-03-25 18:52:44,077:      pdf_renderer.py:  470: printSegment: Roadmap
+   DEBUG: 2026-03-25 18:52:44,078:      pdf_renderer.py:  470: printSegment: TL;DR
+   DEBUG: 2026-03-25 18:52:44,079:      pdf_renderer.py:  470: printSegment: Both ideas are 
+   DEBUG: 2026-03-25 18:52:44,082:      pdf_renderer.py:  470: printSegment: 100% feasible
+   DEBUG: 2026-03-25 18:52:44,084:      pdf_renderer.py:  470: printSegment:  and would be genuine innovations for your project. Here
+   DEBUG: 2026-03-25 18:52:44,085:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-03-25 18:52:44,086:      pdf_renderer.py:  470: printSegment: s the complete breakdown.
+   DEBUG: 2026-03-25 18:52:44,087:      pdf_renderer.py:  470: printSegment: 1. RAG for Regulatory Rules (Replacing Hand-Written Rules)
+   DEBUG: 2026-03-25 18:52:44,088:      pdf_renderer.py:  470: printSegment: What You Currently Have
+   DEBUG: 2026-03-25 18:52:44,089:      pdf_renderer.py:  470: printSegment: Your regulatory engine uses 
+   DEBUG: 2026-03-25 18:52:44,089:      pdf_renderer.py:  470: printSegment: 3 layers of hand-coded rules
+   DEBUG: 2026-03-25 18:52:44,090:      pdf_renderer.py:  470: printSegment: :
+   DEBUG: 2026-03-25 18:52:44,091:      pdf_renderer.py:  470: printSegment: | Layer | File | What it does |
+   DEBUG: 2026-03-25 18:52:44,091:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,092:      pdf_renderer.py:  470: printSegment: |-------|------|-------------|
+   DEBUG: 2026-03-25 18:52:44,092:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,093:      pdf_renderer.py:  470: printSegment: | Token Map | 
+   DEBUG: 2026-03-25 18:52:44,094:      pdf_renderer.py:  470: printSegment: token_map.json
+   DEBUG: 2026-03-25 18:52:44,096:      pdf_renderer.py:  470: printSegment:  (missing
+   DEBUG: 2026-03-25 18:52:44,097:      pdf_renderer.py:  470: printSegment: !
+   DEBUG: 2026-03-25 18:52:44,098:      pdf_renderer.py:  470: printSegment: ) | Maps
+   DEBUG: 2026-03-25 18:52:44,099:      pdf_renderer.py:  470: printSegment: ingredient text → abstract tokens like 
+   DEBUG: 2026-03-25 18:52:44,111:      pdf_renderer.py:  470: printSegment: MILK_FLUID
+   DEBUG: 2026-03-25 18:52:44,111:      pdf_renderer.py:  470: printSegment: , 
+   DEBUG: 2026-03-25 18:52:44,112:      pdf_renderer.py:  470: printSegment: SUGAR
+   DEBUG: 2026-03-25 18:52:44,112:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-03-25 18:52:44,113:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,113:      pdf_renderer.py:  470: printSegment: | Category Rules | 
+   DEBUG: 2026-03-25 18:52:44,114:      pdf_renderer.py:  470: printSegment: category_rules.json
+   DEBUG: 2026-03-25 18:52:44,115:      pdf_renderer.py:  470: printSegment:  (1045
+   DEBUG: 2026-03-25 18:52:44,116:      pdf_renderer.py:  470: printSegment: lines) | Hand-written logic: 
+   DEBUG: 2026-03-25 18:52:44,116:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-03-25 18:52:44,117:      pdf_renderer.py:  470: printSegment: if has 
+   DEBUG: 2026-03-25 18:52:44,117:      pdf_renderer.py:  470: printSegment: MILK_FLUID
+   DEBUG: 2026-03-25 18:52:44,118:      pdf_renderer.py:  470: printSegment:  + 
+   DEBUG: 2026-03-25 18:52:44,119:      pdf_renderer.py:  470: printSegment: SUGAR
+   DEBUG: 2026-03-25 18:52:44,119:      pdf_renderer.py:  470: printSegment:  but not 
+   DEBUG: 2026-03-25 18:52:44,120:      pdf_renderer.py:  470: printSegment: FLOUR
+   DEBUG: 2026-03-25 18:52:44,120:      pdf_renderer.py:  470: printSegment:  → Category 1.1.2
+   DEBUG: 2026-03-25 18:52:44,121:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-03-25 18:52:44,122:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-03-25 18:52:44,122:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,123:      pdf_renderer.py:  470: printSegment: | Keyword Map | 
+   DEBUG: 2026-03-25 18:52:44,123:      pdf_renderer.py:  470: printSegment: foodcategory_compressed_keyword.csv
+   DEBUG: 2026-03-25 18:52:44,124:      pdf_renderer.py:  470: printSegment:  | Keyword → category code scoring |
+   DEBUG: 2026-03-25 18:52:44,125:      pdf_renderer.py:  470: printSegment: The problem
+   DEBUG: 2026-03-25 18:52:44,126:      pdf_renderer.py:  470: printSegment: : You manually wrote ~40+ rules with 
+   DEBUG: 2026-03-25 18:52:44,126:      pdf_renderer.py:  470: printSegment: must_contain_all
+   DEBUG: 2026-03-25 18:52:44,127:      pdf_renderer.py:  470: printSegment: , 
+   DEBUG: 2026-03-25 18:52:44,128:      pdf_renderer.py:  470: printSegment: cannot_contain_any
+   DEBUG: 2026-03-25 18:52:44,128:      pdf_renderer.py:  470: printSegment: , priorities,
+   DEBUG: 2026-03-25 18:52:44,129:      pdf_renderer.py:  470: printSegment: etc. This doesn
+   DEBUG: 2026-03-25 18:52:44,130:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-03-25 18:52:44,131:      pdf_renderer.py:  470: printSegment: t scale, misses edge cases, and is brittle.
+   DEBUG: 2026-03-25 18:52:44,131:      pdf_renderer.py:  470: printSegment: What RAG Would Do
+   DEBUG: 2026-03-25 18:52:44,132:      pdf_renderer.py:  470: printSegment: Instead of hand-coded rules, RAG would:
+   DEBUG: 2026-03-25 18:52:44,133:      pdf_renderer.py:  470: printSegment:  1 
+   DEBUG: 2026-03-25 18:52:44,133:      pdf_renderer.py:  470: printSegment: Embed
+   DEBUG: 2026-03-25 18:52:44,134:      pdf_renderer.py:  470: printSegment:  all your FSSAI regulatory documents (the CSVs, the 
+   DEBUG: 2026-03-25 18:52:44,135:      pdf_renderer.py:  470: printSegment: food_categories_defination.csv
+   DEBUG: 2026-03-25 18:52:44,136:      pdf_renderer.py:  470: printSegment:  descriptions, the 9855-row 
+   DEBUG: 2026-03-25 18:52:44,137:      pdf_renderer.py:  470: printSegment: Fssai_table_expanded.csv
+   DEBUG: 2026-03-25 18:52:44,137:      pdf_renderer.py:  470: printSegment: ) into a 
+   DEBUG: 2026-03-25 18:52:44,138:      pdf_renderer.py:  470: printSegment: vector database
+   DEBUG: 2026-03-25 18:52:44,139:      pdf_renderer.py:  470: printSegment:  2 
+   DEBUG: 2026-03-25 18:52:44,139:      pdf_renderer.py:  470: printSegment: At query time, 
+   DEBUG: 2026-03-25 18:52:44,140:      pdf_renderer.py:  470: printSegment: retrieve
+   DEBUG: 2026-03-25 18:52:44,141:      pdf_renderer.py:  470: printSegment:  the most relevant regulatory chunks for a given product
+   DEBUG: 2026-03-25 18:52:44,142:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-03-25 18:52:44,142:      pdf_renderer.py:  470: printSegment: s ingredients
+   DEBUG: 2026-03-25 18:52:44,143:      pdf_renderer.py:  470: printSegment:  3 
+   DEBUG: 2026-03-25 18:52:44,144:      pdf_renderer.py:  470: printSegment: Use an 
+   DEBUG: 2026-03-25 18:52:44,144:      pdf_renderer.py:  470: printSegment: LLM
+   DEBUG: 2026-03-25 18:52:44,146:      pdf_renderer.py:  470: printSegment:  to reason over the retrieved context and determine the correct category + applicable
+   DEBUG: 2026-03-25 18:52:44,146:      pdf_renderer.py:  470: printSegment: limits
+   DEBUG: 2026-03-25 18:52:44,147:      pdf_renderer.py:  470: printSegment: Architecture
+   DEBUG: 2026-03-25 18:52:44,148:      pdf_renderer.py:  470: printSegment: ┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
+   DEBUG: 2026-03-25 18:52:44,161:      pdf_renderer.py:  470: printSegment: │  Ingredient Text │───▶│  Embedding Model  │───▶│  Vector DB      │
+   DEBUG: 2026-03-25 18:52:44,174:      pdf_renderer.py:  470: printSegment: │  + Product Name  │    │  (all-MiniLM-L6)  │    │  (ChromaDB)     │
+   DEBUG: 2026-03-25 18:52:44,175:      pdf_renderer.py:  470: printSegment: └─────────────────┘    └──────────────────┘    └────────┬────────┘
+   DEBUG: 2026-03-25 18:52:44,176:      pdf_renderer.py:  470: printSegment:                                                         │ Top-K
+   DEBUG: 2026-03-25 18:52:44,177:      pdf_renderer.py:  470: printSegment: chunks
+   DEBUG: 2026-03-25 18:52:44,178:      pdf_renderer.py:  470: printSegment:                                                         ▼
+   DEBUG: 2026-03-25 18:52:44,191:      pdf_renderer.py:  470: printSegment:                                                ┌─────────────────┐
+   DEBUG: 2026-03-25 18:52:44,192:      pdf_renderer.py:  470: printSegment:                                                │   LLM / SLM     │
+   DEBUG: 2026-03-25 18:52:44,194:      pdf_renderer.py:  470: printSegment:                                                │  (Gemini/Phi-2) │
+   DEBUG: 2026-03-25 18:52:44,195:      pdf_renderer.py:  470: printSegment:                                                │  + Prompt with   │
+   DEBUG: 2026-03-25 18:52:44,196:      pdf_renderer.py:  470: printSegment:                                                │  retrieved rules │
+   DEBUG: 2026-03-25 18:52:44,197:      pdf_renderer.py:  470: printSegment:                                                └────────┬────────┘
+   DEBUG: 2026-03-25 18:52:44,198:      pdf_renderer.py:  470: printSegment:                                                         │
+   DEBUG: 2026-03-25 18:52:44,199:      pdf_renderer.py:  470: printSegment:                                                         ▼
+   DEBUG: 2026-03-25 18:52:44,200:      pdf_renderer.py:  470: printSegment:                                                Category + Limits
+   DEBUG: 2026-03-25 18:52:44,201:      pdf_renderer.py:  470: printSegment: What You
+   DEBUG: 2026-03-25 18:52:44,202:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-03-25 18:52:44,202:      pdf_renderer.py:  470: printSegment: d Embed (Your Knowledge Base)
+   DEBUG: 2026-03-25 18:52:44,203:      pdf_renderer.py:  470: printSegment: | Source | Content | Rows |
+   DEBUG: 2026-03-25 18:52:44,203:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,204:      pdf_renderer.py:  470: printSegment: |--------|---------|------|
+   DEBUG: 2026-03-25 18:52:44,204:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,205:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-03-25 18:52:44,205:      pdf_renderer.py:  470: printSegment: food_categories_defination.csv
+   DEBUG: 2026-03-25 18:52:44,207:      pdf_renderer.py:  470: printSegment:  | Full FSSAI
+   DEBUG: 2026-03-25 18:52:44,207:      pdf_renderer.py:  470: printSegment: category descriptions | 269 |
+   DEBUG: 2026-03-25 18:52:44,208:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,208:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-03-25 18:52:44,209:      pdf_renderer.py:  470: printSegment: Fssai_table_expanded.csv
+   DEBUG: 2026-03-25 18:52:44,210:      pdf_renderer.py:  470: printSegment:  | Every additive-category-limit mapping | 9855 |
+   DEBUG: 2026-03-25 18:52:44,210:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,211:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-03-25 18:52:44,211:      pdf_renderer.py:  470: printSegment: ins_codes_functional_class_dataset.csv
+   DEBUG: 2026-03-25 18:52:44,212:      pdf_renderer.py:  470: printSegment:  | INS codes, names, functions | 601 |
+   DEBUG: 2026-03-25 18:52:44,212:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,213:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-03-25 18:52:44,214:      pdf_renderer.py:  470: printSegment: foodcategory_compressed_keyword.csv
+   DEBUG: 2026-03-25 18:52:44,214:      pdf_renderer.py:  470: printSegment:  | Category keywords | 222 |
+   DEBUG: 2026-03-25 18:52:44,215:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,215:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-03-25 18:52:44,216:      pdf_renderer.py:  470: printSegment: Notes.csv
+   DEBUG: 2026-03-25 18:52:44,217:      pdf_renderer.py:  470: printSegment:  | Regulatory
+   DEBUG: 2026-03-25 18:52:44,217:      pdf_renderer.py:  470: printSegment: notes/conditions | 334 |
+   DEBUG: 2026-03-25 18:52:44,218:      pdf_renderer.py:  470: printSegment: Step-by-Step Implementation
+   DEBUG: 2026-03-25 18:52:44,219:      pdf_renderer.py:  470: printSegment: Step 1: Set Up Vector DB (~1 hour)
+   DEBUG: 2026-03-25 18:52:44,220:      pdf_renderer.py:  470: printSegment: # pip install chromadb sentence-transformers
+   DEBUG: 2026-03-25 18:52:44,220:      pdf_renderer.py:  470: printSegment: import chromadb
+   DEBUG: 2026-03-25 18:52:44,221:      pdf_renderer.py:  470: printSegment: from sentence_transformers import SentenceTransformer
+   DEBUG: 2026-03-25 18:52:44,222:      pdf_renderer.py:  470: printSegment: model = SentenceTransformer('all-MiniLM-L6-v2')  # 80MB, runs on
+   DEBUG: 2026-03-25 18:52:44,223:      pdf_renderer.py:  470: printSegment: CPU
+   DEBUG: 2026-03-25 18:52:44,223:      pdf_renderer.py:  470: printSegment: client = chromadb.PersistentClient(path="./rag_db")
+   DEBUG: 2026-03-25 18:52:44,224:      pdf_renderer.py:  470: printSegment: collection = client.create_collection("fssai_rules")
+   DEBUG: 2026-03-25 18:52:44,225:      pdf_renderer.py:  470: printSegment: Step 2: Chunk 
+   DEBUG: 2026-03-25 18:52:44,225:      pdf_renderer.py:  470: printSegment: &
+   DEBUG: 2026-03-25 18:52:44,226:      pdf_renderer.py:  470: printSegment:  Embed Your Data (~2 hours)
+   DEBUG: 2026-03-25 18:52:44,227:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-03-25 18:52:44,227:      pdf_renderer.py:  470: printSegment: Chunk 
+   DEBUG: 2026-03-25 18:52:44,229:      pdf_renderer.py:  470: printSegment: food_categories_defination.csv
+   DEBUG: 2026-03-25 18:52:44,230:      pdf_renderer.py:  470: printSegment:  by category (each row = 1 chunk with code +
+   DEBUG: 2026-03-25 18:52:44,231:      pdf_renderer.py:  470: printSegment: name + description)
+   DEBUG: 2026-03-25 18:52:44,232:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-03-25 18:52:44,232:      pdf_renderer.py:  470: printSegment: Chunk 
+   DEBUG: 2026-03-25 18:52:44,233:      pdf_renderer.py:  470: printSegment: Fssai_table_expanded.csv
+   DEBUG: 2026-03-25 18:52:44,236:      pdf_renderer.py:  470: printSegment:  by grouping rows per category code (aggregate all
+   DEBUG: 2026-03-25 18:52:44,236:      pdf_renderer.py:  470: printSegment: additives allowed in a category into one chunk)
+   DEBUG: 2026-03-25 18:52:44,237:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-03-25 18:52:44,238:      pdf_renderer.py:  470: printSegment: Embed 
+   DEBUG: 2026-03-25 18:52:44,239:      pdf_renderer.py:  470: printSegment: ins_codes_functional_class_dataset.csv
+   DEBUG: 2026-03-25 18:52:44,239:      pdf_renderer.py:  470: printSegment:  per additive (each INS = 1 chunk)
+   DEBUG: 2026-03-25 18:52:44,240:      pdf_renderer.py:  470: printSegment: Step 3: Build the RAG Query Pipeline (~2 hours)
+   DEBUG: 2026-03-25 18:52:44,241:      pdf_renderer.py:  470: printSegment: def rag_classify(product_name, ingredients_text):
+   DEBUG: 2026-03-25 18:52:44,243:      pdf_renderer.py:  470: printSegment:     query = f"Product: {product_name}. Ingredients:
+   DEBUG: 2026-03-25 18:52:44,243:      pdf_renderer.py:  470: printSegment: {ingredients_text}"
+   DEBUG: 2026-03-25 18:52:44,244:      pdf_renderer.py:  470: printSegment:     
+   DEBUG: 2026-03-25 18:52:44,245:      pdf_renderer.py:  470: printSegment:     # Retrieve top-10 most relevant category descriptions
+   DEBUG: 2026-03-25 18:52:44,246:      pdf_renderer.py:  470: printSegment:     results = collection.query(query_texts=[query], n_results=10)
+   DEBUG: 2026-03-25 18:52:44,247:      pdf_renderer.py:  470: printSegment:     
+   DEBUG: 2026-03-25 18:52:44,248:      pdf_renderer.py:  470: printSegment:     # Build context for LLM
+   DEBUG: 2026-03-25 18:52:44,249:      pdf_renderer.py:  470: printSegment:     context = "\n".join(results['documents'][0])
+   DEBUG: 2026-03-25 18:52:44,249:      pdf_renderer.py:  470: printSegment:     
+   DEBUG: 2026-03-25 18:52:44,250:      pdf_renderer.py:  470: printSegment:     # LLM prompt
+   DEBUG: 2026-03-25 18:52:44,251:      pdf_renderer.py:  470: printSegment:     prompt = f"""Given these FSSAI categories:\n{context}\n
+   DEBUG: 2026-03-25 18:52:44,252:      pdf_renderer.py:  470: printSegment:     Classify this product: {product_name}
+   DEBUG: 2026-03-25 18:52:44,253:      pdf_renderer.py:  470: printSegment:     Ingredients: {ingredients_text}
+   DEBUG: 2026-03-25 18:52:44,254:      pdf_renderer.py:  470: printSegment:     Return: category_code, category_name, confidence"""
+   DEBUG: 2026-03-25 18:52:44,255:      pdf_renderer.py:  470: printSegment:     
+   DEBUG: 2026-03-25 18:52:44,255:      pdf_renderer.py:  470: printSegment:     return call_llm(prompt)  # Gemini API or local Phi-2
+   DEBUG: 2026-03-25 18:52:44,257:      pdf_renderer.py:  470: printSegment: Step 4: Hybrid Approach (Recommended) (~2 hours)
+   DEBUG: 2026-03-25 18:52:44,257:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-03-25 18:52:44,258:      pdf_renderer.py:  470: printSegment: !
+   DEBUG: 2026-03-25 18:52:44,259:      pdf_renderer.py:  470: printSegment: IMPORTANT
+   DEBUG: 2026-03-25 18:52:44,260:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-03-25 18:52:44,260:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,261:      pdf_renderer.py:  470: printSegment: Don
+   DEBUG: 2026-03-25 18:52:44,262:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-03-25 18:52:44,263:      pdf_renderer.py:  470: printSegment: t throw away your deterministic engine. Use RAG 
+   DEBUG: 2026-03-25 18:52:44,263:      pdf_renderer.py:  470: printSegment: alongside
+   DEBUG: 2026-03-25 18:52:44,265:      pdf_renderer.py:  470: printSegment:  it.
+   DEBUG: 2026-03-25 18:52:44,266:      pdf_renderer.py:  470: printSegment: Deterministic Engine (existing) → Category candidates + scores
+   DEBUG: 2026-03-25 18:52:44,267:      pdf_renderer.py:  470: printSegment: RAG Engine (new)               → Category candidates + confidence
+   DEBUG: 2026-03-25 18:52:44,268:      pdf_renderer.py:  470: printSegment:                                          ↓
+   DEBUG: 2026-03-25 18:52:44,269:      pdf_renderer.py:  470: printSegment:                                Consensus / Voting Layer
+   DEBUG: 2026-03-25 18:52:44,270:      pdf_renderer.py:  470: printSegment:                                          ↓
+   DEBUG: 2026-03-25 18:52:44,270:      pdf_renderer.py:  470: printSegment:                                    Final Category
+   DEBUG: 2026-03-25 18:52:44,271:      pdf_renderer.py:  470: printSegment: Tech Stack for RAG
+   DEBUG: 2026-03-25 18:52:44,272:      pdf_renderer.py:  470: printSegment: | Component | Recommendation | Why |
+   DEBUG: 2026-03-25 18:52:44,273:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,273:      pdf_renderer.py:  470: printSegment: |-----------|---------------|-----|
+   DEBUG: 2026-03-25 18:52:44,274:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,274:      pdf_renderer.py:  470: printSegment: | Embedding model | 
+   DEBUG: 2026-03-25 18:52:44,275:      pdf_renderer.py:  470: printSegment: all-MiniLM-L6-v2
+   DEBUG: 2026-03-25 18:52:44,275:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-03-25 18:52:44,276:      pdf_renderer.py:  470: printSegment: Fast, CPU-friendly, 80MB |
+   DEBUG: 2026-03-25 18:52:44,276:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,277:      pdf_renderer.py:  470: printSegment: | Vector DB | ChromaDB | Zero config, persistent, Python-native |
+   DEBUG: 2026-03-25 18:52:44,278:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,280:      pdf_renderer.py:  470: printSegment: | LLM for reasoning |
+   DEBUG: 2026-03-25 18:52:44,281:      pdf_renderer.py:  470: printSegment: Gemini API (free tier) | You already use it in other projects |
+   DEBUG: 2026-03-25 18:52:44,282:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,282:      pdf_renderer.py:  470: printSegment: | Fallback LLM | Your existing Phi-2 | Already in 
+   DEBUG: 2026-03-25 18:52:44,283:      pdf_renderer.py:  470: printSegment: slm_explainer.py
+   DEBUG: 2026-03-25 18:52:44,284:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-03-25 18:52:44,285:      pdf_renderer.py:  470: printSegment: 2. Health Risk Scoring Model (ML)
+   DEBUG: 2026-03-25 18:52:44,285:      pdf_renderer.py:  470: printSegment: The Core Idea
+   DEBUG: 2026-03-25 18:52:44,286:      pdf_renderer.py:  470: printSegment: For each scanned product, generate a 
+   DEBUG: 2026-03-25 18:52:44,287:      pdf_renderer.py:  470: printSegment: Health Risk Score (0-100)
+   DEBUG: 2026-03-25 18:52:44,288:      pdf_renderer.py:  470: printSegment:  based on:
+   DEBUG: 2026-03-25 18:52:44,288:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-03-25 18:52:44,289:      pdf_renderer.py:  470: printSegment: What additives are present
+   DEBUG: 2026-03-25 18:52:44,290:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-03-25 18:52:44,290:      pdf_renderer.py:  470: printSegment: How many additives
+   DEBUG: 2026-03-25 18:52:44,291:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-03-25 18:52:44,292:      pdf_renderer.py:  470: printSegment: How close additive levels are to regulatory limits
+   DEBUG: 2026-03-25 18:52:44,292:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-03-25 18:52:44,293:      pdf_renderer.py:  470: printSegment: Known health concerns of specific additives
+   DEBUG: 2026-03-25 18:52:44,294:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-03-25 18:52:44,295:      pdf_renderer.py:  470: printSegment: Dietary category (processed vs. natural)
+   DEBUG: 2026-03-25 18:52:44,295:      pdf_renderer.py:  470: printSegment: Feature Engineering (What the Model Learns From)
+   DEBUG: 2026-03-25 18:52:44,296:      pdf_renderer.py:  470: printSegment: | Feature | Source | Type |
+   DEBUG: 2026-03-25 18:52:44,297:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,298:      pdf_renderer.py:  470: printSegment: |---------|--------|------|
+   DEBUG: 2026-03-25 18:52:44,298:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,299:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-03-25 18:52:44,300:      pdf_renderer.py:  470: printSegment: num_additives
+   DEBUG: 2026-03-25 18:52:44,300:      pdf_renderer.py:  470: printSegment:  | Count of detected INS numbers | Numeric |
+   DEBUG: 2026-03-25 18:52:44,301:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,302:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-03-25 18:52:44,302:      pdf_renderer.py:  470: printSegment: num_banned_additives
+   DEBUG: 2026-03-25 18:52:44,303:      pdf_renderer.py:  470: printSegment:  | Additives not in FSSAI permitted list | Numeric |
+   DEBUG: 2026-03-25 18:52:44,304:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,305:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-03-25 18:52:44,305:      pdf_renderer.py:  470: printSegment: avg_limit_ratio
+   DEBUG: 2026-03-25 18:52:44,307:      pdf_renderer.py:  470: printSegment:  | Estimated
+   DEBUG: 2026-03-25 18:52:44,308:      pdf_renderer.py:  470: printSegment: usage / max allowed level | Numeric (0-1) |
+   DEBUG: 2026-03-25 18:52:44,308:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,309:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-03-25 18:52:44,310:      pdf_renderer.py:  470: printSegment: has_artificial_colors
+   DEBUG: 2026-03-25 18:52:44,311:      pdf_renderer.py:  470: printSegment:  | Any INS 100-199 present? | Binary |
+   DEBUG: 2026-03-25 18:52:44,311:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,312:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-03-25 18:52:44,313:      pdf_renderer.py:  470: printSegment: has_artificial_sweeteners
+   DEBUG: 2026-03-25 18:52:44,314:      pdf_renderer.py:  470: printSegment:  | Any INS 950-969 present? | Binary |
+   DEBUG: 2026-03-25 18:52:44,314:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,315:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-03-25 18:52:44,316:      pdf_renderer.py:  470: printSegment: has_preservatives
+   DEBUG: 2026-03-25 18:52:44,317:      pdf_renderer.py:  470: printSegment:  | Any INS
+   DEBUG: 2026-03-25 18:52:44,318:      pdf_renderer.py:  470: printSegment: 200-299 present? | Binary |
+   DEBUG: 2026-03-25 18:52:44,318:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,319:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-03-25 18:52:44,320:      pdf_renderer.py:  470: printSegment: processing_level
+   DEBUG: 2026-03-25 18:52:44,321:      pdf_renderer.py:  470: printSegment:  | Category-based (fresh=1, processed=5) | Ordinal |
+   DEBUG: 2026-03-25 18:52:44,321:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,322:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-03-25 18:52:44,323:      pdf_renderer.py:  470: printSegment: num_e_numbers
+   DEBUG: 2026-03-25 18:52:44,324:      pdf_renderer.py:  470: printSegment:  | Total E/INS numbers found | Numeric |
+   DEBUG: 2026-03-25 18:52:44,324:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,325:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-03-25 18:52:44,326:      pdf_renderer.py:  470: printSegment: contains_allergens
+   DEBUG: 2026-03-25 18:52:44,327:      pdf_renderer.py:  470: printSegment:  | Gluten, milk, eggs, nuts
+   DEBUG: 2026-03-25 18:52:44,328:      pdf_renderer.py:  470: printSegment: detected | Binary |
+   DEBUG: 2026-03-25 18:52:44,329:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,329:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-03-25 18:52:44,330:      pdf_renderer.py:  470: printSegment: functional_class_diversity
+   DEBUG: 2026-03-25 18:52:44,331:      pdf_renderer.py:  470: printSegment:  | How many different additive roles | Numeric |
+   DEBUG: 2026-03-25 18:52:44,332:      pdf_renderer.py:  470: printSegment: Two Approaches
+   DEBUG: 2026-03-25 18:52:44,333:      pdf_renderer.py:  470: printSegment: Approach A: Rule-Based Scoring (No ML training needed, quick)
+   DEBUG: 2026-03-25 18:52:44,334:      pdf_renderer.py:  470: printSegment: def health_risk_score(analysis_result):
+   DEBUG: 2026-03-25 18:52:44,335:      pdf_renderer.py:  470: printSegment:     score = 0  # 0 = safest, 100 = riskiest
+   DEBUG: 2026-03-25 18:52:44,336:      pdf_renderer.py:  470: printSegment:     
+   DEBUG: 2026-03-25 18:52:44,337:      pdf_renderer.py:  470: printSegment:     additives = analysis_result['meta']['detected_additives']
+   DEBUG: 2026-03-25 18:52:44,338:      pdf_renderer.py:  470: printSegment:     
+   DEBUG: 2026-03-25 18:52:44,339:      pdf_renderer.py:  470: printSegment:     # Factor 1: Number of additives (0-25 points)
+   DEBUG: 2026-03-25 18:52:44,340:      pdf_renderer.py:  470: printSegment:     score += min(len(additives) * 5, 25)
+   DEBUG: 2026-03-25 18:52:44,341:      pdf_renderer.py:  470: printSegment:     
+   DEBUG: 2026-03-25 18:52:44,342:      pdf_renderer.py:  470: printSegment:     # Factor 2: Banned/unknown additives (0-30 points)
+   DEBUG: 2026-03-25 18:52:44,343:      pdf_renderer.py:  470: printSegment:     for ins in additives:
+   DEBUG: 2026-03-25 18:52:44,344:      pdf_renderer.py:  470: printSegment:         if ins not in permitted_set:
+   DEBUG: 2026-03-25 18:52:44,345:      pdf_renderer.py:  470: printSegment:             score += 15
+   DEBUG: 2026-03-25 18:52:44,346:      pdf_renderer.py:  470: printSegment:     
+   DEBUG: 2026-03-25 18:52:44,347:      pdf_renderer.py:  470: printSegment:     # Factor 3: Artificial colors (0-10 points)
+   DEBUG: 2026-03-25 18:52:44,348:      pdf_renderer.py:  470: printSegment:     colors = [a for a in additives if 100 <= int(a) <= 199]
+   DEBUG: 2026-03-25 18:52:44,349:      pdf_renderer.py:  470: printSegment:     score += min(len(colors) * 5, 10)
+   DEBUG: 2026-03-25 18:52:44,349:      pdf_renderer.py:  470: printSegment:     
+   DEBUG: 2026-03-25 18:52:44,350:      pdf_renderer.py:  470: printSegment:     # Factor 4: Preservatives (0-10 points)
+   DEBUG: 2026-03-25 18:52:44,351:      pdf_renderer.py:  470: printSegment:     preservatives = [a for a in additives if 200 <= int(a) <= 299]
+   DEBUG: 2026-03-25 18:52:44,351:      pdf_renderer.py:  470: printSegment:     score += min(len(preservatives) * 5, 10)
+   DEBUG: 2026-03-25 18:52:44,352:      pdf_renderer.py:  470: printSegment:     
+   DEBUG: 2026-03-25 18:52:44,352:      pdf_renderer.py:  470: printSegment:     # Factor 5: Processing level (0-15 points)
+   DEBUG: 2026-03-25 18:52:44,353:      pdf_renderer.py:  470: printSegment:     # Based on FSSAI category (fresh fruit=0, instant noodles=15)
+   DEBUG: 2026-03-25 18:52:44,354:      pdf_renderer.py:  470: printSegment:     
+   DEBUG: 2026-03-25 18:52:44,354:      pdf_renderer.py:  470: printSegment:     # Factor 6: Known concerning additives (0-10 points)
+   DEBUG: 2026-03-25 18:52:44,355:      pdf_renderer.py:  470: printSegment:     concerning = {'951', '950', '621', '110', '129', '102'}
+   DEBUG: 2026-03-25 18:52:44,356:      pdf_renderer.py:  470: printSegment:     score += len(set(additives) & concerning) * 5
+   DEBUG: 2026-03-25 18:52:44,356:      pdf_renderer.py:  470: printSegment:     
+   DEBUG: 2026-03-25 18:52:44,357:      pdf_renderer.py:  470: printSegment:     return min(score, 100)
+   DEBUG: 2026-03-25 18:52:44,357:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-03-25 18:52:44,358:      pdf_renderer.py:  470: printSegment: !
+   DEBUG: 2026-03-25 18:52:44,359:      pdf_renderer.py:  470: printSegment: TIP
+   DEBUG: 2026-03-25 18:52:44,359:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-03-25 18:52:44,360:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,360:      pdf_renderer.py:  470: printSegment: This approach is 
+   DEBUG: 2026-03-25 18:52:44,361:      pdf_renderer.py:  470: printSegment: easier to explain and defend
+   DEBUG: 2026-03-25 18:52:44,362:      pdf_renderer.py:  470: printSegment:  in a presentation/viva.
+   DEBUG: 2026-03-25 18:52:44,363:      pdf_renderer.py:  470: printSegment: Approach B: Trained ML Model (More sophisticated, needs labeled data)
+   DEBUG: 2026-03-25 18:52:44,364:      pdf_renderer.py:  470: printSegment: The Data Problem
+   DEBUG: 2026-03-25 18:52:44,364:      pdf_renderer.py:  470: printSegment: You don
+   DEBUG: 2026-03-25 18:52:44,365:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-03-25 18:52:44,366:      pdf_renderer.py:  470: printSegment: t have labeled 
+   DEBUG: 2026-03-25 18:52:44,366:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-03-25 18:52:44,367:      pdf_renderer.py:  470: printSegment: health risk
+   DEBUG: 2026-03-25 18:52:44,367:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-03-25 18:52:44,368:      pdf_renderer.py:  470: printSegment:  data. Options:
+   DEBUG: 2026-03-25 18:52:44,369:      pdf_renderer.py:  470: printSegment:  1 
+   DEBUG: 2026-03-25 18:52:44,369:      pdf_renderer.py:  470: printSegment: Self-label
+   DEBUG: 2026-03-25 18:52:44,370:      pdf_renderer.py:  470: printSegment: : Score 200-300 products yourself using Approach A, then train a model to generalize
+   DEBUG: 2026-03-25 18:52:44,371:      pdf_renderer.py:  470: printSegment:  2 
+   DEBUG: 2026-03-25 18:52:44,372:      pdf_renderer.py:  470: printSegment: Use proxy labels
+   DEBUG: 2026-03-25 18:52:44,373:      pdf_renderer.py:  470: printSegment: : Map OpenFoodFacts Nutri-Score (A-E) or NOVA classification (1-4) to your
+   DEBUG: 2026-03-25 18:52:44,374:      pdf_renderer.py:  470: printSegment: products
+   DEBUG: 2026-03-25 18:52:44,374:      pdf_renderer.py:  470: printSegment:  3 
+   DEBUG: 2026-03-25 18:52:44,375:      pdf_renderer.py:  470: printSegment: Unsupervised clustering
+   DEBUG: 2026-03-25 18:52:44,376:      pdf_renderer.py:  470: printSegment: : Use your features to cluster products, then assign risk tiers to clusters
+   DEBUG: 2026-03-25 18:52:44,377:      pdf_renderer.py:  470: printSegment: Model Options
+   DEBUG: 2026-03-25 18:52:44,377:      pdf_renderer.py:  470: printSegment: | Model | Pros | Cons |
+   DEBUG: 2026-03-25 18:52:44,378:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,379:      pdf_renderer.py:  470: printSegment: |-------|------|------|
+   DEBUG: 2026-03-25 18:52:44,379:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,380:      pdf_renderer.py:  470: printSegment: | Random Forest | Interpretable, works with small data | Less flashy |
+   DEBUG: 2026-03-25 18:52:44,381:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,383:      pdf_renderer.py:  470: printSegment: |
+   DEBUG: 2026-03-25 18:52:44,384:      pdf_renderer.py:  470: printSegment: XGBoost/LightGBM | Best performance, feature importance | Needs tuning |
+   DEBUG: 2026-03-25 18:52:44,384:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,385:      pdf_renderer.py:  470: printSegment: | Simple Neural Net | 
+   DEBUG: 2026-03-25 18:52:44,386:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-03-25 18:52:44,386:      pdf_renderer.py:  470: printSegment: ML/DL
+   DEBUG: 2026-03-25 18:52:44,387:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-03-25 18:52:44,388:      pdf_renderer.py:  470: printSegment:  for
+   DEBUG: 2026-03-25 18:52:44,389:      pdf_renderer.py:  470: printSegment: academic points | Overkill for this |
+   DEBUG: 2026-03-25 18:52:44,390:      pdf_renderer.py:  470: printSegment: Training Pipeline
+   DEBUG: 2026-03-25 18:52:44,391:      pdf_renderer.py:  470: printSegment: from sklearn.ensemble import RandomForestClassifier
+   DEBUG: 2026-03-25 18:52:44,392:      pdf_renderer.py:  470: printSegment: import pandas as pd
+   DEBUG: 2026-03-25 18:52:44,393:      pdf_renderer.py:  470: printSegment: # 1. Generate features for all products in your dataset
+   DEBUG: 2026-03-25 18:52:44,393:      pdf_renderer.py:  470: printSegment: features_df = generate_features(all_products)
+   DEBUG: 2026-03-25 18:52:44,394:      pdf_renderer.py:  470: printSegment: # 2. Label them (manually or via proxy)
+   DEBUG: 2026-03-25 18:52:44,395:      pdf_renderer.py:  470: printSegment: features_df['risk_label'] = [...]  # 0=low, 1=medium, 2=high
+   DEBUG: 2026-03-25 18:52:44,396:      pdf_renderer.py:  470: printSegment: # 3. Train
+   DEBUG: 2026-03-25 18:52:44,397:      pdf_renderer.py:  470: printSegment: X = features_df[feature_columns]
+   DEBUG: 2026-03-25 18:52:44,398:      pdf_renderer.py:  470: printSegment: y = features_df['risk_label']
+   DEBUG: 2026-03-25 18:52:44,399:      pdf_renderer.py:  470: printSegment: model = RandomForestClassifier(n_estimators=100)
+   DEBUG: 2026-03-25 18:52:44,399:      pdf_renderer.py:  470: printSegment: model.fit(X, y)
+   DEBUG: 2026-03-25 18:52:44,400:      pdf_renderer.py:  470: printSegment: # 4. Save
+   DEBUG: 2026-03-25 18:52:44,401:      pdf_renderer.py:  470: printSegment: import joblib
+   DEBUG: 2026-03-25 18:52:44,402:      pdf_renderer.py:  470: printSegment: joblib.dump(model, 'health_risk_model.pkl')
+   DEBUG: 2026-03-25 18:52:44,403:      pdf_renderer.py:  470: printSegment: Recommended Approach: 
+   DEBUG: 2026-03-25 18:52:44,404:      pdf_renderer.py:  470: printSegment: Hybrid (A + B)
+   DEBUG: 2026-03-25 18:52:44,406:      pdf_renderer.py:  470: printSegment:  1 
+   DEBUG: 2026-03-25 18:52:44,407:      pdf_renderer.py:  470: printSegment: Start with the 
+   DEBUG: 2026-03-25 18:52:44,407:      pdf_renderer.py:  470: printSegment: rule-based scorer
+   DEBUG: 2026-03-25 18:52:44,408:      pdf_renderer.py:  470: printSegment:  (Approach A) — get it working immediately
+   DEBUG: 2026-03-25 18:52:44,409:      pdf_renderer.py:  470: printSegment:  2 
+   DEBUG: 2026-03-25 18:52:44,409:      pdf_renderer.py:  470: printSegment: Use it to auto-label your dataset of products
+   DEBUG: 2026-03-25 18:52:44,410:      pdf_renderer.py:  470: printSegment:  3 
+   DEBUG: 2026-03-25 18:52:44,410:      pdf_renderer.py:  470: printSegment: Train a 
+   DEBUG: 2026-03-25 18:52:44,411:      pdf_renderer.py:  470: printSegment: Random Forest
+   DEBUG: 2026-03-25 18:52:44,411:      pdf_renderer.py:  470: printSegment:  on those labels + features
+   DEBUG: 2026-03-25 18:52:44,412:      pdf_renderer.py:  470: printSegment:  4 
+   DEBUG: 2026-03-25 18:52:44,412:      pdf_renderer.py:  470: printSegment: The ML model can now generalize to new products and catch patterns you missed
+   DEBUG: 2026-03-25 18:52:44,413:      pdf_renderer.py:  470: printSegment:  5 
+   DEBUG: 2026-03-25 18:52:44,413:      pdf_renderer.py:  470: printSegment: Show 
+   DEBUG: 2026-03-25 18:52:44,414:      pdf_renderer.py:  470: printSegment: both
+   DEBUG: 2026-03-25 18:52:44,415:      pdf_renderer.py:  470: printSegment:  scores in the UI with feature importance charts
+   DEBUG: 2026-03-25 18:52:44,416:      pdf_renderer.py:  470: printSegment: Feasibility Summary
+   DEBUG: 2026-03-25 18:52:44,417:      pdf_renderer.py:  470: printSegment: | Feature | Feasibility | Effort | Impact |
+   DEBUG: 2026-03-25 18:52:44,417:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,418:      pdf_renderer.py:  470: printSegment: |---------|------------|--------|--------|
+   DEBUG: 2026-03-25 18:52:44,418:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,421:      pdf_renderer.py:  470: printSegment: | RAG for Rules | ✅ Fully feasible | 6-8 hours |
+   DEBUG: 2026-03-25 18:52:44,435:      pdf_renderer.py:  470: printSegment: Replaces brittle hand-coded rules with scalable retrieval |
+   DEBUG: 2026-03-25 18:52:44,435:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,437:      pdf_renderer.py:  470: printSegment: | Health Risk Score (Rule-based) | ✅ Easy | 2-3 hours | Instant
+   DEBUG: 2026-03-25 18:52:44,437:      pdf_renderer.py:  470: printSegment: value, interpretable |
+   DEBUG: 2026-03-25 18:52:44,438:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,439:      pdf_renderer.py:  470: printSegment: | Health Risk Score (ML) | ✅ Feasible with self-labeling | 8-12 hours | 
+   DEBUG: 2026-03-25 18:52:44,439:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-03-25 18:52:44,440:      pdf_renderer.py:  470: printSegment: Core Innovation
+   DEBUG: 2026-03-25 18:52:44,440:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-03-25 18:52:44,441:      pdf_renderer.py:  470: printSegment:  for
+   DEBUG: 2026-03-25 18:52:44,442:      pdf_renderer.py:  470: printSegment: paper/presentation |
+   DEBUG: 2026-03-25 18:52:44,442:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,443:      pdf_renderer.py:  470: printSegment: | Both combined | ✅ Very doable | ~2 days total | Strong differentiator |
+   DEBUG: 2026-03-25 18:52:44,444:      pdf_renderer.py:  470: printSegment: Recommended Order of Implementation
+   DEBUG: 2026-03-25 18:52:44,445:      pdf_renderer.py:  470: printSegment:  1 
+   DEBUG: 2026-03-25 18:52:44,445:      pdf_renderer.py:  470: printSegment: Health Risk Score (Rule-based)
+   DEBUG: 2026-03-25 18:52:44,446:      pdf_renderer.py:  470: printSegment:  — quickest win, ~2 hours
+   DEBUG: 2026-03-25 18:52:44,446:      pdf_renderer.py:  470: printSegment:  2 
+   DEBUG: 2026-03-25 18:52:44,447:      pdf_renderer.py:  470: printSegment: RAG Pipeline
+   DEBUG: 2026-03-25 18:52:44,448:      pdf_renderer.py:  470: printSegment:  — embed your CSVs, build retrieval, ~6 hours
+   DEBUG: 2026-03-25 18:52:44,448:      pdf_renderer.py:  470: printSegment:  3 
+   DEBUG: 2026-03-25 18:52:44,449:      pdf_renderer.py:  470: printSegment: ML Training
+   DEBUG: 2026-03-25 18:52:44,450:      pdf_renderer.py:  470: printSegment:  — use rule-based scores as labels, train RF/XGBoost, ~6 hours
+   DEBUG: 2026-03-25 18:52:44,451:      pdf_renderer.py:  470: printSegment:  4 
+   DEBUG: 2026-03-25 18:52:44,451:      pdf_renderer.py:  470: printSegment: Integration
+   DEBUG: 2026-03-25 18:52:44,452:      pdf_renderer.py:  470: printSegment:  — wire into Flask app + Flutter, ~2 hours
+   DEBUG: 2026-03-25 18:52:44,453:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-03-25 18:52:44,453:      pdf_renderer.py:  470: printSegment: !
+   DEBUG: 2026-03-25 18:52:44,454:      pdf_renderer.py:  470: printSegment: NOTE
+   DEBUG: 2026-03-25 18:52:44,455:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-03-25 18:52:44,457:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-03-25 18:52:44,458:      pdf_renderer.py:  470: printSegment: Both features can reuse your existing infrastructure. RAG sits alongside your 
+   DEBUG: 2026-03-25 18:52:44,458:      pdf_renderer.py:  470: printSegment: regulatory_engine.py
+   DEBUG: 2026-03-25 18:52:44,460:      pdf_renderer.py:  470: printSegment: , and the Health Risk scorer consumes its output. No need to rewrite
+   DEBUG: 2026-03-25 18:52:44,461:      pdf_renderer.py:  470: printSegment: anything from scratch.
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 0, [1, 'KnowYourBite — RAG Rules + ML Health Scoring: Feasibility ', 1, 87.2]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 1, [2, 'TL;DR', 1, 125.20000000000002]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 2, [2, '1. RAG for Regulatory Rules (Replacing Hand-Written Rules)', 1, 188.80000000000004]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 3, [3, 'What You Currently Have', 1, 222.00000000000006]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 4, [3, 'What RAG Would Do', 1, 352.80000000000007]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 5, [3, 'Architecture', 1, 483.6]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 6, [3, 'What You', 2, 72.0]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 7, [3, 'Step-by-Step Implementation', 2, 166.8]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 8, [4, 'Step 1: Set Up Vector DB (~1 hour)', 2, 195.20000000000002]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 9, [4, 'Step 2: Chunk ', 2, 315.20000000000005]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 10, [4, 'Step 3: Build the RAG Query Pipeline (~2 hours)', 2, 411.20000000000005]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 11, [4, 'Step 4: Hybrid Approach (Recommended) (~2 hours)', 2, 651.2]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 12, [3, 'Tech Stack for RAG', 3, 140.4]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 13, [2, '2. Health Risk Scoring Model (ML)', 3, 235.60000000000002]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 14, [3, 'The Core Idea', 3, 268.8]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 15, [3, 'Feature Engineering (What the Model Learns From)', 3, 387.59999999999997]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 16, [3, 'Two Approaches', 3, 506.4]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 17, [4, 'Approach A: Rule-Based Scoring (No ML training needed, quick)', 3, 534.8]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 18, [4, 'Approach B: Trained ML Model (More sophisticated, needs labeled data)', 4, 296.0]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 19, [5, 'The Data Problem', 4, 320.0]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 20, [5, 'Model Options', 4, 422.0]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 21, [5, 'Training Pipeline', 4, 488.0]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 22, [3, 'Recommended Approach: ', 4, 692.4]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 23, [2, 'Feasibility Summary', 5, 164.8]
+   DEBUG: 2026-03-25 18:52:44,462:      pdf_renderer.py:   53: 24, [2, 'Recommended Order of Implementation', 5, 252.40000000000003]

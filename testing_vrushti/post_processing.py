@@ -46,7 +46,32 @@ class IngredientRefiner:
 
         }
 
-        self.keywords = set(self.cat_df.iloc[:, 0].dropna().str.lower().tolist())
+        # --- Change 4: Fix category keywords parsing ---
+        # CSV rows contain comma-separated keyword lists; split them into individual words
+        self.keywords = set()
+        for row in self.cat_df.iloc[:, 0].dropna().tolist():
+            for kw in str(row).split(','):
+                kw = kw.strip().lower()
+                if len(kw) > 2:
+                    self.keywords.add(kw)
+
+        # Compile allergen/disclaimer patterns once for reuse
+        # --- Improvement 6: Tighter allergen filter ---
+        # Use lookahead anchors so allergen phrases don't consume preceding INS codes
+        self._allergen_pattern = re.compile(
+            r'(?:'
+            r'(?:^|[,.]\s*)allergen\s+(information|declaration|note)[:\s].*?(?=[,.]|$)|'
+            r'(?:^|[,.]\s*)may\s+contain\s+.*?(?=[,.]|$)|'
+            r'contains\s+(permitted\s+)?(natural\s+|artificial\s+)*(and\s+)?(synthetic\s+)?(food\s+)?colou?r(s|ing)?|'
+            r'contains\s+(wheat|milk|soy|nut|egg|gluten|barley|sesame|tree\s*nut|cereals|sulphite)[\w\s,&]*(?=[,.]|$)|'
+            r'(?:^|[,.]\s*)manufactured\s+on\s+equipment.*?(?=[,.]|$)|'
+            r'numbers?\s+in\s+brackets.*?(?=[,.]|$)|'
+            r'trans\s+fat\s+not\s+more.*?(?=[,.]|$)|'
+            r'saturated\s+fat[i\s]*not\s+more.*?(?=[,.]|$)|'
+            r'international\s+numbering\s+system.*?(?=[,.]|$)'
+            r')',
+            re.IGNORECASE
+        )
 
 
 
@@ -92,7 +117,14 @@ class IngredientRefiner:
 
            
 
-            # Try fuzzy match against master words
+            # --- Change 2: Length-aware fuzzy thresholds ---
+            # Scale score cutoff based on word length to prevent short-word false matches
+            if len(word) <= 3:
+                cutoff = 100  # exact match only for very short words
+            elif len(word) <= 5:
+                cutoff = 80
+            else:
+                cutoff = 70
 
             match_data = process.extractOne(
 
@@ -102,7 +134,7 @@ class IngredientRefiner:
 
                 scorer=fuzz.ratio,
 
-                score_cutoff=65  # Even lower for catching "il" → "chilli"
+                score_cutoff=cutoff
 
             )
 
@@ -122,26 +154,64 @@ class IngredientRefiner:
 
 
 
-    def _resolve(self, chunk):
-        """Resolve chunk to ingredient, specifically capturing smushed INS suffixes."""
+    def _resolve_single(self, chunk):
+        """Core resolution logic for a single chunk (no sub-splitting).
+        Returns a string ingredient name, an INS code, or None."""
         chunk = chunk.strip().lower()
+
+        # --- Change 6: Tighter noise guard ---
+        # Allow pure digits (potential INS codes) but reject other non-alpha chunks
         if len(chunk) < 2:
             return None
+        if re.fullmatch(r'[^a-z0-9]*', chunk):
+            return None
 
-        # 1. UPDATED INS MATCH: Capture suffixes AND Roman numerals in parentheses
-        # Pattern: digits + optional letters + optional (roman numerals)
-        # Handles: 503(ii), 500(ii), 450(i), 150c
-        ins_match = re.search(r'(\d{3,4})([a-z]+)?(?:\s?\((i+v?|v?i+)\))?', chunk)
+        # --- Improvement 2: OCR character confusion normalization ---
+        # (Main normalization happens in process_ocr before lowercasing;
+        #  this handles any remaining patterns in already-lowercase text)
+        chunk = re.sub(r'(?<=\d)o(?=\d|\b|\()', '0', chunk)   # letter-o after digit → zero
+
+        # 1. INS MATCH with normalized prefix handling
+        # --- Improvement 1: Expanded OCR misread prefixes (added snd, ns) ---
+        normalized_for_ins = re.sub(r'\b(fins|1ns|ins|sni|snd|lns|ns|e)\s*', '', chunk)
+        # --- Improvement 4: Extended regex to capture letter suffixes in parens e.g. (e) ---
+        ins_match = re.search(r'(\d{3,4})([a-z]*)?(?:\s?\(([ivx]+|[a-e])\))?', normalized_for_ins)
         
         if ins_match:
             digits = ins_match.group(1)
-            suffix = ins_match.group(2) or ''
-            roman = ins_match.group(3) or ''
+            raw_suffix = ins_match.group(2) or ''
+            paren_content = ins_match.group(3) or ''
             
-            if digits in self.ins_lookup:
-                # Reconstruct with the roman numeral if it exists
-                full_suffix = f"{suffix}{roman}"
+            # Determine if paren content is a roman numeral or a letter suffix
+            if re.fullmatch(r'[ivx]+', paren_content):
+                roman = paren_content
+                paren_suffix = ''
+            else:
+                roman = ''
+                paren_suffix = paren_content  # e.g. 'e' from 472(e)
+            
+            # Clean suffix: only keep valid INS suffixes (a-e, i-v)
+            # Strip trailing noise like 's' from OCR (e.g. '322s' -> '322')
+            suffix = ''
+            for ch in raw_suffix:
+                if ch in 'abcdeivx':
+                    suffix += ch
+                else:
+                    break  # stop at first invalid char
+            
+            # Combine suffix from inline and parenthesized parts
+            combined_suffix = suffix or paren_suffix
+            
+            # Check multiple key formats: full key first, then bare digits
+            full_key = f"{digits}{combined_suffix}"
+            if full_key in self.ins_lookup or digits in self.ins_lookup:
+                full_suffix = f"{combined_suffix}{roman}"
                 return f"e{digits}{full_suffix}"
+
+        # 1b. Bare digit chunk (e.g. '330' after 'INS,' was split)
+        bare_digits = re.fullmatch(r'(\d{3,4})', chunk.strip())
+        if bare_digits and bare_digits.group(1) in self.ins_lookup:
+            return f"e{bare_digits.group(1)}"
 
         # 2. Fix typos at word level (Proceed only if not an INS match)
         chunk_fixed = self._fix_typos(chunk)
@@ -172,6 +242,43 @@ class IngredientRefiner:
         return None
 
 
+    def _resolve(self, chunk):
+        """Resolve chunk to ingredient, with sub-splitting for long unresolved strings."""
+        chunk = chunk.strip().lower()
+        if len(chunk) < 2:
+            return None
+
+        # First, try resolving as a whole
+        result = self._resolve_single(chunk)
+        if result:
+            return result
+
+        # --- Change 7: Space-based sub-splitting for long unresolved chunks ---
+        # When a chunk has 3+ words and didn't resolve as a whole,
+        # try a sliding window (3 -> 2 -> 1 words) to extract individual ingredients
+        words = chunk.split()
+        if len(words) >= 3:
+            results = []
+            i = 0
+            while i < len(words):
+                matched = False
+                for window in [3, 2, 1]:
+                    if i + window <= len(words):
+                        sub = ' '.join(words[i:i+window])
+                        sub_resolved = self._resolve_single(sub)
+                        if sub_resolved:
+                            results.append(sub_resolved)
+                            i += window
+                            matched = True
+                            break
+                if not matched:
+                    i += 1
+            if results:
+                return results
+
+        return None
+
+
     def _split_camelcase(self, text):
         """
         Split camelCase ONLY when both sides are valid master words.
@@ -194,14 +301,26 @@ class IngredientRefiner:
         return re.sub(r'\b[a-z]{6,}\b', replacer, text)
 
 
-    def process_ocr(self, raw_ocr):
+    def _is_likely_garbage(self, text):
+        """Change 5: Post-resolution garbage filter.
+        Returns True if a resolved phrase looks like noise."""
+        words = text.lower().split()
+        if len(words) > 5:
+            known = sum(1 for w in words if w in self.master_words or w in self.keywords)
+            return known / len(words) < 0.5
+        return False
 
-        if not raw_ocr or not isinstance(raw_ocr, str):
-            return []
+
+    def process_ocr(self, raw_ocr):
 
         # Initial cleanup
 
-        cleaned = raw_ocr.lower()
+        # --- Improvement 2: OCR character confusion normalization ---
+        # Must happen BEFORE .lower() so uppercase O is distinguishable from zero
+        cleaned = re.sub(r'(?<=\d)O(?=\d|\b|\()', '0', raw_ocr)  # letter-O after digit → zero
+        cleaned = re.sub(r'(?<=\d)l(?=\d)', '1', cleaned)          # lowercase-L between digits → one
+
+        cleaned = cleaned.lower()
 
         cleaned = self._split_camelcase(cleaned)
 
@@ -209,6 +328,9 @@ class IngredientRefiner:
         # Remove common section headers
 
         cleaned = re.sub(r'\b(ingredients|noos|masala|tastemaker)\b', '', cleaned, flags=re.IGNORECASE)
+
+        # --- Change 1: Allergen/disclaimer line filtering ---
+        cleaned = self._allergen_pattern.sub('', cleaned)
 
        
 
@@ -218,6 +340,14 @@ class IngredientRefiner:
 
         cleaned = cleaned.replace('[', '(').replace(']', ')')
         cleaned = cleaned.replace(' & ', ', ')  # Convert & to comma
+
+        # --- INS Recall Fix: Rejoin 'INS, digits' patterns before splitting ---
+        # Handles cases like 'INS, 330' or 'INS , 503(ii)' that get split by comma
+        # --- Improvement 1: Added snd, ns to prefix list ---
+        cleaned = re.sub(
+            r'\b(ins|INS|Ins|sni|SNI|SND|snd|fins|Fins|1ns|lns|ns|NS|e|E)\s*,\s*(\d{3,4})',
+            r'\1 \2', cleaned, flags=re.IGNORECASE
+        )
 
        
 
@@ -313,12 +443,17 @@ class IngredientRefiner:
             if isinstance(resolved, list):
                 for r in resolved:
                     key = r.lower()
-                    if key not in seen:
+                    # --- Change 5: Garbage filter ---
+                    if key not in seen and not self._is_likely_garbage(r):
                         seen.add(key)
                         final_list.append(r)
                 continue
 
             key = resolved.lower()
+
+            # --- Change 5: Garbage filter ---
+            if self._is_likely_garbage(resolved):
+                continue
 
             # If we already saw e150 but now see e150c → replace
             if key.startswith("e") and len(key) > 4:
@@ -367,7 +502,7 @@ if __name__ == "__main__":
 
 
 
-    hardcoded_ocr = """NGREDIENTS:Chocofiling (36%)Sugar, Edible Vegetable Oil (Palm), CocoSolids, Emulsifier (INS322), EdibleCommonSalt,VanillinFlavour], Refined, WheatFlour (Maida),HydrogenatedVegetable Oils, Sugar, Starch, Milk Solids, InvertSyrup, Bufter, CocoaSolids(.3%),LiquidGlucose, EdibleCommanSalt, Emulsifier(NS322),RaisingAgent-[INS500(ii),INS503(ii)],flavours."""
+    hardcoded_ocr = """Whole Grains 24%, (Millets 16.0%, (Samal Flakes, Jowar Flakes), Rolled Oats, Brown Rice, Flakes), Honey, Oats Powder, Almond Butter 11.6%, Seeds 10.5 %, (Sunflower, Chia), Dark Chocolate, Paste 7.5% (Sugar, Edible Vegetable Fat), Cocoa Solids, Soy Lecithin &, Natural Vanilia), Fructo-, oligosacchrides, Date Paste, Date, Syrup, Cocoa Powder, Natural, Flavors (Chocolate, Rosemary, Extract), Gum Acacla."""
 
 
 

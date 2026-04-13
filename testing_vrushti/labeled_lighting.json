@@ -26,15 +26,21 @@
     },
     "test6.jpeg": {
         "status": "success",
-        "ingredient_count": 7,
+        "ingredient_count": 13,
         "ingredients": [
+            "Sugar",
+            "Milk",
             "Cocoa Solids",
             "Almond Its",
+            "Cocoa Butter",
             "Vegetable Fat Emulsifier",
             "e442",
             "And Flavor",
-            "Fat In Traditional To Cocoa Butter",
-            "Gamay Containing Wheat And Soy"
+            "Flavoring Substances",
+            "Vanilla",
+            "Containing Cocoa Butter",
+            "Vegetable",
+            "Fat In Traditional To Cocoa Butter"
         ]
     },
     "test7.jpeg": {
@@ -44,9 +50,10 @@
     },
     "test8.jpeg": {
         "status": "success",
-        "ingredient_count": 6,
+        "ingredient_count": 7,
         "ingredients": [
-            "Starch Extra Hot Fillets Cep",
+            "Starch Extra Hot",
+            "Chia",
             "Sugar",
             "Salt Distilled Vinegar Preservative",
             "Potassium Soba",
@@ -61,8 +68,9 @@
     },
     "test10.jpeg": {
         "status": "success",
-        "ingredient_count": 31,
+        "ingredient_count": 34,
         "ingredients": [
+            "Refined Wheat",
             "Flour",
             "Maida",
             "Vegetable Fat",
@@ -75,6 +83,7 @@
             "Corn",
             "Tapioca",
             "Whey",
+            "Powder",
             "Raising Agent",
             "Ammonium Carbonate",
             "e503ii",
@@ -88,6 +97,7 @@
             "Flavouring",
             "Pitted Flavour Enhancer",
             "e621",
+            "Emulsifier",
             "e322i",
             "Soya",
             "Butter",
@@ -128,8 +138,9 @@
     },
     "test17.jpeg": {
         "status": "success",
-        "ingredient_count": 20,
+        "ingredient_count": 23,
         "ingredients": [
+            "Sour Cream",
             "Vegetable Oil",
             "Palm Olein",
             "Starch",
@@ -139,17 +150,19 @@
             "Emulsifier",
             "Soya Lecithin",
             "e322",
-            "Salt",
-            "Artificial Flavouring",
+            "Salt Artificial Flavour",
             "Hazelnut",
             "Vanilla",
+            "Wafer Cube Refined",
+            "Wheat Flour",
             "Maida",
             "Corn Starch",
             "Vegetable",
             "Oil",
             "Raisin",
             "Sodium Carbonate",
-            "e500ii"
+            "e500i",
+            "Containing Pitted Artificial Flavour"
         ]
     },
     "test18.jpeg": {
@@ -204,11 +217,16 @@
     },
     "test28.jpeg": {
         "status": "success",
-        "ingredient_count": 20,
+        "ingredient_count": 21,
         "ingredients": [
+            "Product Category",
+            "Chocolate",
+            "Milk Chocolate",
+            "Sugar",
             "Milk Solids",
             "Cocoa Butter",
             "Cocoa",
+            "Edible Vegetable Fats",
             "Salt",
             "Fat",
             "Palm Oil",
@@ -221,30 +239,39 @@
             "Almond",
             "Containing Vegetable Fat In",
             "Traditional To Cocoa Butter",
-            "Containing Milk",
-            "Soya",
-            "Tree Nut",
-            "Gamay Containing Wheat",
             "Barley"
         ]
     },
     "test29.jpeg": {
         "status": "success",
-        "ingredient_count": 13,
+        "ingredient_count": 26,
         "ingredients": [
+            "Fillet Chocolate",
+            "Milk Chocolate",
+            "Milk Solids",
             "Cocoa Butter",
-            "Cocoa Solids",
-            "Fractionated Fat",
+            "Cocoa Solids Fractionated Fat",
             "Emulsifier",
-            "Flat Sal Pan Vinifera",
+            "e442",
+            "e476",
+            "Nature Identical And Artificial",
+            "Vanilla",
+            "Flavouring",
             "Almonds",
             "Glazing Agent",
             "e904",
             "Stabilizer",
+            "e414",
+            "e1400",
             "Sugar",
+            "Liquid Glucose",
+            "Containing Cocoa Butter",
+            "Traditional To Cocoa",
+            "Butter",
             "Milk",
             "Tree Nut",
-            "Soy Gamay Containing Other Tree Nuts Sal"
+            "Soya",
+            "Salt"
         ]
     },
     "test30.jpeg": {
@@ -254,8 +281,9 @@
     },
     "test31.jpeg": {
         "status": "success",
-        "ingredient_count": 40,
+        "ingredient_count": 39,
         "ingredients": [
+            "Cake",
             "Refined Wheat Flour",
             "Maida",
             "Palm Olein Oil",
@@ -269,21 +297,21 @@
             "e491",
             "Dextrose",
             "e322i",
-            "Tuna Turtle Flavouring Substances",
+            "Tea Flavouring",
             "Milk",
             "Milk Chocolate Chips",
             "Cocoa Butter",
             "Milk Solids",
             "Cocoa",
-            "Tuna Turtle Flavouring",
             "High Maltose Syrup",
+            "Liquid",
             "Glucose",
             "Iodised Salt",
             "Brown Magnatum",
             "Vanilla",
             "Flavouring Substances",
             "Colour",
-            "E150D",
+            "e150d",
             "e471",
             "Preservative",
             "e202",
@@ -293,9 +321,7 @@
             "Baking Powder",
             "Acidity Regulator",
             "e330",
-            "Cucumbers In Rocket Ras Peri Traditional Meringue Stem",
-            "Containing Wheat",
-            "Milk And Soya Grit"
+            "Meringue"
         ]
     },
     "test32.jpeg": {
@@ -311,7 +337,7 @@
             "Milk Solids",
             "Cheese",
             "Water",
-            "e339ii",
+            "e339i",
             "Vitamin A",
             "Butter",
             "Emulsifier",
@@ -320,7 +346,7 @@
             "e235",
             "Iodised Salt",
             "Minerals",
-            "Preservative Zinc Noir Traditional Meringue Stem"
+            "Preservative"
         ]
     },
     "test34.jpeg": {

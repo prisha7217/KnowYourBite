@@ -3,7 +3,7 @@ import pandas as pd
 import os
  
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-DATASET_DIR = os.path.join(BASE_DIR, "dataset")
+DATASET_DIR = os.path.join(BASE_DIR, "data")
  
 # Load once
 INS_DF = pd.read_csv(os.path.join(DATASET_DIR, "ins_codes_functional_class_dataset.csv"), dtype=str).fillna("")

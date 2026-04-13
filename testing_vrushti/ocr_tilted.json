@@ -63,7 +63,7 @@
     },
     "test14.jpeg": {
         "status": "success",
-        "extracted_text": "Ingredients: : Refined Wheat Flour (Maida), Edible Vegetable Fat [Interesterified, (Palm Oil &  Palm Kernel Oil) & Fractionated Palm Oil] ]& Edible Vegetable, Oil (Palm Oil), Sugar, Milk Solids (12.9%), Emulsifiers [INS 322(i) & INS S 473], Leavening Agents [INS 503(ii) )& INS 500(ii), Edible Common Salt, Maltodextrin, Malt S Extract (Barley), Hydrolysed Vegetable Protein, Yeast, Flour Treatment, Agents s [INS 1101(ii) & INS 1100(ii)], Yoghurt Powder & Flavour Enhancers, (INS 627 & INS 631)., CONTAINS PERMITTED NATURAL COLOUR (INS 150a) & ADDED, FLAVOURS [ARTIFICIAL FLAVOURING SUBSTANCES: VANILLA & SUGAR], Allergens: Contains Wheat, Barley (Cereals s containing gluten), Milk & Soya., Manufactured on equipment that also processes products that contain Sesame."
+        "extracted_text": "Ingredients: Refined Wheat Flour (Maida), Edible Vegetable Fat [Interesterified, (Palm Oil & Palm Kernel Oil) & Fractionated Palm Oil] & Edible, Oil (Palm Oil), Sugar, Milk Solids (12.9%), Emulsifiers [INS 322(i) & Vegetable INS 473], Leavening Agents [INS 503(ii) & INS 500(ii), Edible Common Salt, Maltodextrin, Malt Extract (Barley), Hydrolysed Vegetable Protein, Yeast, Flour Treatment, Agents [INS 1101(ii) & INS 1100(iii)], Yoghurt Powder & Flavour Enhancers, (INS 627 & INS 631)., CONTAINS PERMITTED NATURAL COLOUR INS 150a) & ADDED, FLAVOURS [ARTIFICIAL FLAVOURING SUBSTANCES: : VANILLA & SUGAR]., Manufactured on Allergens: Contains Wheat, Barley (Cereals containing gluten), Milk & Soya., equipment t that also processes products that contain Sesame."
     },
     "test15.jpeg": {
         "status": "error",
@@ -91,7 +91,7 @@
     },
     "test20.jpeg": {
         "status": "success",
-        "extracted_text": "Ingredients: Sugar, Fruit Pulp (25%) (Papaya 20.5%, Apple 4%, Strawberry 0.5%). Invert Sugar, Liquid, Glucose, Thickener (INS 440). Acidity Regulators (INS, 330, INS 331(ii), INS 296). Vitamin C (As Ascorbic c Acid, 0.04%), Flavour ( (Nature - Identical), Colour (INS 150d)."
+        "extracted_text": "Ingredients: Sugar, Fruit Pulp (25%) (Papaya 20.5%, Apple 4%, Strawberry 0.5%). Invert Sugar, Liquid, Glucose, Thickener (INS 440). Acidity Regulators (INS, 330, INS 331(iii), INS 296). Vitamin C(As Ascorbic Acid, 0.04%), Flavour (Nature- Identical), Colour (INS 150d)."
     },
     "test21.jpeg": {
         "status": "error",
@@ -150,7 +150,7 @@
     },
     "test32.jpeg": {
         "status": "success",
-        "extracted_text": "PROPRIETARY FOOD (CAKE - 7.2.1), INGREDIENTS: SUGAR, BAA RO MWH  B N TN E EO T EN. 476), NATURAL, CHOCO DRIZZLE (5%) {SUGAR, HYDROGENATED VEGETABLE FAT (PALM), COCOA SOLIDS, EMULSIFIER (322(), (2.3%), REFINED SUNFLOWER, ARTIFICIAL (VANILLA 2 CHOCOLATE) FLAVOURING SUBSTANCES}, INVERT SYRUP, COCOA SOLIDS SYRUP, LIQUID SHORTENING, OIL, DEXTROSE, MILK SOLIDS, COLOURS [150c, 150d, 129, 102, 122, 132, 133], HIGH MALTOSE [322(), 471],  NATURE IDENTICAL & ARTIFICIAL, {EMULSIFIERS [477, 471, 322(i) & ANTIOXIDANT (304)}, EMULSIFIERS RAISING AGENTS (450(), 500(m)), CAKE GEL {EMULSIFIERS (471, FLAVOURING SUBSTANCES (VANILLA 8 CHOCOLATE TRUFFLE), (200, 282 & 202). CAKE MIX {THICKENERS (415, 1414), 475,477 & 491) & HUMECTANTS (1520, 422)},P (1100(i), (IODISED PRESERVATIVES SALT, STABILIZER (415), ACIDITY REGULATQR (33O)., (471), FLOUR TREA TMENT AGENT, EMULSIFIER"
+        "extracted_text": "PROPRIETARY FOOD REFINED WHEAT FLOUR (MAIDA), EGGS, MARGARINE, LIQUID GLUCOSE, HUMECTANTS [42O(), 422], (CAKE - 7.2.1), INGREDIENTS: SUGAR,  SUGAR, HYDROGENATED VEGETABLE FAT (PALM), COCOA SOLIDS, EMULSIFIER (322 476), NATURAL&, CHOCO DRIZZLE (5%) CEO C LL SE BO EE BNES S HE, ARTIFICIAL (VANILLA & , COLOURS [150c, 150d, 129, 102, 12, 1, 133], HIGH MALTOSE SYRUP, LIQUID SHORTENING, OIL, DEXTROSE, [477, MILK ,471, SOLIDS, 322(i) & AAITICI  TATIEN   TEIITT I EIE ETRUFFLE), RAISING AGENTS (45O(), 50Q(), CAKE GEL {EMULSIFIERS (471, {EMULSIFIERS SUBSTANCES (VANILLA & CHOCOLATE (200, 282 & 202) CAKE MIX {THICKENERS (415, 1414), FLAVOURING 475, 477 & 491) & HUMECTANTS (1520, AGENT (1100(i). 42 PRESERVATIVES IODISED SALT, STABILIZER (415), ACIDITY REGULATOR (330)., EMULSIFIER (471), FLOUR International Numb te TREATMENT"
     },
     "test33.jpeg": {
         "status": "error",
@@ -169,6 +169,6 @@
     },
     "test36.jpeg": {
         "status": "success",
-        "extracted_text": "Ingredients: : Cheese, emulsifying salts (452, 339, 331), iodized salt, class II preservatives (200, 234)., Allergen Information: Contains milk. AMUL CHEESE IS 100% VEGET"
+        "extracted_text": "Ingredients: Cheese, emulsifying salts (452, 339, 331), iodized salt, class - preservatives (200, 2 234)., Allergen Information: Contains s milk. AMUL CHEESE IS 100% VEGETARI"
     }
 }

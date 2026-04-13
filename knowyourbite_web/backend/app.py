@@ -21,6 +21,8 @@ sys.path.insert(0, PROJECT_ROOT)
 sys.path.insert(0, TESTING_DIR)
 
 from regulatory_engine import RegulatoryDataHandler, RegulatoryEngine
+from ml_health_scorer import infer_risk_score
+from rag_engine import retrieve_context
 
 # ---------------------------------------------------------------------------
 # OCR PIPELINE
@@ -81,7 +83,8 @@ except Exception:
     _notes_df = pd.DataFrame()
 
 # Optional SLM
-ENABLE_SLM = os.environ.get("ENABLE_SLM", "0") == "1"
+# SLM Explainer is now explicitly enabled
+ENABLE_SLM = True
 _slm_explain = None
 if ENABLE_SLM:
     try:
@@ -124,10 +127,28 @@ def analyze():
         traceback.print_exc()
         return jsonify({"error": f"Analysis engine error: {str(e)}"}), 500
 
+    # RAG Context
+    rag_context = ""
+    try:
+        rag_context = retrieve_context(product_name, ingredients)
+        result["rag_context"] = rag_context
+    except Exception as e:
+        print("WARN: RAG Context Failed:", e)
+
+    # ML Inference
+    contexts = result.get("meta", {}).get("context_categories", [])
+    primary_category = contexts[0] if contexts else "UNKNOWN"
+    additives = result.get("meta", {}).get("detected_additives", [])
+    try:
+        risk_score = infer_risk_score(additives, primary_category)
+        result["health_risk"] = risk_score
+    except Exception as e:
+        print("WARN: ML Inference Failed:", e)
+
     # Optional SLM explanation
     if _slm_explain:
         try:
-            slm_result = _slm_explain(result)
+            slm_result = _slm_explain(result, rag_context)
             result["slm_explanation"] = slm_result.get("slm_raw_output")
         except Exception:
             result["slm_explanation"] = None
@@ -348,10 +369,28 @@ def ocr_analyze():
         # Regulatory analysis
         result = engine.analyze(ingredients_text=ingredients_text, product_name=product_name)
 
+        # RAG Context
+        rag_context = ""
+        try:
+            rag_context = retrieve_context(product_name, ingredients_text)
+            result["rag_context"] = rag_context
+        except Exception as e:
+            print("WARN: RAG Context Failed:", e)
+
+        # ML Inference
+        contexts = result.get("meta", {}).get("context_categories", [])
+        primary_category = contexts[0] if contexts else "UNKNOWN"
+        additives = result.get("meta", {}).get("detected_additives", [])
+        try:
+            risk_score = infer_risk_score(additives, primary_category)
+            result["health_risk"] = risk_score
+        except Exception as e:
+            print("WARN: ML Inference Failed:", e)
+
         # Optional SLM
         if _slm_explain:
             try:
-                slm_result = _slm_explain(result)
+                slm_result = _slm_explain(result, rag_context)
                 result["slm_explanation"] = slm_result.get("slm_raw_output")
             except Exception:
                 result["slm_explanation"] = None

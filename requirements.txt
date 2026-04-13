@@ -8,3 +8,5 @@ sentencepiece
 huggingface-hub
 scikit-learn
 tqdm
+duckduckgo-search
+duckduckgo-search

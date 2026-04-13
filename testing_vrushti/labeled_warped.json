@@ -1,8 +1,10 @@
 {
     "test1.jpeg": {
         "status": "success",
-        "ingredient_count": 39,
+        "ingredient_count": 41,
         "ingredients": [
+            "Noodles Refined Wheat",
+            "Flour",
             "Potato Starch",
             "Palm",
             "Oil",
@@ -11,6 +13,7 @@
             "e452i",
             "e500",
             "e501i",
+            "Seasoning",
             "Yeast Extract",
             "Soy Sauce",
             "Salt",
@@ -33,11 +36,10 @@
             "Sugar",
             "Glucose",
             "Shiitake Mushroom",
-            "Flakes Fried Oak Chop",
+            "Rice Flakes",
             "Textured Vegetable",
             "Soy Protein",
             "Wheat Gluten",
-            "Rind Shiitake",
             "Mushroom",
             "Fried Carrot",
             "Red Grilled Pepper",
@@ -51,7 +53,7 @@
     },
     "test3.jpeg": {
         "status": "success",
-        "ingredient_count": 39,
+        "ingredient_count": 37,
         "ingredients": [
             "Noodles Refined Wheat Flour",
             "Maida",
@@ -69,6 +71,7 @@
             "Mixed Spices",
             "Garlic Powder",
             "Red Chili",
+            "Powder",
             "Red Chili Its",
             "Black Pepper Powder",
             "Ginger Powder",
@@ -87,11 +90,8 @@
             "Dehydrated Spring Onion",
             "Yeast Extract Powder",
             "Palm Oil And Color",
-            "E150D",
-            "Agen Ente Containing Wheat",
-            "Sesame And Soy",
-            "Gamay Containing Oats",
-            "Milk"
+            "e150d",
+            "Sesame And"
         ]
     },
     "test4.jpeg": {
@@ -111,7 +111,7 @@
     },
     "test7.jpeg": {
         "status": "success",
-        "ingredient_count": 16,
+        "ingredient_count": 15,
         "ingredients": [
             "Orange",
             "Liquid Glucose",
@@ -125,7 +125,6 @@
             "Nature Identical Flavouring Substances",
             "Lime",
             "Orange Fruit Powder",
-            "And Colours",
             "e110",
             "e102",
             "e133"
@@ -168,9 +167,9 @@
     },
     "test15.jpeg": {
         "status": "success",
-        "ingredient_count": 30,
+        "ingredient_count": 29,
         "ingredients": [
-            "Refined Wheat Flour",
+            "Refined Heart Flour",
             "Maida",
             "Vegetable Fat",
             "Partially Hydrogenated Vegetable Fat",
@@ -182,24 +181,23 @@
             "Emulsifier",
             "e322",
             "e476",
+            "Containing Added Artificial",
+            "And Naturally",
             "Flavour Vanilla Sugar",
             "Desiccated Coconut Powder",
             "Invert Syrup Soya Flour",
             "Potato Starch",
             "Milk",
             "Raising Agent",
-            "Fins 50",
+            "e500",
             "e503i",
             "Iodised Salt",
             "e464",
             "Antioxidant",
             "e320",
             "Preservative",
-            "Fins 22",
-            "Containing Teran Fat Snout Morel Thai Sea",
-            "Containing Separated Fat Snout Morel Thai",
-            "Cucumbers In Rocket Gas Pear Traditional Meringue Stem",
-            "Products Soya"
+            "e202",
+            "And Soya"
         ]
     },
     "test16.jpeg": {
@@ -219,18 +217,21 @@
     },
     "test19.jpeg": {
         "status": "success",
-        "ingredient_count": 10,
+        "ingredient_count": 13,
         "ingredients": [
+            "Sugar Boiled",
+            "Confectionery",
+            "Soft Candy",
             "Liquid Glucose",
             "Thickener",
             "e1401",
             "e1404",
             "Acidity Regulator",
             "e330",
-            "e350",
-            "e331",
-            "Colours",
-            "Fins Is"
+            "e350ii",
+            "e331ii",
+            "Identical Flavouring Substances",
+            "Colours"
         ]
     },
     "test20.jpeg": {
@@ -245,14 +246,22 @@
     },
     "test22.jpeg": {
         "status": "success",
-        "ingredient_count": 17,
+        "ingredient_count": 26,
         "ingredients": [
+            "Milk Chocolate",
+            "Sugar",
+            "Cashews",
+            "Milk Solids",
+            "Glazing Agent",
+            "e904",
+            "Stabilizer",
+            "e1400",
+            "e414",
+            "Iodised Salt",
+            "Naturally And Nature Identical Flavouring Substances",
             "Emulsifier",
             "e442",
             "Almond",
-            "Milk Chocolate",
-            "Sugar",
-            "Milk Solids",
             "Cocoa Butter",
             "Cocoa Solids",
             "Fractionated Fat",
@@ -260,10 +269,11 @@
             "Identical And Artificial",
             "Vanilla",
             "Flavouring Substances",
+            "Containing Cocoa Butter",
+            "In Traditional To",
             "Tree Nut",
             "Almonds",
-            "Cashews",
-            "Sulfite And Soy Gamay Containing Other Tree Nuts"
+            "Sulfite And Soy"
         ]
     },
     "test23.jpeg": {
@@ -289,6 +299,7 @@
             "Hydrolyzed Vegetable",
             "Protein",
             "Iodised Salt",
+            "Hops Flavour",
             "Nature Identical And Artificial",
             "Milk",
             "Caramel And",
@@ -296,7 +307,6 @@
             "Flavouring Substances",
             "Soya",
             "Sulfite",
-            "Gamay Containing Pea Nut",
             "Wheat",
             "Barley And Tree Nut"
         ]
@@ -308,8 +318,9 @@
     },
     "test26.jpeg": {
         "status": "success",
-        "ingredient_count": 14,
+        "ingredient_count": 15,
         "ingredients": [
+            "Liquid Glucose",
             "Sugar",
             "Refined Wheat Flour",
             "Maida",

@@ -68,7 +68,7 @@
     },
     "test15.jpeg": {
         "status": "success",
-        "extracted_text": "INGREDIENTS: REFINED WHEAT FLOUR (MAIDA), EDIBLE, VEGETABLE FAT [PARTIALL GENATED VEGETABLE FAT], CHOCOLATE CHIP MILK (T7%) [SUGAR EDIBLE VEGETABLE FAT, (HYDROGENATED), MILK SOLIDS & COCOA SOLIDS, EMULSIFIER, (INS 322, INS 476). CONTAINS ADDED ARTIFICIAL AND NATURAL, FLAVOUR- VANILLAT SUGAR, DESSICATED COCONUT POWDER, (6%), INVERT SYRUP SOYA FLOUR, POTATO STARCH, MILK, SOLIDS(0.5%), RAISING AGENT (INS 50O(), INS 503(i)), IODISED SALT, EMULSIFIER (INS A72() & INS 464), ANTIOXIDANT(INS 320), PRESERVATIVE (INS 2O2)., CONTAINS TRANS FAT NOT MORE THAN SE, CONTAINS SATURATED FAT NOT MORE THA, (Numbers in brackets as per Intermational Numbering System), ALLERGEN INFORMATION: CONTAINS CEREALS, MILK, PRODUCTS.AND SOYA."
+        "extracted_text": "INGREDIENTS: REFINE VHEAT FLOUR (MAIDA), EDIBLE, VEGETABLE FAT [PARTIALLY HY OGENATED VEGETABLE FAT], CHOCOLATE CHIP MILK (T7%) [SUGAR EDIBLE VEGETABLE FAT, (HYDROGENATED), MILK SOLIDS & COCOA SOLIDS, EMULSIFIER, (INS 322, INS 476). CONTAINS ADDED ARTIFICIAL AND NATURAL, FLAVOUR- VANILLAT SUGAR, DESSICATED COCONUT POWDER, (6%), INVERT SYRUP. SOYA FLOUR, POTATO STARCH, MILK, SOLIDS(O.5%), RAISING AGENT (INS 500(), INS 5O3(i)), IODISED SALT, EMULSIFIER (INS A72() & INS 464), ANTIOXIDANT(INS 320), PRESERVATIVE (INS 2O2)., CONTAINS TRANS FAT NOT MORE THAN OSE, CONTAINS SATURATED FAT NOT MORE THA, (Numbers in brackets as per Intemational Numbering System), ALLERGEN INFORMATION: CONTAINS CEREALS, MILK, PRODUCTS,AND SOYA."
     },
     "test16.jpeg": {
         "status": "error",
@@ -87,7 +87,7 @@
     },
     "test19.jpeg": {
         "status": "success",
-        "extracted_text": "SUGAR BOILED CONFECTIONERY - SOFT CANDY, Ingredients: Sugar, Liquid Glucose, Thickeners, (INS 1401, INS 1404), Acidity Regulators [INS 330, INS 296, INS 350 i,INS 331 (i Flavr, aure-identicalFlavoringSubstances) Colus, (S 10, INS , INS T, INS 1, IS )"
+        "extracted_text": "SUGAR RBOILED CONFECTIONERY - SOFT CANDY, Ingredients: Sugar, Liquid Glucose, Thickeners, (INS 1401, INS 1404), Acidity Regulators [INS 330, INS 296, INS 350 (ii, INS 331 (ii)l, Flavour, (Nature-identical Flavouring Substances), Colours,   I  I     )"
     },
     "test20.jpeg": {
         "status": "error",
@@ -101,7 +101,7 @@
     },
     "test22.jpeg": {
         "status": "success",
-        "extracted_text": "Emulsifier (442), Almond); Milk Chocolate (44% *) (Sugar, E, Milk Solids (9% \"), Cocoa Butter, Cocoa Solids, Fractionated Fat, Emulsifiers (442, 476), Flavours (Natural, Nature, Identical and Artificial (Vanilla) Flavouring Substances))., CONTAINS COCOA BUTTER EQUIVALENT IN ADDITION TO COCOA BUTTER, Allergen Information: Contains Mik, Tree Nuts (Almonds, Cashews), Sulphites and Soy. May Contain Other Tree Nuts."
+        "extracted_text": "Filled Chocolate, Ingredients: Center (56% ) (Sugar, Cashews (11% ), Milk Solids, Glazing Agent (904), Stabilizers (1400, 414), lodised Sait, Flavours (Natural and Nature Identical Flavouring Substances), Emulsifier (442), Almond); Milk Chocolate (44% ) (Sugar, Milk Solids (9% \"), Cocoa Butter, Cocoa Solids, Fractionated Fat, Emulsifiers (442, 476), Flavours (Natural, Nature, Identical and Artificial (Vanilla) Flavouring Substances))., CONTAINS COCOA BUTTER EQUIVALENT IN ADDITION TO COCOA BUTTER, Allergen Information: Contains Milk, Tree Nuts (Almonds, Cashews), Sulphites and Soy. May Contain Other Tree Nuts."
     },
     "test23.jpeg": {
         "status": "error",
@@ -110,7 +110,7 @@
     },
     "test24.jpeg": {
         "status": "success",
-        "extracted_text": "Ingredients: Sugar, Liquid Glucose, Milk Solids, Invert Sugar, Hydrogenated Oil, Cocoa, Solids, Cocoa Butter, Fractionated Fat, Emulsifiers (442, 471, 476), Hydrolyzed Vegetable, Protein, lodised Salt, Flavours (Natural, Nature Identical and Artificial (Milk, Caramel and, Vanilla) Flavouring Substances)., Allergen Information: Contains Milk, Soy, Sulphites., May Contain Peanut,Wheat, Barley and Tree Nut."
+        "extracted_text": "Ingredients: Sugar, Liquid Glucose, Milk Solids, Invert S Sugar, Hydrogenated Oil, Cocoa, Solids, Cocoa Butter, ;Fractionated Fat, Emulsifiers  (442, 471, 476), HydrolyzedV Vegetable, Protein, lodised Salt, Flavours s (Natural, Nature Identical and Artificial (Milk, Caramel and, Vanilla) Flavouring Substances)., Allergen Information: Contains Milk, Soy, Sulphites., May Contain Peanut, Wheat, Barley and Tree Nut."
     },
     "test25.jpeg": {
         "status": "error",
@@ -119,7 +119,7 @@
     },
     "test26.jpeg": {
         "status": "success",
-        "extracted_text": "Ingredients: Liquid  Glucose, Sugar, Refined Wheat Flour (Maida), Invert Sugar, Acidity Regulators (INS 296, INS 330), Hydrogenated, Vegetable Oil, Flavour. (Nature Identical), Colours (INS1 133, INS, 110,INS 102, INS 129)"
+        "extracted_text": "Ingredients: Liquid  Glucose, Sugar, Refined Wheat Flour (Maida), Invert Sugar, Acidity Regulators S296, INS 330), Hydrogenated, Vegetable Oil, Flavour. r. (Nature Identical), Colours (INS 133, INS, 110,INS 102, INS 129)"
     },
     "test27.jpeg": {
         "status": "error",

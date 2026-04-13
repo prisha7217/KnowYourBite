@@ -9,10 +9,10 @@ import re
 import pandas as pd
 
 # ---------- CONFIG ----------
-DB_PATH = "knowyourbite.sqlite"
+DB_PATH = "storage/knowyourbite.sqlite"
 
 # 🔴 CHANGE THIS IF YOUR PROJECT PATH IS DIFFERENT
-BASE = "/Users/BindiGandhi1/Desktop/sem 6/KnowYourBite"
+BASE = "/Users/BindiGandhi1/Desktop/sem 6/KnowYourBite/data"
 
 # ---------- DATABASE CREATION ----------
 def ensure_sqlite_from_csv(db_path=DB_PATH):

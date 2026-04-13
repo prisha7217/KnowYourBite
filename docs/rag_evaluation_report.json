@@ -1,0 +1,529 @@
+[
+  {
+    "category": "blurry",
+    "image_count": 8,
+    "results": [
+      {
+        "image": "test2.jpeg",
+        "context_relevance": 0.5508,
+        "ins_grounding_rate": 33.33,
+        "retrieval_coverage": 4.0,
+        "context_faithfulness": 0.875,
+        "retrieval_precision": 25.0,
+        "retrieved_chunks": 12,
+        "gt_ins_count": 3,
+        "gt_ins": [
+          "322",
+          "500",
+          "503"
+        ]
+      },
+      {
+        "image": "test13.jpeg",
+        "context_relevance": 0.6121,
+        "ins_grounding_rate": 0.0,
+        "retrieval_coverage": 15.0,
+        "context_faithfulness": 1.0,
+        "retrieval_precision": 50.0,
+        "retrieved_chunks": 10,
+        "gt_ins_count": 2,
+        "gt_ins": [
+          "150",
+          "322"
+        ]
+      },
+      {
+        "image": "test21.jpeg",
+        "context_relevance": 0.7055,
+        "ins_grounding_rate": 100.0,
+        "retrieval_coverage": 6.45,
+        "context_faithfulness": 1.0,
+        "retrieval_precision": 20.0,
+        "retrieved_chunks": 5,
+        "gt_ins_count": 0,
+        "gt_ins": []
+      },
+      {
+        "image": "test23.jpeg",
+        "context_relevance": 0.6228,
+        "ins_grounding_rate": 0.0,
+        "retrieval_coverage": 28.57,
+        "context_faithfulness": 0.75,
+        "retrieval_precision": 55.56,
+        "retrieved_chunks": 9,
+        "gt_ins_count": 1,
+        "gt_ins": [
+          "422"
+        ]
+      },
+      {
+        "image": "test25.jpeg",
+        "context_relevance": 0.6553,
+        "ins_grounding_rate": 0.0,
+        "retrieval_coverage": 4.0,
+        "context_faithfulness": 1.0,
+        "retrieval_precision": 12.5,
+        "retrieved_chunks": 8,
+        "gt_ins_count": 2,
+        "gt_ins": [
+          "1101",
+          "500"
+        ]
+      },
+      {
+        "image": "test27.jpeg",
+        "context_relevance": 0.5568,
+        "ins_grounding_rate": 22.22,
+        "retrieval_coverage": 3.45,
+        "context_faithfulness": 0.9167,
+        "retrieval_precision": 47.06,
+        "retrieved_chunks": 17,
+        "gt_ins_count": 9,
+        "gt_ins": [
+          "1100",
+          "1101",
+          "322",
+          "330",
+          "473",
+          "500",
+          "503",
+          "627",
+          "631"
+        ]
+      },
+      {
+        "image": "test30.jpeg",
+        "context_relevance": 0.5301,
+        "ins_grounding_rate": 0.0,
+        "retrieval_coverage": 3.85,
+        "context_faithfulness": 0.75,
+        "retrieval_precision": 38.46,
+        "retrieved_chunks": 13,
+        "gt_ins_count": 2,
+        "gt_ins": [
+          "339",
+          "460"
+        ]
+      },
+      {
+        "image": "test35.jpeg",
+        "context_relevance": 0.6357,
+        "ins_grounding_rate": 66.67,
+        "retrieval_coverage": 9.09,
+        "context_faithfulness": 1.0,
+        "retrieval_precision": 77.78,
+        "retrieved_chunks": 9,
+        "gt_ins_count": 3,
+        "gt_ins": [
+          "160",
+          "307",
+          "322"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "lighting",
+    "image_count": 8,
+    "results": [
+      {
+        "image": "test6.jpeg",
+        "context_relevance": 0.63,
+        "ins_grounding_rate": 100.0,
+        "retrieval_coverage": 35.71,
+        "context_faithfulness": 0.75,
+        "retrieval_precision": 62.5,
+        "retrieved_chunks": 8,
+        "gt_ins_count": 0,
+        "gt_ins": []
+      },
+      {
+        "image": "test8.jpeg",
+        "context_relevance": 0.6149,
+        "ins_grounding_rate": 0.0,
+        "retrieval_coverage": 20.0,
+        "context_faithfulness": 1.0,
+        "retrieval_precision": 25.0,
+        "retrieved_chunks": 8,
+        "gt_ins_count": 2,
+        "gt_ins": [
+          "202",
+          "415"
+        ]
+      },
+      {
+        "image": "test10.jpeg",
+        "context_relevance": 0.5961,
+        "ins_grounding_rate": 40.0,
+        "retrieval_coverage": 25.0,
+        "context_faithfulness": 0.8333,
+        "retrieval_precision": 100.0,
+        "retrieved_chunks": 13,
+        "gt_ins_count": 5,
+        "gt_ins": [
+          "322",
+          "450",
+          "500",
+          "503",
+          "621"
+        ]
+      },
+      {
+        "image": "test17.jpeg",
+        "context_relevance": 0.5753,
+        "ins_grounding_rate": 50.0,
+        "retrieval_coverage": 9.09,
+        "context_faithfulness": 1.0,
+        "retrieval_precision": 60.0,
+        "retrieved_chunks": 10,
+        "gt_ins_count": 2,
+        "gt_ins": [
+          "322",
+          "500"
+        ]
+      },
+      {
+        "image": "test28.jpeg",
+        "context_relevance": 0.5312,
+        "ins_grounding_rate": 0.0,
+        "retrieval_coverage": 16.67,
+        "context_faithfulness": 0.8571,
+        "retrieval_precision": 45.45,
+        "retrieved_chunks": 11,
+        "gt_ins_count": 1,
+        "gt_ins": [
+          "422"
+        ]
+      },
+      {
+        "image": "test29.jpeg",
+        "context_relevance": 0.5688,
+        "ins_grounding_rate": 0.0,
+        "retrieval_coverage": 33.33,
+        "context_faithfulness": 0.8,
+        "retrieval_precision": 35.71,
+        "retrieved_chunks": 14,
+        "gt_ins_count": 1,
+        "gt_ins": [
+          "904"
+        ]
+      },
+      {
+        "image": "test31.jpeg",
+        "context_relevance": 0.553,
+        "ins_grounding_rate": 0.0,
+        "retrieval_coverage": 2.78,
+        "context_faithfulness": 0.9,
+        "retrieval_precision": 40.0,
+        "retrieved_chunks": 15,
+        "gt_ins_count": 6,
+        "gt_ins": [
+          "150",
+          "322",
+          "330",
+          "415",
+          "471",
+          "491"
+        ]
+      },
+      {
+        "image": "test33.jpeg",
+        "context_relevance": 0.5355,
+        "ins_grounding_rate": 0.0,
+        "retrieval_coverage": 30.0,
+        "context_faithfulness": 1.0,
+        "retrieval_precision": 42.86,
+        "retrieved_chunks": 14,
+        "gt_ins_count": 2,
+        "gt_ins": [
+          "339",
+          "452"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "tilted",
+    "image_count": 8,
+    "results": [
+      {
+        "image": "test4.jpeg",
+        "context_relevance": 0.4914,
+        "ins_grounding_rate": 50.0,
+        "retrieval_coverage": 3.85,
+        "context_faithfulness": 0.9091,
+        "retrieval_precision": 20.0,
+        "retrieved_chunks": 10,
+        "gt_ins_count": 2,
+        "gt_ins": [
+          "330",
+          "551"
+        ]
+      },
+      {
+        "image": "test5.jpeg",
+        "context_relevance": 0.5666,
+        "ins_grounding_rate": 25.0,
+        "retrieval_coverage": 6.45,
+        "context_faithfulness": 0.8889,
+        "retrieval_precision": 75.0,
+        "retrieved_chunks": 12,
+        "gt_ins_count": 4,
+        "gt_ins": [
+          "150",
+          "160",
+          "385",
+          "415"
+        ]
+      },
+      {
+        "image": "test9.jpeg",
+        "context_relevance": 0.5384,
+        "ins_grounding_rate": 0.0,
+        "retrieval_coverage": 33.33,
+        "context_faithfulness": 0.8,
+        "retrieval_precision": 35.71,
+        "retrieved_chunks": 14,
+        "gt_ins_count": 1,
+        "gt_ins": [
+          "904"
+        ]
+      },
+      {
+        "image": "test14.jpeg",
+        "context_relevance": 0.5055,
+        "ins_grounding_rate": 25.0,
+        "retrieval_coverage": 3.85,
+        "context_faithfulness": 0.9,
+        "retrieval_precision": 35.29,
+        "retrieved_chunks": 17,
+        "gt_ins_count": 8,
+        "gt_ins": [
+          "1100",
+          "1101",
+          "322",
+          "473",
+          "500",
+          "503",
+          "627",
+          "631"
+        ]
+      },
+      {
+        "image": "test18.jpeg",
+        "context_relevance": 0.593,
+        "ins_grounding_rate": 33.33,
+        "retrieval_coverage": 16.67,
+        "context_faithfulness": 0.75,
+        "retrieval_precision": 50.0,
+        "retrieved_chunks": 12,
+        "gt_ins_count": 3,
+        "gt_ins": [
+          "322",
+          "500",
+          "503"
+        ]
+      },
+      {
+        "image": "test20.jpeg",
+        "context_relevance": 0.566,
+        "ins_grounding_rate": 0.0,
+        "retrieval_coverage": 11.76,
+        "context_faithfulness": 1.0,
+        "retrieval_precision": 60.0,
+        "retrieved_chunks": 10,
+        "gt_ins_count": 5,
+        "gt_ins": [
+          "150",
+          "296",
+          "330",
+          "331",
+          "440"
+        ]
+      },
+      {
+        "image": "test32.jpeg",
+        "context_relevance": 0.5986,
+        "ins_grounding_rate": 11.11,
+        "retrieval_coverage": 18.18,
+        "context_faithfulness": 0.8,
+        "retrieval_precision": 40.0,
+        "retrieved_chunks": 15,
+        "gt_ins_count": 9,
+        "gt_ins": [
+          "1100",
+          "304",
+          "322",
+          "330",
+          "415",
+          "420",
+          "450",
+          "471",
+          "500"
+        ]
+      },
+      {
+        "image": "test36.jpeg",
+        "context_relevance": 0.5657,
+        "ins_grounding_rate": 100.0,
+        "retrieval_coverage": 16.67,
+        "context_faithfulness": 0.8,
+        "retrieval_precision": 35.71,
+        "retrieved_chunks": 14,
+        "gt_ins_count": 0,
+        "gt_ins": []
+      }
+    ]
+  },
+  {
+    "category": "warped",
+    "image_count": 8,
+    "results": [
+      {
+        "image": "test1.jpeg",
+        "context_relevance": 0.5537,
+        "ins_grounding_rate": 12.5,
+        "retrieval_coverage": 8.33,
+        "context_faithfulness": 0.8571,
+        "retrieval_precision": 46.67,
+        "retrieved_chunks": 15,
+        "gt_ins_count": 8,
+        "gt_ins": [
+          "101",
+          "339",
+          "452",
+          "500",
+          "501",
+          "621",
+          "627",
+          "631"
+        ]
+      },
+      {
+        "image": "test3.jpeg",
+        "context_relevance": 0.5114,
+        "ins_grounding_rate": 16.67,
+        "retrieval_coverage": 10.81,
+        "context_faithfulness": 0.8889,
+        "retrieval_precision": 46.15,
+        "retrieved_chunks": 13,
+        "gt_ins_count": 6,
+        "gt_ins": [
+          "150",
+          "330",
+          "451",
+          "500",
+          "501",
+          "635"
+        ]
+      },
+      {
+        "image": "test7.jpeg",
+        "context_relevance": 0.5753,
+        "ins_grounding_rate": 0.0,
+        "retrieval_coverage": 13.33,
+        "context_faithfulness": 1.0,
+        "retrieval_precision": 61.54,
+        "retrieved_chunks": 13,
+        "gt_ins_count": 9,
+        "gt_ins": [
+          "102",
+          "110",
+          "133",
+          "270",
+          "296",
+          "325",
+          "330",
+          "331",
+          "422"
+        ]
+      },
+      {
+        "image": "test15.jpeg",
+        "context_relevance": 0.553,
+        "ins_grounding_rate": 25.0,
+        "retrieval_coverage": 6.45,
+        "context_faithfulness": 0.8571,
+        "retrieval_precision": 53.33,
+        "retrieved_chunks": 15,
+        "gt_ins_count": 8,
+        "gt_ins": [
+          "202",
+          "320",
+          "322",
+          "464",
+          "472",
+          "476",
+          "500",
+          "503"
+        ]
+      },
+      {
+        "image": "test19.jpeg",
+        "context_relevance": 0.5965,
+        "ins_grounding_rate": 0.0,
+        "retrieval_coverage": 16.67,
+        "context_faithfulness": 1.0,
+        "retrieval_precision": 41.67,
+        "retrieved_chunks": 12,
+        "gt_ins_count": 11,
+        "gt_ins": [
+          "102",
+          "110",
+          "129",
+          "133",
+          "1401",
+          "1404",
+          "150",
+          "296",
+          "330",
+          "331",
+          "350"
+        ]
+      },
+      {
+        "image": "test22.jpeg",
+        "context_relevance": 0.5658,
+        "ins_grounding_rate": 0.0,
+        "retrieval_coverage": 30.43,
+        "context_faithfulness": 0.8,
+        "retrieval_precision": 35.71,
+        "retrieved_chunks": 14,
+        "gt_ins_count": 2,
+        "gt_ins": [
+          "442",
+          "904"
+        ]
+      },
+      {
+        "image": "test24.jpeg",
+        "context_relevance": 0.5673,
+        "ins_grounding_rate": 100.0,
+        "retrieval_coverage": 4.35,
+        "context_faithfulness": 0.9091,
+        "retrieval_precision": 11.11,
+        "retrieved_chunks": 9,
+        "gt_ins_count": 0,
+        "gt_ins": []
+      },
+      {
+        "image": "test26.jpeg",
+        "context_relevance": 0.6013,
+        "ins_grounding_rate": 0.0,
+        "retrieval_coverage": 31.25,
+        "context_faithfulness": 1.0,
+        "retrieval_precision": 30.77,
+        "retrieved_chunks": 13,
+        "gt_ins_count": 6,
+        "gt_ins": [
+          "102",
+          "110",
+          "129",
+          "133",
+          "296",
+          "330"
+        ]
+      }
+    ]
+  }
+]

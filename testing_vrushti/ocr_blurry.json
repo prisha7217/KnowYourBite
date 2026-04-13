@@ -60,7 +60,7 @@
     },
     "test13.jpeg": {
         "status": "success",
-        "extracted_text": "Ingredients: Sugar, Edible Vegetable Oi (Palm Olein), Refined Wheat Flour, Cocoa, Powder, Cashew Nut (5%), Milk Powder, Whey Powder, Maltodextrin, Malt Extract, Tapioca Flour, Emulsifier (INS 322), Re Flour, lodized Salt, Caramel Colour (INS 150d)., Artificial Chocolate Flavour. Allergen n Information: Contains Wheat, Milk, Nuts, Soy."
+        "extracted_text": "Ingredients: Sugar, Edible Vegetable e Oil (Palm  Olein), Refined Wheat Flour, r. Cocoa, Powder, Cashew Nut (5%), Milk Powder, Whey Powder, Maltodextrin, Malt Extract, Tapioca Flour, Emulsifier (INS 322), Rice Flour, lodized Salt, Caramel Colour (INS 150d)., Artificial Chocolate Flavour. Allergen Information: Contains Wheat, Milk, Nuts, Soy."
     },
     "test14.jpeg": {
         "status": "error",
@@ -117,7 +117,7 @@
     },
     "test25.jpeg": {
         "status": "success",
-        "extracted_text": "rdien,  S , lodised Sat, Yeast, Raising Agent (500(), Improver (1101()., Allergen Information: Contains Milk, Wheat, Sulphites, Soy."
+        "extracted_text": "grdieh, , lodised Salt, Yeast, Raising Agent (5o(n), Improver (1101())., Allergen Information: Contains Milk, Wheat, Sulphites, Soy."
     },
     "test26.jpeg": {
         "status": "error",
@@ -126,7 +126,7 @@
     },
     "test27.jpeg": {
         "status": "success",
-        "extracted_text": "Ingredients: Refined Wheat Flour (Maida), Edible Vegetable, Fat [Interesterified (Palm Oil & Palm Kernel Oil) & Fractionated, Palm OT] & Edible Vegetable Oil (Palm Oil), Sugar, Milk, Sods. Emulsifiers [INS 322(i) & INS 473], Leavening Agents, [NS 503() & INS 500(i)], Strawberry Powder (0.4%), Edible, Common Salt, Maitodextrin, Malt Extract (Barley), Hydrolysed, Vegetable Protein, Yeast, Flour Treatment AgentsINS, 1101) & INS 1100(ii), Y0ghurt Powder, Acidity Regulator, (INS 330) & Flavour Enhancers (INS 627 & INS 631)., CONTAINS PERMITTED NATURAL COLOURS (INS 162 &, INS 150a) & ADDED FLAVOURS [ARTIFICIAL FLAVOURING, SUBSTANCES: STRAWBERRY & YOGHURT]."
+        "extracted_text": "Ingredients: Refined Wheat Flour (Maida), Edible e Vegetable, Fat [Interesterified (Palm Oil& Palm Kernel Oil) & Fractionated, Pad tr & Edble Vegetable Oil (Palm Oil), Sugar, Milk, Solds. Emulsifiers SNI 322() & INS 473], Leavening Agents, NS 503(0) & INS 500(i), Strawberry Powder (0.4%), Edible, Common Sait, Maltodextrin, Malt Extract (Barley), Hydrolysed, Vegetable Protein, Yeast, Flour Treatment Agents [INS, 1101 & INS 1100(ii)], Yoghurt Powder, Acidity Regulator, (INS 330) & Flavour Enhancers 3 (INS 627 & INS 631)., CONTAINS PERMITTED NATURAL COLOURS (INS 162 &, INS1 150a) & ADDED FLAVOURS [ARTIFICIAL FLAVOURING, SUBSTANCES: STRAWBERRY YOGHURT"
     },
     "test28.jpeg": {
         "status": "error",
@@ -140,7 +140,7 @@
     },
     "test30.jpeg": {
         "status": "success",
-        "extracted_text": "Ingredients: Water, Mik Solids (#11%), Sugar, Coco Solids (0.75%), Mineral (Calcium carbone, Emulsifiers (460(),466, 471), Flavours (Nature, Identical & Atcial (Vanil Flavouring Substanes), Stabilizers (15, 407), Sequestrant (339(i), odized, Salt, Mineral (Zinc Sulphate), Vitamin EAcetate), Vitamin A (Acetate), Vitamin D2(Ergocalciferol), Vitamin Thiamine Chloride Hydrochloride an, Vitamin B2 (Ribofilavin)"
+        "extracted_text": "Ingredients: Water, Mik Solids (#11%), Sugar, Cocoa Solids (#0.75%), Mineral (Calcium carbonate), Emulsifiers (460(),466, 471), Flavours (Nature, Identical & Artificial (Vanilla) Flavouring g Substances), Stabilizers (415, 407), Sequestrant (339(ni)), lodized, Salt, Mineral (Zinc Sulphate), Vitamin E(Acetate), Vitamin A (Acetate), Vitamin D2(Ergocalciferol), Vitamin B1(Thiamine Chloride Hydrochloride) and, Vitamin B2 (Riboflavin)"
     },
     "test31.jpeg": {
         "status": "error",
@@ -164,7 +164,7 @@
     },
     "test35.jpeg": {
         "status": "success",
-        "extracted_text": "INGREDIENTS: MULTIGRAIN FLOUR R MIX (57.5%), {WHEAT FLOUR (ATTA) (51.3%). RICE FLOUR R (3.1%), CORN MEAL (3. 1%)}, CAAAA CREME FILLING, [SUGAR, VEGETABLE OIL WAAA OLEIN). MILK, SOLIDS, CARAMELIZED SVOrR ANHYDROUS MILK, FAT, EMULSIFIER (INS 322()). COZIEEG SALT, FLAVOURS {ARTIFICIAL (CARAMEL) & NE, IDENTICAL (VANILLIN) COLOUR SNI 160a(iii))L, SUGAR, COCOA SOLIDS (2.2%), IODIZED SSAL, ANTIOXIDANT SNI) 307b), AIIWAN, ALLERGEN DECLARATION: CANNS WEL, SOY & MILK. MAY CONTAIN NUTS OAIO & BAEL"
+        "extracted_text": "INGREDIENTS: MULTIGRAIN FLOUR MIX (57.5%), {WHEAT FLOUR (ATTA) (51.3%). RICE FLOUR (3.1%), CORN MEAL (3 1%)}, CARAMEL CREME FILLING, [SUGAR EEEEE OIL (PALM OLEIN) MILK, SOLIDS CARAMELIZED SUOER ANHYDROUS MILK, FAT, EMULSIFIER (INS 322()). IODIZED SALT, FLAVOURS {ARTIFICIAL (CARAMEL) & NRE, IDENTICAL (VANILLIN)), COLOUR (INS 160a(iii), SUGAR, COCOA SOLIDS (2.2%), IODIZED SALT, ANTIOXIDANT SNI) 307b), VITAMINS., ALLERGEN EI: CONTAINS WHEAT, SOY & MILK. MAY CONTAIN NUTS, OATS & BARLEY"
     },
     "test36.jpeg": {
         "status": "error",

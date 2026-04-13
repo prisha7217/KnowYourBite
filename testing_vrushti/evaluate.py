@@ -106,4 +106,4 @@ def run_test(processed_path, ground_truth_path):
               f"CER: {sum(metrics_store['cer'])/len(metrics_store['cer']):.2f}%")
 
 if __name__ == "__main__":
-    run_test("labeled_blurry.json", "actual_blurry.json")
+    run_test("labeled_warped.json", "actual_warped.json")

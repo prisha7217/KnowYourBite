@@ -1,86 +1,149 @@
-# slm_explainer.py
-# ---------------------------------------------------------
-# LOCAL SLM EXPLAINER (CPU SAFE, STABLE, UI-FRIENDLY)
-# ---------------------------------------------------------
-
-from transformers import AutoTokenizer, AutoModelForCausalLM
-import torch
+import requests
 
 # ---------------------------------------------------------
-# LOAD MODEL (CPU SAFE)
+# CONFIG
 # ---------------------------------------------------------
-MODEL_NAME = "microsoft/phi-2"
+OLLAMA_MODEL = "llama3.2"
+OLLAMA_URL = "http://localhost:11434/api/generate"
 
-print("Loading SLM model...")
+try:
+    from duckduckgo_search import DDGS
+except ImportError:
+    DDGS = None
 
-tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
 
-model = AutoModelForCausalLM.from_pretrained(
-    MODEL_NAME,
-    torch_dtype=torch.float32  # CPU safe
-)
+# ---------------------------------------------------------
+# INTERNET CONTEXT (SAFE + CLEAN)
+# ---------------------------------------------------------
+def get_internet_context(additives: list) -> str:
+    if not additives or not DDGS:
+        return ""
 
-model.eval()
-print("SLM model loaded")
+    try:
+        query = "dietary origin and health concerns of food additives: " + ", ".join(map(str, additives))
+        results = DDGS().text(query, max_results=2)
+
+        if not results:
+            return ""
+
+        context_lines = []
+        for r in results:
+            body = r.get("body", "").strip()
+            if body:
+                context_lines.append(body)
+
+        # Keep context short → VERY IMPORTANT for SLM
+        return "\n".join(context_lines[:2])
+
+    except Exception as e:
+        print("WARN: Web Search Failed:", e)
+        return ""
+
 
 # ---------------------------------------------------------
 # MAIN EXPLAIN FUNCTION
 # ---------------------------------------------------------
-def explain(regulatory_result: dict) -> dict:
-    """
-    Takes regulatory engine output and returns:
-    - clean 3-line dietary explanation
-    - additives considered by the SLM
-    """
+def explain(regulatory_result: dict, rag_context: str = "") -> dict:
 
     additives = regulatory_result.get("meta", {}).get("detected_additives", [])
 
+    # Ensure additives is clean
+    additives = [str(a).strip() for a in additives if a]
+
+    internet_context = get_internet_context(additives)
+
     prompt = f"""
-You are a food label assistant.
+You are a food ingredient analysis assistant.
 
-Based ONLY on the additives below, answer in EXACTLY 3 short lines.
+Your task is to explain EACH additive individually in a clear, detailed, and human-friendly way.
 
+INPUT:
 Additives: {additives}
 
-Format strictly as:
-Classification: <Vegetarian / Non-vegetarian / Conditionally vegetarian>
-Reason: <one short reason>
-Concern: <one short dietary concern or None>
+Regulatory Context:
+{rag_context}
 
-Rules:
-- Do NOT explain your thinking
-- Do NOT add extra text
-- If unsure, say "Cannot be determined"
+Additional Context:
+{internet_context}
+
+OUTPUT:
+
+Write a separate paragraph for EACH additive.
+
+Each paragraph should:
+- Focus on ONLY ONE additive
+- Explain what it is and why it is used
+- Mention its likely origin (plant, synthetic, animal, or mixed if known)
+- Describe any dietary or health concerns
+- Mention uncertainty if the origin or effects are not clearly defined
+
+IMPORTANT RULES:
+
+1. PARAGRAPH SEPARATION:
+- Each additive MUST have its own paragraph
+- Leave ONE blank line between paragraphs
+- Do NOT merge multiple additives into one paragraph
+
+2. CONTENT DEPTH:
+- Each paragraph should be 3–5 sentences
+- Be detailed but easy to understand
+
+3. SOURCE CONTROL:
+- Use ONLY the provided context
+- Do NOT hallucinate unknown origins
+
+4. UNCERTAINTY:
+- If something is unclear, explicitly say so
+
+5. STYLE:
+- Natural, human-readable explanation
+- No bullet points
+- No headings
+- No structured labels
+- Just clean paragraphs
+
+EXAMPLE STYLE:
+
+Citric acid (INS 330) is commonly used as an acidity regulator to enhance flavor and preserve food. It is typically produced through fermentation of plant-based sugars, making it generally suitable for most diets. It is widely regarded as safe, although excessive consumption may contribute to dental enamel erosion. There is little uncertainty regarding its origin, though production methods may vary slightly.
+
+Xanthan gum (INS 415) is a stabilizer and thickening agent used to improve texture in processed foods. It is produced through microbial fermentation, often using plant-derived sugars. While considered safe for most people, it may cause mild digestive discomfort in sensitive individuals. The exact fermentation substrates are not always specified, which introduces minor uncertainty.
 """
 
-    # Tokenize
-    inputs = tokenizer(prompt, return_tensors="pt")
+    try:
+        print(f"Calling Ollama ({OLLAMA_MODEL})...")
 
-    # Generate
-    with torch.no_grad():
-        output = model.generate(
-            **inputs,
-            max_new_tokens=120,      # enough for 3 lines
-            do_sample=False,
-            eos_token_id=tokenizer.eos_token_id
+        response = requests.post(
+            OLLAMA_URL,
+            json={
+                "model": OLLAMA_MODEL,
+                "prompt": prompt,
+                "stream": False,
+                "options": {
+                    "temperature": 0.2,   # 🔥 VERY IMPORTANT (reduces hallucination)
+                    "top_p": 0.9
+                }
+            },
+            timeout=120
         )
 
-    # Decode
-    text = tokenizer.decode(output[0], skip_special_tokens=True)
+        response.raise_for_status()
 
-    # ---------------------------------------------------------
-    # POST-PROCESSING (CRITICAL)
-    # ---------------------------------------------------------
+        text = response.json().get("response", "").strip()
 
-    # Remove prompt echo
-    if text.startswith(prompt):
-        text = text[len(prompt):]
+        # Cleanup: remove any accidental headings
+        for bad in ["OUTPUT:", "Output:", "Answer:"]:
+            if bad in text:
+                text = text.split(bad)[-1].strip()
 
-    # Clean + hard trim to 3 lines
-    lines = [l.strip() for l in text.split("\n") if l.strip()]
-    clean_text = "\n".join(lines[:3])
+        # Final fallback safety
+        if not text:
+            text = "Unable to generate explanation due to insufficient data."
+
+    except Exception as e:
+        print("Ollama failed (is it running?):", e)
+        text = "Analysis unavailable. Ensure Ollama is running and model is installed."
 
     return {
-        "slm_raw_output": clean_text,
+        "slm_raw_output": text,
         "slm_considered_additives": additives
     }

@@ -123,7 +123,7 @@ class RegulatoryDataHandler:
 class RegulatoryEngine:
     def __init__(self, data_handler, dataset_dir=None):
         self.data = data_handler
-        self.dataset_dir = dataset_dir or os.getcwd()
+        self.dataset_dir = dataset_dir or os.path.join(os.getcwd(), "data")
         
         # Lazy load reverse map if not present (simple hack usually handled in DataHandler but let's check)
         if hasattr(self.data, "_build_name_map") and not hasattr(self.data, "name_to_ins_map"):
